@@ -17,8 +17,7 @@
 #let fig(file, title, desc, model, result) = block(breakable: false)[
   #text[#model #result]
   #v(4pt)
-  #figure(image("images/p6/" + file, width: 90%), numbering: none,
-    caption: [Рисунок #(int(file.slice(3, 5)) + 1). #title])
+  #figure(image("images/p6/" + file, width: 90%), caption: title)
   #v(6pt)
 ]
 
@@ -39,9 +38,7 @@
 = Доменная модель
 Полная диаграмма приведена далее.
 #v(1fr)
-#align(center)[#image("domennaya/Domennaya model.svg", height: 34cm)]
-#v(0.4cm)
-#align(center)[#text(size: 11pt)[Рисунок 1. Доменная модель MVP ProfIT.]]
+#figure(image("domennaya/Domennaya model.svg", height: 34cm), caption: [Доменная модель MVP ProfIT.])
 #v(1fr)
 #set page(paper: "a4", margin: (left: 2.5cm, right: 1.7cm, top: 2.1cm, bottom: 2cm), numbering: "1")
 
@@ -118,12 +115,12 @@
 #fig("ris38.png", [Реестр турниров],
   [На снимке показан реестр раздела «Турниры» с учебными записями: названия, даты проведения, статусы и связанные товары.],
   [Сущность `Tournament`.],
-  [Создание и редактирование проверены.])
+  [Проверены колонки реестра и сохранение полей карточки.])
 
 #fig("ris39.png", [Реестр онлайн-тестов],
   [На снимке показан реестр раздела «Онлайн-тесты» с учебными записями и датами создания.],
   [Сущность `Online​Test`.],
-  [Создание и редактирование проверены.])
+  [Проверены колонки реестра и даты создания записей.])
 
 #fig("ris40.png", [Реестр промокодов],
   [На снимке показан реестр раздела «Промокоды»: код, адрес получателя, статус и товарная группа по каждой учебной записи.],
@@ -166,7 +163,7 @@
 #fig("ris24.png", [Раунд с игровым ходом],
   [На снимке показана карточка игрового раунда: ссылка на родительскую сессию, номер раунда, статус и запись с игровыми ходами.],
   [Атрибуты `Game​Round.gameSession`, `number`, `status`, `winner`; в раунде отображаются записи `Game​Turn`.],
-  [Вложенная запись работает.])
+  [Ход сохранён и отображается в записи раунда.])
 
 #fig("ris25.png", [Карточка игрового хода],
   [На снимке показана карточка игрового хода: дата и время хода, результат угадывания, способ представления, объясняющий и угадывающий, слово, правило начисления и два раздельных поля очков.],
@@ -176,7 +173,7 @@
 #fig("ris26.png", [Онлайн-тест и версии],
   [На снимке показана карточка онлайн-теста с записью версий теста.],
   [У онлайн-теста есть связанные записи `Test​Version`.],
-  [])
+  [Версия отображается у родительского теста.])
 
 #fig("ris27.png", [Версия теста с вопросами и попытками],
   [На снимке показана карточка версии теста: номер версии, статус `DRAFT`, порог успешности, целевая товарная группа и две записи - вопросы и попытки.],
@@ -186,12 +183,12 @@
 #fig("ris28.png", [Вопрос с вариантами ответа],
   [На снимке показана карточка вопроса теста: текст вопроса и запись с двумя связанными вариантами ответа.],
   [У вопроса есть связанные варианты `Answer​Option`.],
-  [])
+  [Оба варианта сохранены у родительского вопроса.])
 
 #fig("ris29.png", [Правильный вариант ответа],
   [На снимке показана карточка варианта ответа: ссылка на родительский вопрос, текст варианта и установленный флаг правильности.],
   [Атрибуты `Answer​Option.question`, `text`, `correct`.],
-  [])
+  [Флаг `correct` установлен у верного варианта.])
 
 #fig("ris30.png", [Попытка тестирования с ответом],
   [На снимке показана карточка попытки тестирования: ссылка на версию теста, синтетический email участника, время начала, нулевой результат и запись с ответом попытки.],
@@ -221,19 +218,19 @@
 Девять статусных справочников, 28 значений, дублей нет. Статусы сессии и раунда - разные справочники, у них разное назначение.
 
 #table(columns: (2.1fr, 1.9fr, 3.1fr, 0.6fr, 1.0fr, 0.85fr), table.header([Объект], [Поля], [Значения], [Кол-во], [Статус], [Рисунки]),
-  [`ChuTournament​Status`], [`Name`], [`PLANNED`, `IN_PROGRESS`, `COMPLETED`], [3], [`EXISTS_OK`], [10],
-  [`ChuGame​Session​Status`], [`Name`], [`DRAFT`, `IN_PROGRESS`, `COMPLETED`], [3], [`EXISTS_OK`], [11],
-  [`ChuGame​Round​Status`], [`Name`], [`DRAFT`, `IN_PROGRESS`, `COMPLETED`], [3], [`EXISTS_OK`], [12],
-  [`ChuRepresentation​Method`], [`Name`], [`PANTOMIME`, `DRAWING`, `VERBAL`], [3], [`EXISTS_OK`], [13],
-  [`ChuTest​Version​Status`], [`Name`], [`DRAFT`, `PUBLISHED`, `ARCHIVED`], [3], [`EXISTS_OK`], [14],
-  [`ChuPromo​Source`], [`Name`], [`GAME`, `TEST`], [2], [`EXISTS_OK`], [15],
-  [`ChuPromo​Status`], [`Name`], [`CREATED`, `READY_TO_ACTIVATE`, `ACTIVATED`, `CANCELLED`, `ANNULLED`], [5], [`EXISTS_OK`], [16],
-  [`ChuDelivery​Status`], [`Name`], [`CREATED`, `ACCEPTED_BY_PROVIDER`, `DELIVERED`, `FAILED`], [4], [`EXISTS_OK`], [17],
-  [`ChuAnnulment​Reason`], [`Name`], [`VALIDITY_EXPIRED`, `DISPATCH_TIMEOUT`], [2], [`EXISTS_OK`], [18],
-  [`ChuProduct​Group`], [`Name`, `Description`], [Настольные игры; Пазлы], [2], [`EXISTS_OK`], [6, 7],
-  [`ChuWord​Category`], [`Name`, `ChuDifficulty`], [Животные; Предметы], [2], [`EXISTS_OK`], [20],
-  [`ChuWord`], [`ChuText`, `ChuActive`, `ChuWord​Category`], [Кот; Поезд], [2], [`EXISTS_OK`], [21],
-  [`ChuScoring​Rule`], [категория, метод, очки, дата], [`VERBAL`; 2/1; 01.11.2026], [1], [`EXISTS_OK`], [22],
+  [`ChuTournament​Status`], [`Name`], [`PLANNED`, `IN_PROGRESS`, `COMPLETED`], [3], [`EXISTS_OK`], [24],
+  [`ChuGame​Session​Status`], [`Name`], [`DRAFT`, `IN_PROGRESS`, `COMPLETED`], [3], [`EXISTS_OK`], [25],
+  [`ChuGame​Round​Status`], [`Name`], [`DRAFT`, `IN_PROGRESS`, `COMPLETED`], [3], [`EXISTS_OK`], [26],
+  [`ChuRepresentation​Method`], [`Name`], [`PANTOMIME`, `DRAWING`, `VERBAL`], [3], [`EXISTS_OK`], [27],
+  [`ChuTest​Version​Status`], [`Name`], [`DRAFT`, `PUBLISHED`, `ARCHIVED`], [3], [`EXISTS_OK`], [28],
+  [`ChuPromo​Source`], [`Name`], [`GAME`, `TEST`], [2], [`EXISTS_OK`], [29],
+  [`ChuPromo​Status`], [`Name`], [`CREATED`, `READY_TO_ACTIVATE`, `ACTIVATED`, `CANCELLED`, `ANNULLED`], [5], [`EXISTS_OK`], [30],
+  [`ChuDelivery​Status`], [`Name`], [`CREATED`, `ACCEPTED_BY_PROVIDER`, `DELIVERED`, `FAILED`], [4], [`EXISTS_OK`], [31],
+  [`ChuAnnulment​Reason`], [`Name`], [`VALIDITY_EXPIRED`, `DISPATCH_TIMEOUT`], [2], [`EXISTS_OK`], [32],
+  [`ChuProduct​Group`], [`Name`, `Description`], [Настольные игры; Пазлы], [2], [`EXISTS_OK`], [34, 35],
+  [`ChuWord​Category`], [`Name`, `ChuDifficulty`], [Животные; Предметы], [2], [`EXISTS_OK`], [37],
+  [`ChuWord`], [`ChuText`, `ChuActive`, `ChuWord​Category`], [Кот; Поезд], [2], [`EXISTS_OK`], [38],
+  [`ChuScoring​Rule`], [категория, метод, очки, дата], [`VERBAL`; 2/1; 01.11.2026], [1], [`EXISTS_OK`], [39],
 )
 
 Перечисления E-7 (`RoleCode`, `PermissionCode`, `Admin​SessionStatus`) отдельно не создавались - они закрыты штатными механизмами прав.
@@ -312,12 +309,12 @@
 #fig("ris19.png", [Категории слов],
   [На снимке показан справочник категорий слов с учебными записями «Животные» и «Предметы».],
   [Атрибуты `Word​Category.name` и `difficulty`.],
-  [])
+  [Категории доступны словам и правилам как справочные данные.])
 
 #fig("ris20.png", [Справочник слов],
   [На снимке показан справочник слов с учебными записями «Кот» и «Поезд».],
   [Атрибуты `Word.text`, `active`, `wordCategory`.],
-  [])
+  [Слова связаны с категорией и имеют признак активности.])
 
 #fig("ris21.png", [Правило начисления],
   [На снимке показан справочник правил начисления с учебной записью: способ `VERBAL`, 2 очка объясняющему и 1 очко угадывающему.],
@@ -326,34 +323,34 @@
 
 #pagebreak()
 = Сопоставление с доменной моделью
-Все 24 сущности. `EXISTS_OK` - объект есть на стенде и соответствует модели; `REUSE_​STANDARD` - закрыто штатным механизмом.
+Все 24 сущности. Оценка полей относится к именам, типам и обязательности, оценка кратностей - к ссылкам, необязательным значениям, уникальности и условным минимумам. «Совпадает» подтверждает структуру, но не означает автоматизации всех инвариантов. Для чисел и флагов нулевое значение допустимо и не делает поле отсутствующим. Обязательность числовых полей снята там, где BPMSoft считал допустимый 0 незаполненным, поэтому отметка отражает фактический requirementType. `REUSE_​STANDARD` означает, что сущность закрыта штатным механизмом.
 
 #text(size: 8.4pt)[
-#table(columns: (1.0fr, 1.35fr, 0.95fr, 3.4fr, 0.85fr, 0.45fr, 0.85fr), table.header([Сущность], [Фактический объект], [Реализация], [Поля и связи], [Статус], [Зап.], [Рисунки]),
-  [Tournament], [`ChuTournament`], [раздел], [`Name`; `ChuHeldAt`; `ChuStatus`: `ChuTournament​Status`; `ChuProduct`: `Product`], [`EXISTS_OK`], [2], [23, 39, 44],
-  [Game​Session], [`ChuGame​Session`], [запись], [`Name`; `ChuTournament`: `ChuTournament`; `ChuStartedAt`; `ChuFinishedAt`; `ChuStatus`: `ChuGame​Session​Status`; `ChuWinner`: `ChuSession​Participant`], [`EXISTS_OK`], [2], [24, 43, 44],
-  [Session​Participant], [`ChuSession​Participant`], [запись], [`Name`; `ChuGame​Session`: `ChuGame​Session`; `ChuDisplayName`; `ChuContactEmail`], [`EXISTS_OK`], [3], [24],
-  [Game​Round], [`ChuGame​Round`], [запись], [`Name`; `ChuGame​Session`: `ChuGame​Session`; `ChuNumber`; `ChuStatus`: `ChuGame​Round​Status`; `ChuWinner`: `ChuSession​Participant`], [`EXISTS_OK`], [2], [25],
-  [Game​Turn], [`ChuGame​Turn`], [запись], [`Name`; `ChuRound`: `ChuGame​Round`; `ChuPlayedAt`; `ChuGuessed`; `ChuMethod`: `ChuRepresentation​Method`; `ChuExplainerPoints`; `ChuGuesserPoints`; `ChuExplainer`: `ChuSession​Participant`; `ChuGuesser`: `ChuSession​Participant`; `ChuWord`: `ChuWord`; `ChuScoring​Rule`: `ChuScoring​Rule`], [`EXISTS_OK`], [2], [26],
-  [Word​Category], [`ChuWord​Category`], [справочник], [`Name`; `ChuDifficulty`], [`EXISTS_OK`], [2], [20],
-  [Word], [`ChuWord`], [справочник], [`Name`; `ChuText`; `ChuActive`; `ChuWord​Category`: `ChuWord​Category`], [`EXISTS_OK`], [2], [21],
-  [Scoring​Rule], [`ChuScoring​Rule`], [справочник], [`Name`; `ChuWord​Category`: `ChuWord​Category`; `ChuMethod`: `ChuRepresentation​Method`; `ChuPointsForExplainer`; `ChuPointsForGuesser`; `ChuActiveFrom`], [`EXISTS_OK`], [1], [22],
-  [Online​Test], [`ChuOnline​Test`], [раздел], [`Name`], [`EXISTS_OK`], [2], [27, 40],
-  [Test​Version], [`ChuTest​Version`], [запись], [`Name`; `ChuOnline​Test`: `ChuOnline​Test`; `ChuVersionNumber`; `ChuStatus`: `ChuTest​Version​Status`; `ChuSuccessThreshold`; `ChuPublishedAt`; `ChuProduct​Group`: `ChuProduct​Group`], [`EXISTS_OK`], [2], [28],
-  [Test​Question], [`ChuTest​Question`], [запись], [`Name`; `ChuTest​Version`: `ChuTest​Version`; `ChuText`], [`EXISTS_OK`], [2], [29],
-  [Answer​Option], [`ChuAnswer​Option`], [запись], [`Name`; `ChuQuestion`: `ChuTest​Question`; `ChuText`; `ChuCorrect`], [`EXISTS_OK`], [3], [30],
-  [Test​Attempt], [`ChuTest​Attempt`], [запись], [`Name`; `ChuTest​Version`: `ChuTest​Version`; `ChuContactEmail`; `ChuStartedAt`; `ChuFinishedAt`; `ChuScore`; `ChuSuccessful`], [`EXISTS_OK`], [2], [31],
-  [Attempt​Answer], [`ChuAttempt​Answer`], [запись], [`Name`; `ChuTest​Attempt`: `ChuTest​Attempt`; `ChuQuestion`: `ChuTest​Question`; `ChuSelectedAnswer`: `ChuAnswer​Option`; `ChuAnsweredAt`; `ChuCorrect`], [`EXISTS_OK`], [2], [32],
-  [PromoCode], [`ChuPromoCode`], [раздел], [`Name`; `ChuCode`; `ChuRecipientEmail`; `ChuSource`: `ChuPromo​Source`; `ChuStatus`: `ChuPromo​Status`; `ChuProduct​Group`: `ChuProduct​Group`; `ChuValidityDays`; `ChuDiscountPercent`; `ChuCreatedAt`; `ChuDeliveryDeadlineAt`; `ChuSentAt`; `ChuExpiresAt`; `ChuActivatedAt`; `ChuCancelledAt`; `ChuAnnulledAt`; `ChuCancellationReason`; `ChuAnnulmentReason`: `ChuAnnulment​Reason`; `ChuGame​Session`: `ChuGame​Session`; `ChuTest​Attempt`: `ChuTest​Attempt`], [`EXISTS_OK`], [2], [33, 34, 41],
-  [PromoSend​Attempt], [`ChuPromoSend​Attempt`], [запись], [`Name`; `ChuPromoCode`: `ChuPromoCode`; `ChuCreatedAt`; `ChuAttemptedAt`; `ChuStatus`: `ChuDelivery​Status`; `ChuProviderMessageId`; `ChuAcceptedAt`; `ChuDeliveredAt`; `ChuFailedAt`; `ChuErrorMessage`], [`EXISTS_OK`], [3], [34, 36],
-  [Purchase], [`ChuPurchase`], [раздел], [`Name`; `ChuPurchasedAt`; `ChuAmountBeforeDiscount`; `ChuDiscountAmount`; `ChuFinalAmount`; `ChuPromoCode`: `ChuPromoCode`], [`EXISTS_OK`], [2], [35, 42],
-  [Purchase​Item], [`ChuPurchase​Item`], [запись], [`Name`; `ChuPurchase`: `ChuPurchase`; `ChuProduct`: `Product`; `ChuQuantity`; `ChuUnitPrice`; `ChuLineDiscountAmount`], [`EXISTS_OK`], [3], [37, 45],
-  [Product], [`Product`], [раздел], [`Name`, `Description`, `Price`; `ChuPublished`; `ChuProduct​Group`: `ChuProduct​Group`], [`REUSE_​STANDARD`], [3], [19, 38],
-  [Product​Group], [`ChuProduct​Group`], [справочник], [`Name`, `Description`; ссылки из `Product`, `Test​Version`, `PromoCode`], [`EXISTS_OK`], [2], [5-7, 19],
-  [Employee​Account], [`SysAdmin​Unit` / `Vw​System​Users`], [штатный механизм], [штатные пользователи], [`REUSE_​STANDARD`], [-], [8],
-  [Role], [`SysAdmin​Unit` / `SysAdminUnit​In​Role`], [штатный механизм], [штатные организационные и функциональные роли], [`REUSE_​STANDARD`], [-], [8],
-  [Permission], [`SysAdmin​Operation` / `Sys​Entity​Schema​Operation​Right`], [штатный механизм], [штатные полномочия и права на объекты], [`REUSE_​STANDARD`], [-], [8],
-  [Admin​Session], [`SysUser​Session` / журнал аудита], [штатный механизм], [штатные сеансы и аудит], [`REUSE_​STANDARD`], [-], [8],
+#table(columns: (0.95fr, 1.25fr, 0.8fr, 3.05fr, 0.85fr, 1.35fr, 0.75fr), table.header([Сущность], [Фактический объект], [Реализация], [Поля и связи], [Поля], [Кратности и связи], [Рис.]),
+  [Tournament], [`ChuTournament`], [раздел], [`Name`; `ChuHeldAt`; `ChuStatus`: `ChuTournament​Status`; `ChuProduct`: `Product`], [Совпадает], [Совпадает], [7, 9, 23, 51],
+  [Game​Session], [`ChuGame​Session`], [запись], [`Name`; `ChuTournament`: `ChuTournament`; `ChuStartedAt`; `ChuFinishedAt`; `ChuStatus`: `ChuGame​Session​Status`; `ChuWinner`: `ChuSession​Participant`], [Совпадает], [Частично, уникальность winner и условия завершения не обеспечены], [13, 22, 23, 52],
+  [Session​Participant], [`ChuSession​Participant`], [запись], [`Name`; `ChuGame​Session`: `ChuGame​Session`; `ChuDisplayName`; `ChuContactEmail`], [Совпадает], [Совпадает], [13, 52],
+  [Game​Round], [`ChuGame​Round`], [запись], [`Name`; `ChuGame​Session`: `ChuGame​Session`; `ChuNumber`; `ChuStatus`: `ChuGame​Round​Status`; `ChuWinner`: `ChuSession​Participant`], [Совпадает], [Частично, номер и завершение требуют контроля], [14, 53],
+  [Game​Turn], [`ChuGame​Turn`], [запись], [`Name`; `ChuRound`: `ChuGame​Round`; `ChuPlayedAt`; `ChuGuessed`; `ChuMethod`: `ChuRepresentation​Method`; `ChuExplainerPoints`; `ChuGuesserPoints`; `ChuExplainer`: `ChuSession​Participant`; `ChuGuesser`: `ChuSession​Participant`; `ChuWord`: `ChuWord`; `ChuScoring​Rule`: `ChuScoring​Rule`], [Совпадает], [Частично, пара раунд/объясняющий уникальна индексом; принадлежность участников требует проверки], [15, 47, 54-55],
+  [Word​Category], [`ChuWord​Category`], [справочник], [`Name`; `ChuDifficulty`], [Совпадает], [Совпадает], [37],
+  [Word], [`ChuWord`], [справочник], [`Name`; `ChuText`; `ChuActive`; `ChuWord​Category`: `ChuWord​Category`], [Совпадает], [Совпадает], [38],
+  [Scoring​Rule], [`ChuScoring​Rule`], [справочник], [`Name`; `ChuWord​Category`: `ChuWord​Category`; `ChuMethod`: `ChuRepresentation​Method`; `ChuPointsForExplainer`; `ChuPointsForGuesser`; `ChuActiveFrom`], [Совпадает], [Совпадает], [39],
+  [Online​Test], [`ChuOnline​Test`], [раздел], [`Name`], [Совпадает], [Совпадает], [10, 16],
+  [Test​Version], [`ChuTest​Version`], [запись], [`Name`; `ChuOnline​Test`: `ChuOnline​Test`; `ChuVersionNumber`; `ChuStatus`: `ChuTest​Version​Status`; `ChuSuccessThreshold`; `ChuPublishedAt`; `ChuProduct​Group`: `ChuProduct​Group`], [Частично, незаданный Integer представлен 0], [Частично, условие публикации защищено; уникальность номера не обеспечена], [17, 49, 50, 57],
+  [Test​Question], [`ChuTest​Question`], [запись], [`Name`; `ChuTest​Version`: `ChuTest​Version`; `ChuText`], [Совпадает], [Совпадает], [18, 58],
+  [Answer​Option], [`ChuAnswer​Option`], [запись], [`Name`; `ChuQuestion`: `ChuTest​Question`; `ChuText`; `ChuCorrect`], [Совпадает], [Совпадает], [19, 58],
+  [Test​Attempt], [`ChuTest​Attempt`], [запись], [`Name`; `ChuTest​Version`: `ChuTest​Version`; `ChuContactEmail`; `ChuStartedAt`; `ChuFinishedAt`; `ChuScore`; `ChuSuccessful`], [Частично, score/successful дают 0/false], [Частично, состояние версии при старте требует процесса], [20, 59],
+  [Attempt​Answer], [`ChuAttempt​Answer`], [запись], [`Name`; `ChuTest​Attempt`: `ChuTest​Attempt`; `ChuQuestion`: `ChuTest​Question`; `ChuSelectedAnswer`: `ChuAnswer​Option`; `ChuAnsweredAt`; `ChuCorrect`], [Совпадает], [Частично, пара попытка/вопрос уникальна индексом; согласованность версии требует кода], [21, 48, 59],
+  [PromoCode], [`ChuPromoCode`], [раздел], [`Name`; `ChuCode`; `ChuRecipientEmail`; `ChuSource`: `ChuPromo​Source`; `ChuStatus`: `ChuPromo​Status`; `ChuProduct​Group`: `ChuProduct​Group`; `ChuValidityDays`; `ChuDiscountPercent`; `ChuCreatedAt`; `ChuDeliveryDeadlineAt`; `ChuSentAt`; `ChuExpiresAt`; `ChuActivatedAt`; `ChuCancelledAt`; `ChuAnnulledAt`; `ChuCancellationReason`; `ChuAnnulmentReason`: `ChuAnnulment​Reason`; `ChuGame​Session`: `ChuGame​Session`; `ChuTest​Attempt`: `ChuTest​Attempt`], [Частично, deliveryDeadlineAt необязателен], [Частично, XOR и уникальность основания не обеспечены], [11, 40, 46, 56, 60],
+  [PromoSend​Attempt], [`ChuPromoSend​Attempt`], [запись], [`Name`; `ChuPromoCode`: `ChuPromoCode`; `ChuCreatedAt`; `ChuAttemptedAt`; `ChuStatus`: `ChuDelivery​Status`; `ChuProviderMessageId`; `ChuAcceptedAt`; `ChuDeliveredAt`; `ChuFailedAt`; `ChuErrorMessage`], [Совпадает], [Совпадает], [41, 43],
+  [Purchase], [`ChuPurchase`], [раздел], [`Name`; `ChuPurchasedAt`; `ChuAmountBeforeDiscount`; `ChuDiscountAmount`; `ChuFinalAmount`; `ChuPromoCode`: `ChuPromoCode`], [Совпадает], [Частично, минимум одной позиции и однократность активации не обеспечены], [12, 42, 61],
+  [Purchase​Item], [`ChuPurchase​Item`], [запись], [`Name`; `ChuPurchase`: `ChuPurchase`; `ChuProduct`: `Product`; `ChuQuantity`; `ChuUnitPrice`; `ChuLineDiscountAmount`], [Совпадает], [Совпадает], [44, 45, 62, 63],
+  [Product], [`Product`], [раздел], [`Name`, `Description`, `Price`; `ChuPublished`; `ChuProduct​Group`: `ChuProduct​Group`], [Частично, общая группа необязательна], [Частично, группа глобально необязательна ради штатных товаров], [8, 36],
+  [Product​Group], [`ChuProduct​Group`], [справочник], [`Name`, `Description`; ссылки из `Product`, `Test​Version`, `PromoCode`], [Совпадает], [Совпадает], [33-35],
+  [Employee​Account], [`SysAdmin​Unit` / `Vw​System​Users`], [штатный механизм], [штатные пользователи], [`REUSE_​STANDARD`], [Частично, несколько функциональных ролей допустимы], [6],
+  [Role], [`SysAdmin​Unit` / `SysAdminUnit​In​Role`], [штатный механизм], [штатные организационные и функциональные роли], [`REUSE_​STANDARD`], [Частично, M:N не гарантирует ровно одну роль], [6],
+  [Permission], [`SysAdmin​Operation` / `Sys​Entity​Schema​Operation​Right`], [штатный механизм], [штатные полномочия и права на объекты], [`REUSE_​STANDARD`], [Совпадает], [6],
+  [Admin​Session], [`SysUser​Session` / журнал аудита], [штатный механизм], [штатные сеансы и аудит], [`REUSE_​STANDARD`], [Частично, нет объекта с полями openedAt/closedAt/revokedAt], [6],
 )
 ]
 
