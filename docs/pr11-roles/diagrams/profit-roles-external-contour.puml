@@ -1,0 +1,59 @@
+@startuml
+
+hide methods
+hide empty fields
+skinparam shadowing false
+skinparam linetype ortho
+skinparam packageStyle rectangle
+skinparam defaultFontName Arial
+skinparam ClassFontSize 10
+skinparam PackageFontSize 11
+skinparam ArrowFontSize 9
+skinparam NoteFontSize 9
+skinparam nodesep 30
+skinparam ranksep 44
+
+actor "Пользователь теста\nTST" as Tst
+actor "Победитель\nWIN" as Win
+actor "Покупатель\nBUY" as Buy
+actor "Владелец\nOWN" as Own
+actor "Сотрудник\nEMP" as Emp
+
+node "Внешний контур" #F5F0E6 {
+  [Публичная страница теста] as PubTest
+  [Внешняя торговая система\nCOM] as Com
+  [Почтовый провайдер\nMAIL] as Mail
+}
+
+node "BPMSoft ProfIT" #E9F2FB {
+  [Внутренние разделы\nтурниры, тесты, каталог,\nпромокоды, покупки] as Sections
+  [Интеграционные операции\nсерверные методы] as Api
+  database "Данные Chu*" as Db
+}
+
+Tst --> PubTest : прохождение без логина
+PubTest --> Api : attemptToken\nдоступ только к своей попытке
+Buy --> Com : покупка вне BPMSoft
+Com --> Api : X-API-Key\nфакт покупки и активация
+Win --> Mail : читает письмо
+Mail --> Api : подписанный webhook\nстатус доставки
+
+Own --> Sections : интерактивный вход\nроль ProfIT OWNER
+Emp --> Sections : интерактивный вход\nроль ProfIT EMPLOYEE
+Sections --> Db
+Api --> Db
+
+note bottom of Api
+Внешние контракты не дают
+интерактивного входа и не раскрывают
+внутренние разделы и чужие записи.
+end note
+
+note bottom of Sections
+Портальные учетные записи
+в MVP не создаются:
+ни одному внешнему участнику
+не нужен вход в портал.
+end note
+
+@enduml

@@ -1,0 +1,66 @@
+@startuml
+
+left to right direction
+hide methods
+hide empty fields
+skinparam shadowing false
+skinparam linetype ortho
+skinparam packageStyle rectangle
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Arial
+skinparam ClassFontSize 10
+skinparam PackageFontSize 11
+skinparam ArrowFontSize 9
+skinparam NoteFontSize 9
+skinparam nodesep 26
+skinparam ranksep 46
+
+package "Участники RACI" #F5F0E6 {
+  class "OWN: Владелец ProfIT" as Own <<participant>>
+  class "EMP: Сотрудник ProfIT" as Emp <<participant>>
+  class "TST, WIN, BUY, COM, MAIL -\nвнешние участники, без учетных записей" as Ext <<participant>>
+}
+
+package "Функциональные роли" #E9F2FB {
+  class "ProfIT OWNER" as ROwner <<SysAdminUnit>>
+  class "ProfIT EMPLOYEE" as REmp <<SysAdminUnit>>
+}
+
+package "Системные операции" #EFF8E9 {
+  class "P-01…P-04\nTOURNAMENT_MANAGE\nTEST_MANAGE\nCATALOG_MANAGE\nPROMO_ISSUE_VIEW" as OpBase <<SysAdminOperation>>
+  class "P-05…P-08\nPROMO_CANCEL\nREPORT_VIEW\nROLE_MANAGE\nACCOUNT_DEACTIVATE" as OpAdmin <<SysAdminOperation>>
+}
+
+package "Права на объекты Chu*" #FBEDEB {
+  class "Уровень 1. Операции\nCRUD по объектам:\nудаление турниров и товаров\nтолько у OWNER" as LvlOp
+  class "Уровень 2. Записи\nсостояние и владелец:\nпопытки, покупки, промокоды\nтолько чтение" as LvlRec
+  class "Уровень 3. Колонки\nслужебные поля:\nсуммы, очки, результат,\ncorrect, жизненный цикл" as LvlCol
+}
+
+ROwner -[hidden]-> REmp
+Own --> ROwner : входит в роль
+Emp --> REmp : входит в роль
+
+ROwner --> OpBase : разрешено
+REmp --> OpBase : разрешено
+ROwner --> OpAdmin : разрешено
+REmp --> OpAdmin : запрещено
+
+ROwner --> LvlOp
+REmp --> LvlOp
+LvlOp --> LvlRec : приоритет
+LvlRec --> LvlCol : приоритет
+
+note bottom of Ext
+Внешние участники не получают учетных
+записей BPMSoft: доступ через attemptToken,
+письмо или интеграционные ключи COM/MAIL.
+end note
+
+note bottom of OpAdmin
+Различие ролей P-05…P-08 проверяется
+повторно на сервере, а не только
+скрытием кнопок в интерфейсе.
+end note
+
+@enduml
