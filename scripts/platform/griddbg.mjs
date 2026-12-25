@@ -1,0 +1,17 @@
+import puppeteer from 'puppeteer';
+import fs from 'fs';
+import {boot,ensureFilterEdit} from '/Users/daria/Code/Projects/BPMSoft/scripts/platform/filterkit.mjs';
+const state=JSON.parse(fs.readFileSync('/tmp/bpmsoft-supervisor.state.json','utf8'));
+const browser=await puppeteer.launch({headless:true,args:['--no-sandbox','--disable-blink-features=AutomationControlled','--window-size=1600,1000'],defaultViewport:{width:1600,height:1000}});
+const page=await browser.newPage(); page.setDefaultTimeout(120000);
+const errs=[];
+page.on('response',async res=>{const u=res.url();if(u.includes('SelectQuery')){let t='';try{t=await res.text();}catch{}if(t.includes('ChuPromoCohortStat')||t.includes('error')||t.includes('Error'))errs.push({s:res.status(),b:t.slice(0,400)});}});
+await boot(page,state);
+await ensureFilterEdit(page);
+await new Promise(r=>setTimeout(r,10000));
+const txt=await page.evaluate(()=>document.body.innerText.slice(0,3000));
+console.log('PAGE TEXT:\n',txt);
+console.log('QUERIES:',errs.length);
+errs.slice(0,8).forEach(e=>console.log(e.s,e.b.slice(0,200)));
+await page.screenshot({path:'/tmp/griddbg.png'});
+await browser.close();

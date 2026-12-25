@@ -1,0 +1,35 @@
+{
+ "PR11_OWNER": {
+  "login": "OK",
+  "select": {
+   "http": 404,
+   "count": "non-json",
+   "raw": ""
+  },
+  "update_same_value": {
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ },
+ "PR11_EMPLOYEE": {
+  "login": "OK",
+  "select": {
+   "http": 404,
+   "count": "non-json",
+   "raw": ""
+  },
+  "update_same_value": {
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ },
+ "PR11_NO_ROLE": {
+  "login": "OK",
+  "select": {
+   "http": 404,
+   "count": "non-json",
+   "raw": ""
+  },
+  "update_same_value": {
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "Id": "2dad485e-ef5e-4041-a681-d21b76bcf6ed",
+ "CreatedOn": "2026-12-25T03:09:30.108",
+ "CreatedBy": {
+  "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+  "displayValue": "Чугунова Дарья Игоревна",
+  "primaryImageValue": ""
+ },
+ "ModifiedOn": "2026-12-25T03:09:30.108",
+ "ModifiedBy": {
+  "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+  "displayValue": "Чугунова Дарья Игоревна",
+  "primaryImageValue": ""
+ },
+ "ProcessListeners": 0,
+ "SysUser": "",
+ "ObjectId": "",
+ "Key": "ChuPromoCohortStat7386c037SectionGridSettingsGridDataView",
+ "ObjectData": "{\"DataGrid\":{\"listedConfig\":\"{\\\"items\\\":[{\\\"bindTo\\\":\\\"ChuName\\\",\\\"caption\\\":\\\"Название\\\",\\\"position\\\":{\\\"column\\\":0,\\\"colSpan\\\":24,\\\"row\\\":1},\\\"captionConfig\\\":{\\\"visible\\\":true},\\\"dataValueType\\\":1,\\\"metaPath\\\":\\\"ChuName\\\",\\\"path\\\":\\\"ChuName\\\"}]}\",\"tiledConfig\":\"{\\\"grid\\\":{\\\"rows\\\":1,\\\"columns\\\":24},\\\"items\\\":[{\\\"bindTo\\\":\\\"ChuName\\\",\\\"caption\\\":\\\"Название\\\",\\\"position\\\":{\\\"column\\\":0,\\\"colSpan\\\":24,\\\"row\\\":1},\\\"captionConfig\\\":{\\\"visible\\\":true},\\\"dataValueType\\\":1,\\\"metaPath\\\":\\\"ChuName\\\",\\\"path\\\":\\\"ChuName\\\"}]}\",\"key\":\"\",\"isTiled\":false,\"type\":\"listed\"}}",
+ "ObjectDifference": "",
+ "Contact": {
+  "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+  "displayValue": "Чугунова Дарья Игоревна",
+  "primaryImageValue": ""
+ },
+ "SysCulture": {
+  "value": "1a778e3f-0a8e-e111-84a3-00155d054c03",
+  "displayValue": "ru-RU",
+  "primaryImageValue": "7eb66e5d-10ba-4ac9-9ff3-23e57c29c99a"
+ }
+}

@@ -1,0 +1,21 @@
+import puppeteer from 'puppeteer';
+import fs from 'fs';
+import {boot,ensureFilterEdit,SECTION_HASH} from './filterkit.mjs';
+const state=JSON.parse(fs.readFileSync('/tmp/bpmsoft-supervisor.state.json','utf8'));
+const OUT='/Users/daria/Code/Projects/BPMSoft/docs/pr13-dashboards/evidence/fix9-closeout-2026-12-25';
+const browser=await puppeteer.launch({headless:true,args:['--no-sandbox','--disable-blink-features=AutomationControlled','--window-size=1600,1000'],defaultViewport:{width:1600,height:1000}});
+const page=await browser.newPage(); page.setDefaultTimeout(120000);
+const selq=[];
+page.on('request',req=>{const pd=req.postData()||'';if(pd.includes('ChuPromoCohortStat')&&!pd.includes('queryKind'))selq.push(pd);});
+page.on('response',async res=>{const u=res.url();if(u.includes('SyncReply/SelectQuery')){let t='';try{t=await res.text();}catch{}if(t.includes('ChuCohortPeriod')&&t.includes('ChuName'))selq.push('RESP:'+t.slice(0,3000));}});
+await boot(page,state);
+await ensureFilterEdit(page);
+await new Promise(r=>setTimeout(r,8000));
+const grid=await page.evaluate(()=>{
+  const t=document.body.innerText;
+  const rows=Array.from(document.querySelectorAll('tr')).map(e=>(e.innerText||'').replace(/\s+/g,' ')).filter(x=>/2026-1[012]/.test(x));
+  return {oct:/01\.10\.2026|октябр/i.test(t),nov:/01\.11\.2026|ноябр/i.test(t),dec:/01\.12\.2026|декабр/i.test(t),rowTexts:rows.slice(0,10)};
+});
+console.log('GRID:',JSON.stringify(grid,null,1));
+await page.screenshot({path:OUT+'/fix9-closeout-11c-filter-cleared.png'});
+await browser.close();

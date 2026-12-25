@@ -1,0 +1,2257 @@
+{
+  "schema": {
+    "caption": [
+      {
+        "cultureName": "ru-RU",
+        "value": "Когортная статистика промокодов"
+      },
+      {
+        "cultureName": "en-US",
+        "value": "ProfIT RPT Promo cohort statistics"
+      },
+      {
+        "cultureName": "he-IL",
+        "value": "טבלת חיפוש בסיסית"
+      },
+      {
+        "cultureName": "vi-VN",
+        "value": "Tìm kiếm cơ bản"
+      },
+      {
+        "cultureName": "ar-SA",
+        "value": "بحث أساسي"
+      },
+      {
+        "cultureName": "cs-CZ",
+        "value": "Základní číselník"
+      },
+      {
+        "cultureName": "de-DE",
+        "value": "Basissuche"
+      },
+      {
+        "cultureName": "pl-PL",
+        "value": "Przegląd podstawowy"
+      },
+      {
+        "cultureName": "uk-UA",
+        "value": "Базовий довідник"
+      },
+      {
+        "cultureName": "th-TH",
+        "value": "การค้นหาฐาน"
+      },
+      {
+        "cultureName": "it-IT",
+        "value": "Lookup base"
+      },
+      {
+        "cultureName": "fr-FR",
+        "value": "Table de référence de base"
+      },
+      {
+        "cultureName": "es-ES",
+        "value": "Diccionario base"
+      },
+      {
+        "cultureName": "ro-RO",
+        "value": "Cautare de baza"
+      },
+      {
+        "cultureName": "sv-SE",
+        "value": "Basuppslag"
+      },
+      {
+        "cultureName": "pt-PT",
+        "value": "Pesquisa de base"
+      },
+      {
+        "cultureName": "pt-BR",
+        "value": "Pesquisa de base"
+      },
+      {
+        "cultureName": "nl-NL",
+        "value": "Basis selectieveld"
+      },
+      {
+        "cultureName": "fa-IR",
+        "value": "جستجوی پایه"
+      }
+    ],
+    "localizableStrings": [],
+    "description": [
+      {
+        "cultureName": "ru-RU",
+        "value": "ProfIT RPT. Практика 9. Ручной учебный срез 17.12.2026; промышленный вариант требует автоматического пересчёта."
+      }
+    ],
+    "columns": [
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Активировано в следующем месяце"
+          }
+        ],
+        "isInherited": false,
+        "type": 4,
+        "description": [],
+        "requirementType": 1,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "a27917dd-fb77-422d-b0ca-e95ccf80c69c",
+        "name": "ChuActivatedNextCount"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Активировано в том же месяце"
+          }
+        ],
+        "isInherited": false,
+        "type": 4,
+        "description": [],
+        "requirementType": 1,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "c2aafba0-e59c-4190-bd1c-aec3c7ef5a25",
+        "name": "ChuActivatedSameCount"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Рассчитано"
+          }
+        ],
+        "isInherited": false,
+        "type": 7,
+        "description": [],
+        "requirementType": 1,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "5e69dbbf-bc3c-45de-b476-d742c0c4a533",
+        "name": "ChuCalculatedAt"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Когорта закрыта"
+          }
+        ],
+        "isInherited": false,
+        "type": 12,
+        "description": [],
+        "requirementType": 1,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "e8e28216-9faf-4d31-8356-c513c9821fc7",
+        "name": "ChuCohortClosed"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Месяц когорты"
+          }
+        ],
+        "isInherited": false,
+        "type": 8,
+        "description": [],
+        "requirementType": 1,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "d40e65a3-140f-4f89-8b70-6468142fdf44",
+        "name": "ChuCohortPeriod"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Выдано промокодов"
+          }
+        ],
+        "isInherited": false,
+        "type": 4,
+        "description": [],
+        "requirementType": 1,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "7b4de560-1752-47b1-b1a8-358c9457cf7f",
+        "name": "ChuIssuedPromoCount"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "В следующем месяце, %"
+          }
+        ],
+        "isInherited": false,
+        "type": 32,
+        "description": [],
+        "requirementType": 0,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "289dfe3a-d434-4e68-bed8-97fbdfcb7770",
+        "name": "ChuNextPeriodPercent"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Доля активации в следующем месяце"
+          }
+        ],
+        "isInherited": false,
+        "type": 34,
+        "description": [],
+        "requirementType": 0,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "ba2ab9a8-a29d-4a23-8eb7-7caa98b022ee",
+        "name": "ChuNextPeriodRate"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Получателей"
+          }
+        ],
+        "isInherited": false,
+        "type": 4,
+        "description": [],
+        "requirementType": 1,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "4a2f9e4a-e529-4ef1-8bef-476cb09ff9a8",
+        "name": "ChuRecipientsCount"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "В том же месяце, %"
+          }
+        ],
+        "isInherited": false,
+        "type": 32,
+        "description": [],
+        "requirementType": 0,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "7f7163d6-f2f7-4370-bdfe-0b879a8e8f7b",
+        "name": "ChuSamePeriodPercent"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Доля активации в том же месяце"
+          }
+        ],
+        "isInherited": false,
+        "type": 34,
+        "description": [],
+        "requirementType": 0,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "1af666f6-96d2-4f6b-b324-a5443bbb435f",
+        "name": "ChuSamePeriodRate"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Источник"
+          }
+        ],
+        "isInherited": false,
+        "type": 10,
+        "description": [],
+        "requirementType": 1,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": true,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": {
+          "caption": null,
+          "localizableStrings": null,
+          "description": null,
+          "columns": [],
+          "inheritedColumns": [],
+          "indexes": [],
+          "primaryColumn": null,
+          "primaryDisplayColumn": null,
+          "primaryImageColumn": null,
+          "primaryOrderColumn": null,
+          "hierarchyColumn": null,
+          "ownerColumn": null,
+          "trackChangesSchemaName": null,
+          "rightSchemaName": null,
+          "localizationSchemaName": null,
+          "parentSchema": null,
+          "extendParent": false,
+          "isDBView": false,
+          "isSSPAvailable": false,
+          "isVirtual": false,
+          "useRecordDeactivation": false,
+          "isTrackChangesInDB": false,
+          "administratedByOperations": false,
+          "administratedByColumns": false,
+          "administratedByRecords": false,
+          "useDenyRecordRights": false,
+          "useCollisionControl": false,
+          "useUnifiedPageSchema": false,
+          "masterRecordColumn": null,
+          "createdByColumn": null,
+          "createdOnColumn": null,
+          "modifiedByColumn": null,
+          "modifiedOnColumn": null,
+          "sourceCode": null,
+          "id": "00000000-0000-0000-0000-000000000000",
+          "package": null,
+          "body": null,
+          "isReadOnly": false,
+          "isApdexMeasured": false,
+          "dependencies": null,
+          "uId": "aa66432a-8225-44b0-9860-f8e84f0e692e",
+          "name": "ChuPromoSource"
+        },
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "71d29cc1-7dc9-4ea1-856d-e52ee814180c",
+        "name": "ChuSource"
+      }
+    ],
+    "inheritedColumns": [
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Создал"
+          },
+          {
+            "cultureName": "en-US",
+            "value": "Created by"
+          },
+          {
+            "cultureName": "he-IL",
+            "value": "נוצר על ידי"
+          },
+          {
+            "cultureName": "vi-VN",
+            "value": "Được tạo bởi"
+          },
+          {
+            "cultureName": "ar-SA",
+            "value": "أنشأه"
+          },
+          {
+            "cultureName": "cs-CZ",
+            "value": "Vytvořil"
+          },
+          {
+            "cultureName": "de-DE",
+            "value": "Angelegt von"
+          },
+          {
+            "cultureName": "pl-PL",
+            "value": "Utworzone przez"
+          },
+          {
+            "cultureName": "uk-UA",
+            "value": "Створив"
+          },
+          {
+            "cultureName": "th-TH",
+            "value": "สร้างโดย"
+          },
+          {
+            "cultureName": "it-IT",
+            "value": "Creato da"
+          },
+          {
+            "cultureName": "fr-FR",
+            "value": "Créé(e) par"
+          },
+          {
+            "cultureName": "es-ES",
+            "value": "Creado por"
+          },
+          {
+            "cultureName": "ro-RO",
+            "value": "Creat de catre"
+          },
+          {
+            "cultureName": "sv-SE",
+            "value": "Skapad av"
+          },
+          {
+            "cultureName": "pt-PT",
+            "value": "Criado por"
+          },
+          {
+            "cultureName": "pt-BR",
+            "value": "Criado por"
+          },
+          {
+            "cultureName": "nl-NL",
+            "value": "Aangemaakt door"
+          },
+          {
+            "cultureName": "fa-IR",
+            "value": "ایجاد شده توسط"
+          }
+        ],
+        "isInherited": true,
+        "type": 10,
+        "description": [],
+        "requirementType": 0,
+        "usageType": 1,
+        "defValue": {
+          "valueSourceType": 3,
+          "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+          "valueSource": "4f367ca9-549b-4a1a-b64e-a40123f52ac0"
+        },
+        "isValueCloneable": false,
+        "isTrackChangesInDB": false,
+        "indexed": true,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": {
+          "caption": null,
+          "localizableStrings": null,
+          "description": null,
+          "columns": [],
+          "inheritedColumns": [],
+          "indexes": [],
+          "primaryColumn": null,
+          "primaryDisplayColumn": null,
+          "primaryImageColumn": null,
+          "primaryOrderColumn": null,
+          "hierarchyColumn": null,
+          "ownerColumn": null,
+          "trackChangesSchemaName": null,
+          "rightSchemaName": null,
+          "localizationSchemaName": null,
+          "parentSchema": null,
+          "extendParent": false,
+          "isDBView": false,
+          "isSSPAvailable": false,
+          "isVirtual": false,
+          "useRecordDeactivation": false,
+          "isTrackChangesInDB": false,
+          "administratedByOperations": false,
+          "administratedByColumns": false,
+          "administratedByRecords": false,
+          "useDenyRecordRights": false,
+          "useCollisionControl": false,
+          "useUnifiedPageSchema": false,
+          "masterRecordColumn": null,
+          "createdByColumn": null,
+          "createdOnColumn": null,
+          "modifiedByColumn": null,
+          "modifiedOnColumn": null,
+          "sourceCode": null,
+          "id": "00000000-0000-0000-0000-000000000000",
+          "package": null,
+          "body": null,
+          "isReadOnly": false,
+          "isApdexMeasured": false,
+          "dependencies": null,
+          "uId": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+          "name": "Contact"
+        },
+        "isCascade": false,
+        "doNotControlIntegrity": true,
+        "isSimpleLookup": false,
+        "uId": "ebf6bb93-8aa6-4a01-900d-c6ea67affe21",
+        "name": "CreatedBy"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Дата создания"
+          },
+          {
+            "cultureName": "en-US",
+            "value": "Created on"
+          },
+          {
+            "cultureName": "he-IL",
+            "value": "נוצר בתאריך"
+          },
+          {
+            "cultureName": "vi-VN",
+            "value": "Được tạo vào"
+          },
+          {
+            "cultureName": "ar-SA",
+            "value": "تم إنشاؤه على"
+          },
+          {
+            "cultureName": "cs-CZ",
+            "value": "Vytvořeno"
+          },
+          {
+            "cultureName": "de-DE",
+            "value": "Erzeugt am"
+          },
+          {
+            "cultureName": "pl-PL",
+            "value": "Utworzone w"
+          },
+          {
+            "cultureName": "uk-UA",
+            "value": "Дата створення"
+          },
+          {
+            "cultureName": "th-TH",
+            "value": "สร้างเมื่อ"
+          },
+          {
+            "cultureName": "it-IT",
+            "value": "Creato il"
+          },
+          {
+            "cultureName": "fr-FR",
+            "value": "Créé(e/s) le"
+          },
+          {
+            "cultureName": "es-ES",
+            "value": "Fecha de creación"
+          },
+          {
+            "cultureName": "ro-RO",
+            "value": "Creat in"
+          },
+          {
+            "cultureName": "sv-SE",
+            "value": "Skapad"
+          },
+          {
+            "cultureName": "pt-PT",
+            "value": "Criado em"
+          },
+          {
+            "cultureName": "pt-BR",
+            "value": "Criado em"
+          },
+          {
+            "cultureName": "nl-NL",
+            "value": "Aangemaakt op"
+          },
+          {
+            "cultureName": "fa-IR",
+            "value": "ایجادشده در"
+          }
+        ],
+        "isInherited": true,
+        "type": 7,
+        "description": [],
+        "requirementType": 0,
+        "usageType": 1,
+        "defValue": {
+          "valueSourceType": 3,
+          "value": "/Date(1798153416937+0300)/",
+          "valueSource": "d7c295d3-3146-4ee1-ac49-3a7bd0edc45d"
+        },
+        "isValueCloneable": false,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "e80190a5-03b2-4095-90f7-a193a960adee",
+        "name": "CreatedOn"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Описание"
+          },
+          {
+            "cultureName": "en-US",
+            "value": "Description"
+          },
+          {
+            "cultureName": "he-IL",
+            "value": "תיאור"
+          },
+          {
+            "cultureName": "vi-VN",
+            "value": "Mô tả"
+          },
+          {
+            "cultureName": "ar-SA",
+            "value": "الوصف"
+          },
+          {
+            "cultureName": "cs-CZ",
+            "value": "Poznámky"
+          },
+          {
+            "cultureName": "de-DE",
+            "value": "Beschreibung"
+          },
+          {
+            "cultureName": "pl-PL",
+            "value": "Opis"
+          },
+          {
+            "cultureName": "uk-UA",
+            "value": "Опис"
+          },
+          {
+            "cultureName": "th-TH",
+            "value": "คำอธิบาย"
+          },
+          {
+            "cultureName": "it-IT",
+            "value": "Descrizione"
+          },
+          {
+            "cultureName": "fr-FR",
+            "value": "Description"
+          },
+          {
+            "cultureName": "es-ES",
+            "value": "Descripción"
+          },
+          {
+            "cultureName": "ro-RO",
+            "value": "Descriere"
+          },
+          {
+            "cultureName": "sv-SE",
+            "value": "Beskrivning"
+          },
+          {
+            "cultureName": "pt-PT",
+            "value": "Descrição"
+          },
+          {
+            "cultureName": "pt-BR",
+            "value": "Descrição"
+          },
+          {
+            "cultureName": "nl-NL",
+            "value": "Omschrijving"
+          },
+          {
+            "cultureName": "fa-IR",
+            "value": "شرح"
+          }
+        ],
+        "isInherited": true,
+        "type": 28,
+        "description": [],
+        "requirementType": 0,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": true,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "9e53fd7c-dde4-4502-a64c-b9e34148108b",
+        "name": "Description"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Id"
+          },
+          {
+            "cultureName": "en-US",
+            "value": "Id"
+          },
+          {
+            "cultureName": "he-IL",
+            "value": "מזהה"
+          },
+          {
+            "cultureName": "vi-VN",
+            "value": "Id"
+          },
+          {
+            "cultureName": "ar-SA",
+            "value": "رقم التعريف"
+          },
+          {
+            "cultureName": "cs-CZ",
+            "value": "Id"
+          },
+          {
+            "cultureName": "de-DE",
+            "value": "Id"
+          },
+          {
+            "cultureName": "pl-PL",
+            "value": "Id"
+          },
+          {
+            "cultureName": "uk-UA",
+            "value": "Id"
+          },
+          {
+            "cultureName": "th-TH",
+            "value": "ไอดี"
+          },
+          {
+            "cultureName": "it-IT",
+            "value": "Id"
+          },
+          {
+            "cultureName": "fr-FR",
+            "value": "Id"
+          },
+          {
+            "cultureName": "es-ES",
+            "value": "Id"
+          },
+          {
+            "cultureName": "ro-RO",
+            "value": "Id"
+          },
+          {
+            "cultureName": "sv-SE",
+            "value": "ID"
+          },
+          {
+            "cultureName": "pt-PT",
+            "value": "Identidade"
+          },
+          {
+            "cultureName": "pt-BR",
+            "value": "Identidade"
+          },
+          {
+            "cultureName": "nl-NL",
+            "value": "Id"
+          },
+          {
+            "cultureName": "fa-IR",
+            "value": "شناسه"
+          }
+        ],
+        "isInherited": true,
+        "type": 0,
+        "description": [],
+        "requirementType": 1,
+        "usageType": 1,
+        "defValue": {
+          "valueSourceType": 3,
+          "value": "6db11eb5-e3d0-40b5-a54d-c5a044fef284",
+          "valueSource": "03fac162-6a98-4f29-8d28-dc2f23ab48da"
+        },
+        "isValueCloneable": false,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "name": "Id"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Изменил"
+          },
+          {
+            "cultureName": "en-US",
+            "value": "Modified by"
+          },
+          {
+            "cultureName": "he-IL",
+            "value": "השתנה על ידי"
+          },
+          {
+            "cultureName": "vi-VN",
+            "value": "Chỉnh sửa bởi"
+          },
+          {
+            "cultureName": "ar-SA",
+            "value": "معدل من طرف"
+          },
+          {
+            "cultureName": "cs-CZ",
+            "value": "Upravil"
+          },
+          {
+            "cultureName": "de-DE",
+            "value": "Geändert von"
+          },
+          {
+            "cultureName": "pl-PL",
+            "value": "Zmodyfikowany przez"
+          },
+          {
+            "cultureName": "uk-UA",
+            "value": "Змінив"
+          },
+          {
+            "cultureName": "th-TH",
+            "value": "แก้ไขโดย"
+          },
+          {
+            "cultureName": "it-IT",
+            "value": "Modificato da"
+          },
+          {
+            "cultureName": "fr-FR",
+            "value": "Modifié par"
+          },
+          {
+            "cultureName": "es-ES",
+            "value": "Modificado por"
+          },
+          {
+            "cultureName": "ro-RO",
+            "value": "Modificat de catre"
+          },
+          {
+            "cultureName": "sv-SE",
+            "value": "Ändrad av"
+          },
+          {
+            "cultureName": "pt-PT",
+            "value": "Modificado por"
+          },
+          {
+            "cultureName": "pt-BR",
+            "value": "Modificado por"
+          },
+          {
+            "cultureName": "nl-NL",
+            "value": "Gewijzig door"
+          },
+          {
+            "cultureName": "fa-IR",
+            "value": "ویرایش شده توسط"
+          }
+        ],
+        "isInherited": true,
+        "type": 10,
+        "description": [],
+        "requirementType": 0,
+        "usageType": 1,
+        "defValue": {
+          "valueSourceType": 3,
+          "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+          "valueSource": "4f367ca9-549b-4a1a-b64e-a40123f52ac0"
+        },
+        "isValueCloneable": false,
+        "isTrackChangesInDB": false,
+        "indexed": true,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": {
+          "caption": null,
+          "localizableStrings": null,
+          "description": null,
+          "columns": [],
+          "inheritedColumns": [],
+          "indexes": [],
+          "primaryColumn": null,
+          "primaryDisplayColumn": null,
+          "primaryImageColumn": null,
+          "primaryOrderColumn": null,
+          "hierarchyColumn": null,
+          "ownerColumn": null,
+          "trackChangesSchemaName": null,
+          "rightSchemaName": null,
+          "localizationSchemaName": null,
+          "parentSchema": null,
+          "extendParent": false,
+          "isDBView": false,
+          "isSSPAvailable": false,
+          "isVirtual": false,
+          "useRecordDeactivation": false,
+          "isTrackChangesInDB": false,
+          "administratedByOperations": false,
+          "administratedByColumns": false,
+          "administratedByRecords": false,
+          "useDenyRecordRights": false,
+          "useCollisionControl": false,
+          "useUnifiedPageSchema": false,
+          "masterRecordColumn": null,
+          "createdByColumn": null,
+          "createdOnColumn": null,
+          "modifiedByColumn": null,
+          "modifiedOnColumn": null,
+          "sourceCode": null,
+          "id": "00000000-0000-0000-0000-000000000000",
+          "package": null,
+          "body": null,
+          "isReadOnly": false,
+          "isApdexMeasured": false,
+          "dependencies": null,
+          "uId": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+          "name": "Contact"
+        },
+        "isCascade": false,
+        "doNotControlIntegrity": true,
+        "isSimpleLookup": false,
+        "uId": "3015559e-cbc6-406a-88af-07f7930be832",
+        "name": "ModifiedBy"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Дата изменения"
+          },
+          {
+            "cultureName": "en-US",
+            "value": "Modified on"
+          },
+          {
+            "cultureName": "he-IL",
+            "value": "השתנה בתאריך"
+          },
+          {
+            "cultureName": "vi-VN",
+            "value": "Điều chỉnh vào ngày"
+          },
+          {
+            "cultureName": "ar-SA",
+            "value": "تعديل في"
+          },
+          {
+            "cultureName": "cs-CZ",
+            "value": "Upraveno"
+          },
+          {
+            "cultureName": "de-DE",
+            "value": "Geändert am"
+          },
+          {
+            "cultureName": "pl-PL",
+            "value": "Zmodyfikowany w"
+          },
+          {
+            "cultureName": "uk-UA",
+            "value": "Дата зміни"
+          },
+          {
+            "cultureName": "th-TH",
+            "value": "แก่ไขเมื่อ"
+          },
+          {
+            "cultureName": "it-IT",
+            "value": "Modificato il"
+          },
+          {
+            "cultureName": "fr-FR",
+            "value": "Modifié le"
+          },
+          {
+            "cultureName": "es-ES",
+            "value": "Fecha de modificación"
+          },
+          {
+            "cultureName": "ro-RO",
+            "value": "Modificat in"
+          },
+          {
+            "cultureName": "sv-SE",
+            "value": "Ändrad"
+          },
+          {
+            "cultureName": "pt-PT",
+            "value": "Modificado em"
+          },
+          {
+            "cultureName": "pt-BR",
+            "value": "Modificado em"
+          },
+          {
+            "cultureName": "nl-NL",
+            "value": "Gewijzigd op"
+          },
+          {
+            "cultureName": "fa-IR",
+            "value": "ویرایش شده در"
+          }
+        ],
+        "isInherited": true,
+        "type": 7,
+        "description": [],
+        "requirementType": 0,
+        "usageType": 1,
+        "defValue": {
+          "valueSourceType": 3,
+          "value": "/Date(1798153416937+0300)/",
+          "valueSource": "d7c295d3-3146-4ee1-ac49-3a7bd0edc45d"
+        },
+        "isValueCloneable": false,
+        "isTrackChangesInDB": false,
+        "indexed": true,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "9928edec-4272-425a-93bb-48743fee4b04",
+        "name": "ModifiedOn"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Название"
+          },
+          {
+            "cultureName": "en-US",
+            "value": "Name"
+          },
+          {
+            "cultureName": "he-IL",
+            "value": "שם"
+          },
+          {
+            "cultureName": "vi-VN",
+            "value": "Tên"
+          },
+          {
+            "cultureName": "ar-SA",
+            "value": "الاسم"
+          },
+          {
+            "cultureName": "cs-CZ",
+            "value": "Název"
+          },
+          {
+            "cultureName": "de-DE",
+            "value": "Name"
+          },
+          {
+            "cultureName": "pl-PL",
+            "value": "Nazwa"
+          },
+          {
+            "cultureName": "uk-UA",
+            "value": "Назва"
+          },
+          {
+            "cultureName": "th-TH",
+            "value": "ชื่อ"
+          },
+          {
+            "cultureName": "it-IT",
+            "value": "Nome"
+          },
+          {
+            "cultureName": "fr-FR",
+            "value": "Nom"
+          },
+          {
+            "cultureName": "es-ES",
+            "value": "Nombre"
+          },
+          {
+            "cultureName": "ro-RO",
+            "value": "Nume"
+          },
+          {
+            "cultureName": "sv-SE",
+            "value": "Namn"
+          },
+          {
+            "cultureName": "pt-PT",
+            "value": "Nome"
+          },
+          {
+            "cultureName": "pt-BR",
+            "value": "Nome"
+          },
+          {
+            "cultureName": "nl-NL",
+            "value": "Naam"
+          },
+          {
+            "cultureName": "fa-IR",
+            "value": "نام"
+          }
+        ],
+        "isInherited": true,
+        "type": 28,
+        "description": [],
+        "requirementType": 1,
+        "usageType": 0,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": true,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "736c30a7-c0ec-4fa9-b034-2552b319b633",
+        "name": "Name"
+      },
+      {
+        "caption": [
+          {
+            "cultureName": "ru-RU",
+            "value": "Активные процессы"
+          },
+          {
+            "cultureName": "en-US",
+            "value": "Active processes"
+          },
+          {
+            "cultureName": "he-IL",
+            "value": "תהליכים פעילים"
+          },
+          {
+            "cultureName": "vi-VN",
+            "value": "Những quy trình đang hoạt động"
+          },
+          {
+            "cultureName": "ar-SA",
+            "value": "العمليات النشطة"
+          },
+          {
+            "cultureName": "cs-CZ",
+            "value": "Aktivní procesy"
+          },
+          {
+            "cultureName": "de-DE",
+            "value": "Aktive Prozesse"
+          },
+          {
+            "cultureName": "pl-PL",
+            "value": "Aktywne procesy"
+          },
+          {
+            "cultureName": "uk-UA",
+            "value": "Активні процеси"
+          },
+          {
+            "cultureName": "th-TH",
+            "value": "กระบวนการที่ใช้งานอยู่"
+          },
+          {
+            "cultureName": "it-IT",
+            "value": "Processi attivi"
+          },
+          {
+            "cultureName": "fr-FR",
+            "value": "Processus actifs"
+          },
+          {
+            "cultureName": "es-ES",
+            "value": "Procesos activos"
+          },
+          {
+            "cultureName": "ro-RO",
+            "value": "Procese active"
+          },
+          {
+            "cultureName": "sv-SE",
+            "value": "Aktiva processer"
+          },
+          {
+            "cultureName": "pt-PT",
+            "value": "Processos ativos"
+          },
+          {
+            "cultureName": "pt-BR",
+            "value": "Processos ativos"
+          },
+          {
+            "cultureName": "nl-NL",
+            "value": "Actieve processen"
+          },
+          {
+            "cultureName": "fa-IR",
+            "value": "پردازش های فعال"
+          }
+        ],
+        "isInherited": true,
+        "type": 4,
+        "description": [],
+        "requirementType": 0,
+        "usageType": 2,
+        "defValue": {
+          "valueSourceType": 0,
+          "value": null,
+          "valueSource": ""
+        },
+        "isValueCloneable": true,
+        "isTrackChangesInDB": false,
+        "indexed": false,
+        "isMultiLineText": false,
+        "isLocalizableText": false,
+        "referenceSchema": null,
+        "isCascade": false,
+        "doNotControlIntegrity": false,
+        "isSimpleLookup": false,
+        "uId": "3fabd836-6a53-4d8d-9069-6df88d9dae1e",
+        "name": "ProcessListeners"
+      }
+    ],
+    "indexes": [
+      {
+        "isUnique": true,
+        "isAutoName": false,
+        "columns": [
+          {
+            "uId": "30557d61-47ff-4dbc-b7db-75fe105e8fe6",
+            "name": "IUChuPromoCohortPeriodSourceColumn1",
+            "orderDirection": 0,
+            "columnUId": "d40e65a3-140f-4f89-8b70-6468142fdf44"
+          },
+          {
+            "uId": "6bff4c00-1d5e-4f4d-9eeb-9ea47cb79c8b",
+            "name": "IUChuPromoCohortPeriodSourceColumn2",
+            "orderDirection": 0,
+            "columnUId": "71d29cc1-7dc9-4ea1-856d-e52ee814180c"
+          }
+        ],
+        "uId": "deae8718-5e3d-4d6c-bc38-8c399d83b5bc",
+        "name": "IUChuPromoCohortPeriodSource"
+      }
+    ],
+    "primaryColumn": {
+      "caption": [
+        {
+          "cultureName": "ru-RU",
+          "value": "Id"
+        },
+        {
+          "cultureName": "en-US",
+          "value": "Id"
+        },
+        {
+          "cultureName": "he-IL",
+          "value": "מזהה"
+        },
+        {
+          "cultureName": "vi-VN",
+          "value": "Id"
+        },
+        {
+          "cultureName": "ar-SA",
+          "value": "رقم التعريف"
+        },
+        {
+          "cultureName": "cs-CZ",
+          "value": "Id"
+        },
+        {
+          "cultureName": "de-DE",
+          "value": "Id"
+        },
+        {
+          "cultureName": "pl-PL",
+          "value": "Id"
+        },
+        {
+          "cultureName": "uk-UA",
+          "value": "Id"
+        },
+        {
+          "cultureName": "th-TH",
+          "value": "ไอดี"
+        },
+        {
+          "cultureName": "it-IT",
+          "value": "Id"
+        },
+        {
+          "cultureName": "fr-FR",
+          "value": "Id"
+        },
+        {
+          "cultureName": "es-ES",
+          "value": "Id"
+        },
+        {
+          "cultureName": "ro-RO",
+          "value": "Id"
+        },
+        {
+          "cultureName": "sv-SE",
+          "value": "ID"
+        },
+        {
+          "cultureName": "pt-PT",
+          "value": "Identidade"
+        },
+        {
+          "cultureName": "pt-BR",
+          "value": "Identidade"
+        },
+        {
+          "cultureName": "nl-NL",
+          "value": "Id"
+        },
+        {
+          "cultureName": "fa-IR",
+          "value": "شناسه"
+        }
+      ],
+      "isInherited": true,
+      "type": 0,
+      "description": [],
+      "requirementType": 1,
+      "usageType": 1,
+      "defValue": {
+        "valueSourceType": 3,
+        "value": "050e41a1-9032-4a5b-952f-feb602202ff3",
+        "valueSource": "03fac162-6a98-4f29-8d28-dc2f23ab48da"
+      },
+      "isValueCloneable": false,
+      "isTrackChangesInDB": false,
+      "indexed": false,
+      "isMultiLineText": false,
+      "isLocalizableText": false,
+      "referenceSchema": null,
+      "isCascade": false,
+      "doNotControlIntegrity": false,
+      "isSimpleLookup": false,
+      "uId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+      "name": "Id"
+    },
+    "primaryDisplayColumn": {
+      "caption": [
+        {
+          "cultureName": "ru-RU",
+          "value": "Название"
+        },
+        {
+          "cultureName": "en-US",
+          "value": "Name"
+        },
+        {
+          "cultureName": "he-IL",
+          "value": "שם"
+        },
+        {
+          "cultureName": "vi-VN",
+          "value": "Tên"
+        },
+        {
+          "cultureName": "ar-SA",
+          "value": "الاسم"
+        },
+        {
+          "cultureName": "cs-CZ",
+          "value": "Název"
+        },
+        {
+          "cultureName": "de-DE",
+          "value": "Name"
+        },
+        {
+          "cultureName": "pl-PL",
+          "value": "Nazwa"
+        },
+        {
+          "cultureName": "uk-UA",
+          "value": "Назва"
+        },
+        {
+          "cultureName": "th-TH",
+          "value": "ชื่อ"
+        },
+        {
+          "cultureName": "it-IT",
+          "value": "Nome"
+        },
+        {
+          "cultureName": "fr-FR",
+          "value": "Nom"
+        },
+        {
+          "cultureName": "es-ES",
+          "value": "Nombre"
+        },
+        {
+          "cultureName": "ro-RO",
+          "value": "Nume"
+        },
+        {
+          "cultureName": "sv-SE",
+          "value": "Namn"
+        },
+        {
+          "cultureName": "pt-PT",
+          "value": "Nome"
+        },
+        {
+          "cultureName": "pt-BR",
+          "value": "Nome"
+        },
+        {
+          "cultureName": "nl-NL",
+          "value": "Naam"
+        },
+        {
+          "cultureName": "fa-IR",
+          "value": "نام"
+        }
+      ],
+      "isInherited": true,
+      "type": 28,
+      "description": [],
+      "requirementType": 1,
+      "usageType": 0,
+      "defValue": {
+        "valueSourceType": 0,
+        "value": null,
+        "valueSource": ""
+      },
+      "isValueCloneable": true,
+      "isTrackChangesInDB": false,
+      "indexed": false,
+      "isMultiLineText": false,
+      "isLocalizableText": true,
+      "referenceSchema": null,
+      "isCascade": false,
+      "doNotControlIntegrity": false,
+      "isSimpleLookup": false,
+      "uId": "736c30a7-c0ec-4fa9-b034-2552b319b633",
+      "name": "Name"
+    },
+    "primaryImageColumn": null,
+    "primaryOrderColumn": null,
+    "hierarchyColumn": null,
+    "ownerColumn": null,
+    "trackChangesSchemaName": "",
+    "rightSchemaName": "",
+    "localizationSchemaName": "",
+    "parentSchema": {
+      "caption": [
+        {
+          "cultureName": "ru-RU",
+          "value": "Базовый справочник"
+        },
+        {
+          "cultureName": "en-US",
+          "value": "Base lookup"
+        },
+        {
+          "cultureName": "he-IL",
+          "value": "טבלת חיפוש בסיסית"
+        },
+        {
+          "cultureName": "vi-VN",
+          "value": "Tìm kiếm cơ bản"
+        },
+        {
+          "cultureName": "ar-SA",
+          "value": "بحث أساسي"
+        },
+        {
+          "cultureName": "cs-CZ",
+          "value": "Základní číselník"
+        },
+        {
+          "cultureName": "de-DE",
+          "value": "Basissuche"
+        },
+        {
+          "cultureName": "pl-PL",
+          "value": "Przegląd podstawowy"
+        },
+        {
+          "cultureName": "uk-UA",
+          "value": "Базовий довідник"
+        },
+        {
+          "cultureName": "th-TH",
+          "value": "การค้นหาฐาน"
+        },
+        {
+          "cultureName": "it-IT",
+          "value": "Lookup base"
+        },
+        {
+          "cultureName": "fr-FR",
+          "value": "Table de référence de base"
+        },
+        {
+          "cultureName": "es-ES",
+          "value": "Diccionario base"
+        },
+        {
+          "cultureName": "ro-RO",
+          "value": "Cautare de baza"
+        },
+        {
+          "cultureName": "sv-SE",
+          "value": "Basuppslag"
+        },
+        {
+          "cultureName": "pt-PT",
+          "value": "Pesquisa de base"
+        },
+        {
+          "cultureName": "pt-BR",
+          "value": "Pesquisa de base"
+        },
+        {
+          "cultureName": "nl-NL",
+          "value": "Basis selectieveld"
+        },
+        {
+          "cultureName": "fa-IR",
+          "value": "جستجوی پایه"
+        }
+      ],
+      "localizableStrings": null,
+      "description": null,
+      "columns": [],
+      "inheritedColumns": [],
+      "indexes": [],
+      "primaryColumn": null,
+      "primaryDisplayColumn": null,
+      "primaryImageColumn": null,
+      "primaryOrderColumn": null,
+      "hierarchyColumn": null,
+      "ownerColumn": null,
+      "trackChangesSchemaName": null,
+      "rightSchemaName": null,
+      "localizationSchemaName": null,
+      "parentSchema": null,
+      "extendParent": false,
+      "isDBView": false,
+      "isSSPAvailable": false,
+      "isVirtual": true,
+      "useRecordDeactivation": false,
+      "isTrackChangesInDB": false,
+      "administratedByOperations": false,
+      "administratedByColumns": false,
+      "administratedByRecords": false,
+      "useDenyRecordRights": false,
+      "useCollisionControl": false,
+      "useUnifiedPageSchema": false,
+      "masterRecordColumn": null,
+      "createdByColumn": null,
+      "createdOnColumn": null,
+      "modifiedByColumn": null,
+      "modifiedOnColumn": null,
+      "sourceCode": null,
+      "id": "00000000-0000-0000-0000-000000000000",
+      "package": null,
+      "body": null,
+      "isReadOnly": false,
+      "isApdexMeasured": false,
+      "dependencies": null,
+      "uId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "name": "BaseLookup"
+    },
+    "extendParent": false,
+    "isDBView": false,
+    "isSSPAvailable": false,
+    "isVirtual": false,
+    "useRecordDeactivation": false,
+    "isTrackChangesInDB": false,
+    "administratedByOperations": true,
+    "administratedByColumns": false,
+    "administratedByRecords": false,
+    "useDenyRecordRights": false,
+    "useCollisionControl": false,
+    "useUnifiedPageSchema": false,
+    "masterRecordColumn": null,
+    "createdByColumn": {
+      "caption": [
+        {
+          "cultureName": "ru-RU",
+          "value": "Создал"
+        },
+        {
+          "cultureName": "en-US",
+          "value": "Created by"
+        },
+        {
+          "cultureName": "he-IL",
+          "value": "נוצר על ידי"
+        },
+        {
+          "cultureName": "vi-VN",
+          "value": "Được tạo bởi"
+        },
+        {
+          "cultureName": "ar-SA",
+          "value": "أنشأه"
+        },
+        {
+          "cultureName": "cs-CZ",
+          "value": "Vytvořil"
+        },
+        {
+          "cultureName": "de-DE",
+          "value": "Angelegt von"
+        },
+        {
+          "cultureName": "pl-PL",
+          "value": "Utworzone przez"
+        },
+        {
+          "cultureName": "uk-UA",
+          "value": "Створив"
+        },
+        {
+          "cultureName": "th-TH",
+          "value": "สร้างโดย"
+        },
+        {
+          "cultureName": "it-IT",
+          "value": "Creato da"
+        },
+        {
+          "cultureName": "fr-FR",
+          "value": "Créé(e) par"
+        },
+        {
+          "cultureName": "es-ES",
+          "value": "Creado por"
+        },
+        {
+          "cultureName": "ro-RO",
+          "value": "Creat de catre"
+        },
+        {
+          "cultureName": "sv-SE",
+          "value": "Skapad av"
+        },
+        {
+          "cultureName": "pt-PT",
+          "value": "Criado por"
+        },
+        {
+          "cultureName": "pt-BR",
+          "value": "Criado por"
+        },
+        {
+          "cultureName": "nl-NL",
+          "value": "Aangemaakt door"
+        },
+        {
+          "cultureName": "fa-IR",
+          "value": "ایجاد شده توسط"
+        }
+      ],
+      "isInherited": true,
+      "type": 10,
+      "description": [],
+      "requirementType": 0,
+      "usageType": 1,
+      "defValue": {
+        "valueSourceType": 3,
+        "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+        "valueSource": "4f367ca9-549b-4a1a-b64e-a40123f52ac0"
+      },
+      "isValueCloneable": false,
+      "isTrackChangesInDB": false,
+      "indexed": true,
+      "isMultiLineText": false,
+      "isLocalizableText": false,
+      "referenceSchema": {
+        "caption": null,
+        "localizableStrings": null,
+        "description": null,
+        "columns": [],
+        "inheritedColumns": [],
+        "indexes": [],
+        "primaryColumn": null,
+        "primaryDisplayColumn": null,
+        "primaryImageColumn": null,
+        "primaryOrderColumn": null,
+        "hierarchyColumn": null,
+        "ownerColumn": null,
+        "trackChangesSchemaName": null,
+        "rightSchemaName": null,
+        "localizationSchemaName": null,
+        "parentSchema": null,
+        "extendParent": false,
+        "isDBView": false,
+        "isSSPAvailable": false,
+        "isVirtual": false,
+        "useRecordDeactivation": false,
+        "isTrackChangesInDB": false,
+        "administratedByOperations": false,
+        "administratedByColumns": false,
+        "administratedByRecords": false,
+        "useDenyRecordRights": false,
+        "useCollisionControl": false,
+        "useUnifiedPageSchema": false,
+        "masterRecordColumn": null,
+        "createdByColumn": null,
+        "createdOnColumn": null,
+        "modifiedByColumn": null,
+        "modifiedOnColumn": null,
+        "sourceCode": null,
+        "id": "00000000-0000-0000-0000-000000000000",
+        "package": null,
+        "body": null,
+        "isReadOnly": false,
+        "isApdexMeasured": false,
+        "dependencies": null,
+        "uId": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+        "name": "Contact"
+      },
+      "isCascade": false,
+      "doNotControlIntegrity": true,
+      "isSimpleLookup": false,
+      "uId": "ebf6bb93-8aa6-4a01-900d-c6ea67affe21",
+      "name": "CreatedBy"
+    },
+    "createdOnColumn": {
+      "caption": [
+        {
+          "cultureName": "ru-RU",
+          "value": "Дата создания"
+        },
+        {
+          "cultureName": "en-US",
+          "value": "Created on"
+        },
+        {
+          "cultureName": "he-IL",
+          "value": "נוצר בתאריך"
+        },
+        {
+          "cultureName": "vi-VN",
+          "value": "Được tạo vào"
+        },
+        {
+          "cultureName": "ar-SA",
+          "value": "تم إنشاؤه على"
+        },
+        {
+          "cultureName": "cs-CZ",
+          "value": "Vytvořeno"
+        },
+        {
+          "cultureName": "de-DE",
+          "value": "Erzeugt am"
+        },
+        {
+          "cultureName": "pl-PL",
+          "value": "Utworzone w"
+        },
+        {
+          "cultureName": "uk-UA",
+          "value": "Дата створення"
+        },
+        {
+          "cultureName": "th-TH",
+          "value": "สร้างเมื่อ"
+        },
+        {
+          "cultureName": "it-IT",
+          "value": "Creato il"
+        },
+        {
+          "cultureName": "fr-FR",
+          "value": "Créé(e/s) le"
+        },
+        {
+          "cultureName": "es-ES",
+          "value": "Fecha de creación"
+        },
+        {
+          "cultureName": "ro-RO",
+          "value": "Creat in"
+        },
+        {
+          "cultureName": "sv-SE",
+          "value": "Skapad"
+        },
+        {
+          "cultureName": "pt-PT",
+          "value": "Criado em"
+        },
+        {
+          "cultureName": "pt-BR",
+          "value": "Criado em"
+        },
+        {
+          "cultureName": "nl-NL",
+          "value": "Aangemaakt op"
+        },
+        {
+          "cultureName": "fa-IR",
+          "value": "ایجادشده در"
+        }
+      ],
+      "isInherited": true,
+      "type": 7,
+      "description": [],
+      "requirementType": 0,
+      "usageType": 1,
+      "defValue": {
+        "valueSourceType": 3,
+        "value": "/Date(1798153416937+0300)/",
+        "valueSource": "d7c295d3-3146-4ee1-ac49-3a7bd0edc45d"
+      },
+      "isValueCloneable": false,
+      "isTrackChangesInDB": false,
+      "indexed": false,
+      "isMultiLineText": false,
+      "isLocalizableText": false,
+      "referenceSchema": null,
+      "isCascade": false,
+      "doNotControlIntegrity": false,
+      "isSimpleLookup": false,
+      "uId": "e80190a5-03b2-4095-90f7-a193a960adee",
+      "name": "CreatedOn"
+    },
+    "modifiedByColumn": {
+      "caption": [
+        {
+          "cultureName": "ru-RU",
+          "value": "Изменил"
+        },
+        {
+          "cultureName": "en-US",
+          "value": "Modified by"
+        },
+        {
+          "cultureName": "he-IL",
+          "value": "השתנה על ידי"
+        },
+        {
+          "cultureName": "vi-VN",
+          "value": "Chỉnh sửa bởi"
+        },
+        {
+          "cultureName": "ar-SA",
+          "value": "معدل من طرف"
+        },
+        {
+          "cultureName": "cs-CZ",
+          "value": "Upravil"
+        },
+        {
+          "cultureName": "de-DE",
+          "value": "Geändert von"
+        },
+        {
+          "cultureName": "pl-PL",
+          "value": "Zmodyfikowany przez"
+        },
+        {
+          "cultureName": "uk-UA",
+          "value": "Змінив"
+        },
+        {
+          "cultureName": "th-TH",
+          "value": "แก้ไขโดย"
+        },
+        {
+          "cultureName": "it-IT",
+          "value": "Modificato da"
+        },
+        {
+          "cultureName": "fr-FR",
+          "value": "Modifié par"
+        },
+        {
+          "cultureName": "es-ES",
+          "value": "Modificado por"
+        },
+        {
+          "cultureName": "ro-RO",
+          "value": "Modificat de catre"
+        },
+        {
+          "cultureName": "sv-SE",
+          "value": "Ändrad av"
+        },
+        {
+          "cultureName": "pt-PT",
+          "value": "Modificado por"
+        },
+        {
+          "cultureName": "pt-BR",
+          "value": "Modificado por"
+        },
+        {
+          "cultureName": "nl-NL",
+          "value": "Gewijzig door"
+        },
+        {
+          "cultureName": "fa-IR",
+          "value": "ویرایش شده توسط"
+        }
+      ],
+      "isInherited": true,
+      "type": 10,
+      "description": [],
+      "requirementType": 0,
+      "usageType": 1,
+      "defValue": {
+        "valueSourceType": 3,
+        "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+        "valueSource": "4f367ca9-549b-4a1a-b64e-a40123f52ac0"
+      },
+      "isValueCloneable": false,
+      "isTrackChangesInDB": false,
+      "indexed": true,
+      "isMultiLineText": false,
+      "isLocalizableText": false,
+      "referenceSchema": {
+        "caption": null,
+        "localizableStrings": null,
+        "description": null,
+        "columns": [],
+        "inheritedColumns": [],
+        "indexes": [],
+        "primaryColumn": null,
+        "primaryDisplayColumn": null,
+        "primaryImageColumn": null,
+        "primaryOrderColumn": null,
+        "hierarchyColumn": null,
+        "ownerColumn": null,
+        "trackChangesSchemaName": null,
+        "rightSchemaName": null,
+        "localizationSchemaName": null,
+        "parentSchema": null,
+        "extendParent": false,
+        "isDBView": false,
+        "isSSPAvailable": false,
+        "isVirtual": false,
+        "useRecordDeactivation": false,
+        "isTrackChangesInDB": false,
+        "administratedByOperations": false,
+        "administratedByColumns": false,
+        "administratedByRecords": false,
+        "useDenyRecordRights": false,
+        "useCollisionControl": false,
+        "useUnifiedPageSchema": false,
+        "masterRecordColumn": null,
+        "createdByColumn": null,
+        "createdOnColumn": null,
+        "modifiedByColumn": null,
+        "modifiedOnColumn": null,
+        "sourceCode": null,
+        "id": "00000000-0000-0000-0000-000000000000",
+        "package": null,
+        "body": null,
+        "isReadOnly": false,
+        "isApdexMeasured": false,
+        "dependencies": null,
+        "uId": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+        "name": "Contact"
+      },
+      "isCascade": false,
+      "doNotControlIntegrity": true,
+      "isSimpleLookup": false,
+      "uId": "3015559e-cbc6-406a-88af-07f7930be832",
+      "name": "ModifiedBy"
+    },
+    "modifiedOnColumn": {
+      "caption": [
+        {
+          "cultureName": "ru-RU",
+          "value": "Дата изменения"
+        },
+        {
+          "cultureName": "en-US",
+          "value": "Modified on"
+        },
+        {
+          "cultureName": "he-IL",
+          "value": "השתנה בתאריך"
+        },
+        {
+          "cultureName": "vi-VN",
+          "value": "Điều chỉnh vào ngày"
+        },
+        {
+          "cultureName": "ar-SA",
+          "value": "تعديل في"
+        },
+        {
+          "cultureName": "cs-CZ",
+          "value": "Upraveno"
+        },
+        {
+          "cultureName": "de-DE",
+          "value": "Geändert am"
+        },
+        {
+          "cultureName": "pl-PL",
+          "value": "Zmodyfikowany w"
+        },
+        {
+          "cultureName": "uk-UA",
+          "value": "Дата зміни"
+        },
+        {
+          "cultureName": "th-TH",
+          "value": "แก่ไขเมื่อ"
+        },
+        {
+          "cultureName": "it-IT",
+          "value": "Modificato il"
+        },
+        {
+          "cultureName": "fr-FR",
+          "value": "Modifié le"
+        },
+        {
+          "cultureName": "es-ES",
+          "value": "Fecha de modificación"
+        },
+        {
+          "cultureName": "ro-RO",
+          "value": "Modificat in"
+        },
+        {
+          "cultureName": "sv-SE",
+          "value": "Ändrad"
+        },
+        {
+          "cultureName": "pt-PT",
+          "value": "Modificado em"
+        },
+        {
+          "cultureName": "pt-BR",
+          "value": "Modificado em"
+        },
+        {
+          "cultureName": "nl-NL",
+          "value": "Gewijzigd op"
+        },
+        {
+          "cultureName": "fa-IR",
+          "value": "ویرایش شده در"
+        }
+      ],
+      "isInherited": true,
+      "type": 7,
+      "description": [],
+      "requirementType": 0,
+      "usageType": 1,
+      "defValue": {
+        "valueSourceType": 3,
+        "value": "/Date(1798153416937+0300)/",
+        "valueSource": "d7c295d3-3146-4ee1-ac49-3a7bd0edc45d"
+      },
+      "isValueCloneable": false,
+      "isTrackChangesInDB": false,
+      "indexed": true,
+      "isMultiLineText": false,
+      "isLocalizableText": false,
+      "referenceSchema": null,
+      "isCascade": false,
+      "doNotControlIntegrity": false,
+      "isSimpleLookup": false,
+      "uId": "9928edec-4272-425a-93bb-48743fee4b04",
+      "name": "ModifiedOn"
+    },
+    "sourceCode": "namespace BPMSoft.Configuration.OData\r\n{\r\n\r\n\tusing BPMSoft.Core;\r\n\tusing BPMSoft.Core.Entities.Extensions;\r\n\tusing System;\r\n\tusing System.Collections.Generic;\r\n\tusing System.Drawing;\r\n\r\n\t#region Class: ChuPromoCohortStat\r\n\r\n\t/// <exclude/>\r\n\tpublic class ChuPromoCohortStat : BPMSoft.Core.Entities.Entity\r\n\t{\r\n\r\n\t\t#region Constructors: Public\r\n\r\n\t\tpublic ChuPromoCohortStat(UserConnection userConnection)\r\n\t\t\t: base(userConnection) {\r\n\t\t\tSchemaName = \"ChuPromoCohortStat\";\r\n\t\t}\r\n\r\n\t\tpublic ChuPromoCohortStat(BPMSoft.Core.Entities.Entity source)\r\n\t\t\t: base(source) {\r\n\t\t\tSchemaName = \"ChuPromoCohortStat\";\r\n\t\t\tthis.CopyEntityLookupProperties(source);\r\n\t\t}\r\n\r\n\t\t#endregion\r\n\r\n\t\t#region Properties: Public\r\n\r\n\t\t/// <summary>\r\n\t\t/// Id.\r\n\t\t/// </summary>\r\n\t\tpublic Guid Id {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<Guid>(\"Id\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"Id\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Дата создания.\r\n\t\t/// </summary>\r\n\t\tpublic DateTime CreatedOn {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<DateTime>(\"CreatedOn\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"CreatedOn\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <exclude/>\r\n\t\tpublic Guid CreatedById {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<Guid>(\"CreatedById\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"CreatedById\", value);\r\n\t\t\t\t_createdBy = null;\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <exclude/>\r\n\t\tpublic string CreatedByName {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<string>(\"CreatedByName\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"CreatedByName\", value);\r\n\t\t\t\tif (_createdBy != null) {\r\n\t\t\t\t\t_createdBy.Name = value;\r\n\t\t\t\t}\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\tprivate Contact _createdBy;\r\n\t\t/// <summary>\r\n\t\t/// Создал.\r\n\t\t/// </summary>\r\n\t\tpublic Contact CreatedBy {\r\n\t\t\tget {\r\n\t\t\t\treturn _createdBy ??\r\n\t\t\t\t\t(_createdBy = new Contact(LookupColumnEntities.GetEntity(\"CreatedBy\")));\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Дата изменения.\r\n\t\t/// </summary>\r\n\t\tpublic DateTime ModifiedOn {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<DateTime>(\"ModifiedOn\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ModifiedOn\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <exclude/>\r\n\t\tpublic Guid ModifiedById {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<Guid>(\"ModifiedById\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ModifiedById\", value);\r\n\t\t\t\t_modifiedBy = null;\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <exclude/>\r\n\t\tpublic string ModifiedByName {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<string>(\"ModifiedByName\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ModifiedByName\", value);\r\n\t\t\t\tif (_modifiedBy != null) {\r\n\t\t\t\t\t_modifiedBy.Name = value;\r\n\t\t\t\t}\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\tprivate Contact _modifiedBy;\r\n\t\t/// <summary>\r\n\t\t/// Изменил.\r\n\t\t/// </summary>\r\n\t\tpublic Contact ModifiedBy {\r\n\t\t\tget {\r\n\t\t\t\treturn _modifiedBy ??\r\n\t\t\t\t\t(_modifiedBy = new Contact(LookupColumnEntities.GetEntity(\"ModifiedBy\")));\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Название.\r\n\t\t/// </summary>\r\n\t\tpublic string Name {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<string>(\"Name\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"Name\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Описание.\r\n\t\t/// </summary>\r\n\t\tpublic string Description {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<string>(\"Description\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"Description\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Активные процессы.\r\n\t\t/// </summary>\r\n\t\tpublic int ProcessListeners {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<int>(\"ProcessListeners\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ProcessListeners\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Месяц когорты.\r\n\t\t/// </summary>\r\n\t\tpublic DateTime ChuCohortPeriod {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<DateTime>(\"ChuCohortPeriod\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ChuCohortPeriod\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <exclude/>\r\n\t\tpublic Guid ChuSourceId {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<Guid>(\"ChuSourceId\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ChuSourceId\", value);\r\n\t\t\t\t_chuSource = null;\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <exclude/>\r\n\t\tpublic string ChuSourceName {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<string>(\"ChuSourceName\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ChuSourceName\", value);\r\n\t\t\t\tif (_chuSource != null) {\r\n\t\t\t\t\t_chuSource.Name = value;\r\n\t\t\t\t}\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\tprivate ChuPromoSource _chuSource;\r\n\t\t/// <summary>\r\n\t\t/// Источник.\r\n\t\t/// </summary>\r\n\t\tpublic ChuPromoSource ChuSource {\r\n\t\t\tget {\r\n\t\t\t\treturn _chuSource ??\r\n\t\t\t\t\t(_chuSource = new ChuPromoSource(LookupColumnEntities.GetEntity(\"ChuSource\")));\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Выдано промокодов.\r\n\t\t/// </summary>\r\n\t\tpublic int ChuIssuedPromoCount {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<int>(\"ChuIssuedPromoCount\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ChuIssuedPromoCount\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Получателей.\r\n\t\t/// </summary>\r\n\t\tpublic int ChuRecipientsCount {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<int>(\"ChuRecipientsCount\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ChuRecipientsCount\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Активировано в том же месяце.\r\n\t\t/// </summary>\r\n\t\tpublic int ChuActivatedSameCount {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<int>(\"ChuActivatedSameCount\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ChuActivatedSameCount\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Активировано в следующем месяце.\r\n\t\t/// </summary>\r\n\t\tpublic int ChuActivatedNextCount {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<int>(\"ChuActivatedNextCount\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ChuActivatedNextCount\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Доля активации в том же месяце.\r\n\t\t/// </summary>\r\n\t\tpublic Decimal ChuSamePeriodRate {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<Decimal>(\"ChuSamePeriodRate\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ChuSamePeriodRate\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Доля активации в следующем месяце.\r\n\t\t/// </summary>\r\n\t\tpublic Decimal ChuNextPeriodRate {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<Decimal>(\"ChuNextPeriodRate\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ChuNextPeriodRate\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Рассчитано.\r\n\t\t/// </summary>\r\n\t\tpublic DateTime ChuCalculatedAt {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<DateTime>(\"ChuCalculatedAt\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ChuCalculatedAt\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// Когорта закрыта.\r\n\t\t/// </summary>\r\n\t\tpublic bool ChuCohortClosed {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<bool>(\"ChuCohortClosed\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ChuCohortClosed\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// В том же месяце, %.\r\n\t\t/// </summary>\r\n\t\tpublic Decimal ChuSamePeriodPercent {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<Decimal>(\"ChuSamePeriodPercent\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ChuSamePeriodPercent\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t/// <summary>\r\n\t\t/// В следующем месяце, %.\r\n\t\t/// </summary>\r\n\t\tpublic Decimal ChuNextPeriodPercent {\r\n\t\t\tget {\r\n\t\t\t\treturn GetTypedColumnValue<Decimal>(\"ChuNextPeriodPercent\");\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\tSetColumnValue(\"ChuNextPeriodPercent\", value);\r\n\t\t\t}\r\n\t\t}\r\n\r\n\t\t#endregion\r\n\r\n\t}\r\n\r\n\t#endregion\r\n\r\n}\r\n\r\n",
+    "handledEventNames": [],
+    "id": "0fcd2053-6d80-489c-856e-1aea8c9fae11",
+    "package": {
+      "type": 0,
+      "id": "00000000-0000-0000-0000-000000000000",
+      "uId": "6600b118-1896-39f4-6969-7f64874e5ea4",
+      "createdBy": null,
+      "modifiedBy": null,
+      "createdOn": null,
+      "modifiedOn": null,
+      "name": "Chugunova_package",
+      "position": 0,
+      "description": null,
+      "maintainer": null
+    },
+    "body": null,
+    "isReadOnly": false,
+    "isApdexMeasured": false,
+    "dependencies": null,
+    "uId": "57d63962-ab99-40a0-b4e1-4294a3707241",
+    "name": "ChuPromoCohortStat"
+  },
+  "success": true,
+  "errorInfo": null
+}

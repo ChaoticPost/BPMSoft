@@ -1,0 +1,22 @@
+import puppeteer from 'puppeteer';
+import fs from 'fs';
+import {boot,ensureFilterEdit} from './filterkit.mjs';
+const state=JSON.parse(fs.readFileSync('/tmp/bpmsoft-supervisor.state.json','utf8'));
+const browser=await puppeteer.launch({headless:true,args:['--no-sandbox','--disable-blink-features=AutomationControlled'],defaultViewport:{width:1600,height:1000}});
+const page=await browser.newPage(); page.setDefaultTimeout(120000);
+await boot(page,state);
+await ensureFilterEdit(page);
+const info=await page.evaluate(()=>{
+  const c=Ext.getCmp('filteredit');
+  const items=(c.items.items||c.items.getRange&&c.items.getRange()||[]);
+  const fe=items.find(i=>/FilterEdit/.test(i.xtype||i.$className||''));
+  if(!fe)return {err:'nofe'};
+  const fm=fe.filterManager;
+  const nodes=[];
+  const walk=(coll,depth)=>{(coll||[]).forEach(k=>{if(/CompareFilter/.test(k.$className||''))nodes.push({key:(k.key||'').slice(0,8),ct:k.comparisonType,en:k.isEnabled,val:k.rightExpression&&k.rightExpression.parameter?k.rightExpression.parameter.value:null});if(k.collection&&k.collection.items)walk(k.collection.items,depth+1);});};
+  walk(fm.filters&&fm.filters.collection?fm.filters.collection.items:[],0);
+  const domRules=Array.from(document.querySelectorAll('.filteredit-rule')).map(e=>(e.innerText||'').replace(/\s+/g,' ').slice(0,60));
+  return {nodes,domRules,fmEnabled:fm.filters?fm.filters.isEnabled:null};
+});
+console.log(JSON.stringify(info,null,1));
+await browser.close();

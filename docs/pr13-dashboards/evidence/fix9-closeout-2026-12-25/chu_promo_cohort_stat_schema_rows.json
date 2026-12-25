@@ -1,0 +1,32 @@
+{
+ "rowConfig": {
+  "Id": {
+   "dataValueType": 0
+  },
+  "Name": {
+   "dataValueType": 1
+  },
+  "ExtendParent": {
+   "dataValueType": 12
+  },
+  "ManagerName": {
+   "dataValueType": 1
+  },
+  "UId": {
+   "dataValueType": 0
+  }
+ },
+ "rows": [
+  {
+   "Name": "ChuPromoCohortStat",
+   "ExtendParent": false,
+   "ManagerName": "EntitySchemaManager",
+   "UId": "57d63962-ab99-40a0-b4e1-4294a3707241",
+   "Id": "eb0e952e-2bec-4566-a7e1-289a5eaa22db"
+  }
+ ],
+ "notFoundColumns": [],
+ "rowsAffected": 1,
+ "nextPrcElReady": false,
+ "success": true
+}

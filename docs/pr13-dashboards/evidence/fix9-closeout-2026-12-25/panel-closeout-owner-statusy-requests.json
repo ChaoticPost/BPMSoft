@@ -1,0 +1,182 @@
+[
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/QueryProfile"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/OmnichannelChatService/GetChats"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/OmnichannelChatService/GetUnreadChatsCount"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RightsService/GetCanExecuteOperation"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RemindingService/UpdateRemindingsCountersStart"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/OmnichannelOperatorService/GetCurrentState"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RightsService/GetSchemaReadRights"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RightsService/GetSchemaOperationRightLevel"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/NotificationInfoService/GetCounters"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/UserProfile"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/QueryProfile"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RightsService/GetCanExecuteOperation"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RightsService/GetCanExecuteOperation"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RightsService/GetSchemaOperationRightLevel"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RightsService/GetCanExecuteOperation"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/QueryProfile"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/QueryProfile"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RightsService/GetCanExecuteOperation"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RightsService/GetCanExecuteOperation"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/EntitySchemaManagerRequest"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/QueryProfile"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RightsService/GetCanExecuteOperation"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/UserProfile"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/QueryModuleDescriptors"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/UserProfile"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RightsService/GetSchemaRecordRightLevel"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RightsService/GetCanExecuteOperation"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/rest/RightsService/GetSchemaOperationRightLevel"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ },
+ {
+  "url": "https://study-mirea389.cloudbpm.ru/DataService/json/SyncReply/SelectQuery"
+ }
+]

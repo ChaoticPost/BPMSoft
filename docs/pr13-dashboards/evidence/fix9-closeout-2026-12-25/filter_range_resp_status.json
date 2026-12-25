@@ -1,0 +1,102 @@
+[
+ {
+  "status": 200,
+  "len": 216,
+  "hasPeriod": false,
+  "periods": [],
+  "ids": 1,
+  "snip": "{\"rowConfig\":{\"Id\":{\"dataValueType\":0},\"Position\":{\"dataValueType\":4}},\"rows\":[{\"Id\":\"f0723bc9-799c-486f-8724-5057d08a5d57\",\"Position\":21}],\"notFoundColumns\":[],\"rowsAffected\":1,\"nextPrcElReady\":false"
+ },
+ {
+  "status": 200,
+  "len": 315,
+  "hasPeriod": false,
+  "periods": [],
+  "ids": 0,
+  "snip": "{\"rowConfig\":{\"Year\":{\"dataValueType\":4},\"Month\":{\"dataValueType\":4},\"yAxis\":{\"dataValueType\":5,\"precision\":2}},\"rows\":[{\"Year\":2026,\"Month\":10,\"yAxis\":66.67},{\"Year\":2026,\"Month\":11,\"yAxis\":100.00},{"
+ },
+ {
+  "status": 200,
+  "len": 312,
+  "hasPeriod": false,
+  "periods": [],
+  "ids": 0,
+  "snip": "{\"rowConfig\":{\"Year\":{\"dataValueType\":4},\"Month\":{\"dataValueType\":4},\"yAxis\":{\"dataValueType\":5,\"precision\":2}},\"rows\":[{\"Year\":2026,\"Month\":10,\"yAxis\":66.67},{\"Year\":2026,\"Month\":11,\"yAxis\":0.00},{\"Y"
+ },
+ {
+  "status": 200,
+  "len": 288,
+  "hasPeriod": false,
+  "periods": [],
+  "ids": 0,
+  "snip": "{\"rowConfig\":{\"Year\":{\"dataValueType\":4},\"Month\":{\"dataValueType\":4},\"yAxis\":{\"dataValueType\":4}},\"rows\":[{\"Year\":2026,\"Month\":10,\"yAxis\":5},{\"Year\":2026,\"Month\":11,\"yAxis\":6},{\"Year\":2026,\"Month\":12,"
+ },
+ {
+  "status": 200,
+  "len": 288,
+  "hasPeriod": false,
+  "periods": [],
+  "ids": 0,
+  "snip": "{\"rowConfig\":{\"Year\":{\"dataValueType\":4},\"Month\":{\"dataValueType\":4},\"yAxis\":{\"dataValueType\":4}},\"rows\":[{\"Year\":2026,\"Month\":10,\"yAxis\":3},{\"Year\":2026,\"Month\":11,\"yAxis\":2},{\"Year\":2026,\"Month\":12,"
+ },
+ {
+  "status": 200,
+  "len": 288,
+  "hasPeriod": false,
+  "periods": [],
+  "ids": 0,
+  "snip": "{\"rowConfig\":{\"Year\":{\"dataValueType\":4},\"Month\":{\"dataValueType\":4},\"yAxis\":{\"dataValueType\":4}},\"rows\":[{\"Year\":2026,\"Month\":10,\"yAxis\":5},{\"Year\":2026,\"Month\":11,\"yAxis\":6},{\"Year\":2026,\"Month\":12,"
+ },
+ {
+  "status": 200,
+  "len": 314,
+  "hasPeriod": false,
+  "periods": [],
+  "ids": 0,
+  "snip": "{\"rowConfig\":{\"Year\":{\"dataValueType\":4},\"Month\":{\"dataValueType\":4},\"yAxis\":{\"dataValueType\":5,\"precision\":2}},\"rows\":[{\"Year\":2026,\"Month\":10,\"yAxis\":50.00},{\"Year\":2026,\"Month\":11,\"yAxis\":25.00},{\""
+ },
+ {
+  "status": 200,
+  "len": 312,
+  "hasPeriod": false,
+  "periods": [],
+  "ids": 0,
+  "snip": "{\"rowConfig\":{\"Year\":{\"dataValueType\":4},\"Month\":{\"dataValueType\":4},\"yAxis\":{\"dataValueType\":5,\"precision\":2}},\"rows\":[{\"Year\":2026,\"Month\":10,\"yAxis\":0.00},{\"Year\":2026,\"Month\":11,\"yAxis\":25.00},{\"Y"
+ },
+ {
+  "status": 200,
+  "len": 288,
+  "hasPeriod": false,
+  "periods": [],
+  "ids": 0,
+  "snip": "{\"rowConfig\":{\"Year\":{\"dataValueType\":4},\"Month\":{\"dataValueType\":4},\"yAxis\":{\"dataValueType\":4}},\"rows\":[{\"Year\":2026,\"Month\":10,\"yAxis\":3},{\"Year\":2026,\"Month\":11,\"yAxis\":3},{\"Year\":2026,\"Month\":12,"
+ },
+ {
+  "status": 200,
+  "len": 288,
+  "hasPeriod": false,
+  "periods": [],
+  "ids": 0,
+  "snip": "{\"rowConfig\":{\"Year\":{\"dataValueType\":4},\"Month\":{\"dataValueType\":4},\"yAxis\":{\"dataValueType\":4}},\"rows\":[{\"Year\":2026,\"Month\":10,\"yAxis\":2},{\"Year\":2026,\"Month\":11,\"yAxis\":1},{\"Year\":2026,\"Month\":12,"
+ },
+ {
+  "status": 200,
+  "len": 288,
+  "hasPeriod": false,
+  "periods": [],
+  "ids": 0,
+  "snip": "{\"rowConfig\":{\"Year\":{\"dataValueType\":4},\"Month\":{\"dataValueType\":4},\"yAxis\":{\"dataValueType\":4}},\"rows\":[{\"Year\":2026,\"Month\":10,\"yAxis\":2},{\"Year\":2026,\"Month\":11,\"yAxis\":4},{\"Year\":2026,\"Month\":12,"
+ },
+ {
+  "status": 200,
+  "len": 1228,
+  "hasPeriod": true,
+  "periods": [
+   "ChuCohortPeriod\":\"2026-10-01",
+   "ChuCohortPeriod\":\"2026-12-01",
+   "ChuCohortPeriod\":\"2026-11-01"
+  ],
+  "ids": 3,
+  "snip": "{\"rowConfig\":{\"Id\":{\"dataValueType\":0},\"ChuName\":{\"dataValueType\":1},\"ChuCalculatedAt\":{\"dataValueType\":7},\"ChuCohortPeriod\":{\"dataValueType\":8},\"ChuSource\":{\"dataValueType\":10,\"isLookup\":true,\"refere"
+ }
+]

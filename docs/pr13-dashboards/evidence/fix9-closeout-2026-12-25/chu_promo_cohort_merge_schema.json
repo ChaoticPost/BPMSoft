@@ -1,0 +1,10 @@
+[
+ {
+  "ExtendParent": false,
+  "UId": "d81a1643-e101-4885-a910-3572e6e2ff39",
+  "Name": "ChuPromoCohortMerge",
+  "ManagerName": "EntitySchemaManager",
+  "Caption": "Объединённая когортная статистика промокодов",
+  "Id": "7b3e2f0f-93c8-4971-b8c3-baf7357bb716"
+ }
+]

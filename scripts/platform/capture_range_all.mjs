@@ -1,0 +1,31 @@
+import puppeteer from 'puppeteer';
+import fs from 'fs';
+import {boot} from './filterkit.mjs';
+const state=JSON.parse(fs.readFileSync('/tmp/bpmsoft-supervisor.state.json','utf8'));
+const OUT='/Users/daria/Code/Projects/BPMSoft/docs/pr13-dashboards/evidence/fix9-closeout-2026-12-25';
+const browser=await puppeteer.launch({headless:true,args:['--no-sandbox','--disable-blink-features=AutomationControlled','--window-size=1600,1000'],defaultViewport:{width:1600,height:1000}});
+const page=await browser.newPage(); page.setDefaultTimeout(180000);
+const cap=[];
+page.on('request',req=>{const u=req.url();const pd=req.postData()||'';if(pd.includes('ChuPromoCohortStat')||u.includes('Dashboard')||u.includes('Chart'))cap.push({t:'req',u:u.slice(-90),body:pd.slice(0,2500)});});
+page.on('response',async res=>{const u=res.url();try{const t=await res.text();if(t.includes('ChuCohortPeriod')||t.includes('CohortMerge'))cap.push({t:'resp',u:u.slice(-90),status:res.status(),body:t.slice(0,8000)});}catch{}});
+await boot(page,state);
+await new Promise(r=>setTimeout(r,9000));
+await page.evaluate(()=>{const b=document.getElementById('view-button-GridDataView-wrapperEl');b&&b.dispatchEvent(new MouseEvent('click',{bubbles:true}));});
+await new Promise(r=>setTimeout(r,6000));
+cap.length=0;
+await page.evaluate(()=>{const b=document.getElementById('view-button-AnalyticsDataView-wrapperEl');b&&b.dispatchEvent(new MouseEvent('click',{bubbles:true}));});
+await new Promise(r=>setTimeout(r,40000));
+console.log('CAPTURED:',cap.length);
+const counts={};
+cap.forEach(c=>{const k=c.t+' '+(c.u||'').split('/').slice(-2).join('/');counts[k]=(counts[k]||0)+1;});
+console.log(JSON.stringify(counts,null,1));
+// for each resp, summarize periods + row count
+cap.filter(c=>c.t==='resp').forEach((c,i)=>{
+  const periods=[...new Set((c.body.match(/ChuCohortPeriod":"(2026-\d\d-01)/g)||[]))];
+  const merge=c.body.includes('CohortMerge');
+  const ids=(c.body.match(/"Id":"[0-9a-f-]{36}/g)||[]).length;
+  console.log('RESP',i,'url',c.u,'merge',merge,'periods',JSON.stringify(periods),'ids',ids,'len',c.body.length);
+});
+fs.writeFileSync(OUT+'/filter_range_netlog_all.json',JSON.stringify(cap,null,1));
+await page.screenshot({path:OUT+'/fix9-closeout-11b-filter-range-dashboard.png'});
+await browser.close();

@@ -1,0 +1,243 @@
+{
+  "administratedObject": {
+    "schema": "ChuPromoCohortStat",
+    "schemaRow": {
+      "ExtendParent": false,
+      "UId": "57d63962-ab99-40a0-b4e1-4294a3707241",
+      "Name": "ChuPromoCohortStat",
+      "ManagerName": "EntitySchemaManager",
+      "Caption": "Когортная статистика промокодов",
+      "Id": "eb0e952e-2bec-4566-a7e1-289a5eaa22db"
+    },
+    "http": 200,
+    "response": {
+      "administratedObject": {
+        "uId": "57d63962-ab99-40a0-b4e1-4294a3707241",
+        "name": "ChuPromoCohortStat",
+        "caption": "Когортная статистика промокодов",
+        "administratedByOperations": true,
+        "administratedByColumns": false,
+        "administratedByRecords": false,
+        "entitySchemaOperationsRights": [
+          {
+            "id": "0db2a642-f2f8-4c8c-b77d-cdd5aa474951",
+            "sysAdminUnit": {
+              "id": "4bb4fc6e-2294-49bf-b228-da85d8b97678",
+              "name": "ProfIT OWNER"
+            },
+            "position": 0,
+            "canAppend": false,
+            "canDelete": false,
+            "canEdit": false,
+            "canRead": true
+          }
+        ],
+        "entitySchemaRecordDefRights": [],
+        "entitySchemaColumnsRights": [],
+        "entityOperationGrantees": []
+      },
+      "success": true,
+      "errorInfo": null
+    }
+  },
+  "canManageLookupsOperation": [
+    {
+      "Id": "94d54c88-7ced-4ef0-a42b-91e78779bea2",
+      "Code": "CanManageLookups",
+      "Name": "Access to \"Lookups\" section",
+      "Description": ""
+    }
+  ],
+  "grantees": [
+    {
+      "Id": "5c855ea5-5833-e011-ac0a-00155d043205",
+      "SysAdminOperation": {
+        "value": "94d54c88-7ced-4ef0-a42b-91e78779bea2",
+        "displayValue": "Access to \"Lookups\" section",
+        "primaryImageValue": ""
+      },
+      "SysAdminUnit": {
+        "value": "83a43ebc-f36b-1410-298d-001e8c82bcad",
+        "displayValue": "Системные администраторы",
+        "primaryImageValue": ""
+      },
+      "CanExecute": true,
+      "Position": 33
+    },
+    {
+      "Id": "fcbb4a79-d47f-40ff-97f5-1f0c4c682b6a",
+      "SysAdminOperation": {
+        "value": "94d54c88-7ced-4ef0-a42b-91e78779bea2",
+        "displayValue": "Access to \"Lookups\" section",
+        "primaryImageValue": ""
+      },
+      "SysAdminUnit": {
+        "value": "ef35155c-c7db-485d-a9b1-b6a1f7d23412",
+        "displayValue": "Developer",
+        "primaryImageValue": ""
+      },
+      "CanExecute": true,
+      "Position": 0
+    },
+    {
+      "Id": "47be31da-791e-4a49-8f0c-92fa82b2977d",
+      "SysAdminOperation": {
+        "value": "94d54c88-7ced-4ef0-a42b-91e78779bea2",
+        "displayValue": "Access to \"Lookups\" section",
+        "primaryImageValue": ""
+      },
+      "SysAdminUnit": {
+        "value": "6c83b1d3-1e2e-4a3c-a0bf-bbfb3eb7a460",
+        "displayValue": "Administrator",
+        "primaryImageValue": ""
+      },
+      "CanExecute": true,
+      "Position": 0
+    },
+    {
+      "Id": "e769bfdd-7dea-434e-8a92-e3834ca031dd",
+      "SysAdminOperation": {
+        "value": "94d54c88-7ced-4ef0-a42b-91e78779bea2",
+        "displayValue": "Access to \"Lookups\" section",
+        "primaryImageValue": ""
+      },
+      "SysAdminUnit": {
+        "value": "7f3b869f-34f3-4f20-ab4d-7480a5fdf647",
+        "displayValue": "Supervisor",
+        "primaryImageValue": ""
+      },
+      "CanExecute": true,
+      "Position": 3
+    }
+  ],
+  "granteeUnits": [
+    {
+      "Id": "83a43ebc-f36b-1410-298d-001e8c82bcad",
+      "Name": "Системные администраторы",
+      "Active": true,
+      "SysAdminUnitTypeValue": 1,
+      "ParentRole": {
+        "value": "a29a3ba5-4b0d-de11-9a51-005056c00008",
+        "displayValue": "Все сотрудники",
+        "primaryImageValue": ""
+      },
+      "Account": "",
+      "Contact": ""
+    },
+    {
+      "Id": "7f3b869f-34f3-4f20-ab4d-7480a5fdf647",
+      "Name": "Supervisor",
+      "Active": true,
+      "SysAdminUnitTypeValue": 4,
+      "ParentRole": "",
+      "Account": "",
+      "Contact": {
+        "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+        "displayValue": "Чугунова Дарья Игоревна",
+        "primaryImageValue": ""
+      }
+    },
+    {
+      "Id": "ef35155c-c7db-485d-a9b1-b6a1f7d23412",
+      "Name": "Developer",
+      "Active": true,
+      "SysAdminUnitTypeValue": 6,
+      "ParentRole": {
+        "value": "cf7b8e27-b68e-4b7f-8acc-0e26d28f30c0",
+        "displayValue": "Constructor",
+        "primaryImageValue": ""
+      },
+      "Account": "",
+      "Contact": ""
+    },
+    {
+      "Id": "6c83b1d3-1e2e-4a3c-a0bf-bbfb3eb7a460",
+      "Name": "Administrator",
+      "Active": true,
+      "SysAdminUnitTypeValue": 6,
+      "ParentRole": {
+        "value": "cf7b8e27-b68e-4b7f-8acc-0e26d28f30c0",
+        "displayValue": "Constructor",
+        "primaryImageValue": ""
+      },
+      "Account": "",
+      "Contact": ""
+    }
+  ],
+  "sysUserInRole": [
+    {
+      "Id": "97157bf9-d29d-49a5-99a2-1b6ac52c5288",
+      "SysUser": {
+        "value": "7f3b869f-34f3-4f20-ab4d-7480a5fdf647",
+        "displayValue": "Supervisor",
+        "primaryImageValue": ""
+      },
+      "SysRole": {
+        "value": "83a43ebc-f36b-1410-298d-001e8c82bcad",
+        "displayValue": "Системные администраторы",
+        "primaryImageValue": ""
+      }
+    }
+  ],
+  "sysAdminUnitInRole": [
+    {
+      "Id": "cbe9ccd8-7e65-4a56-9de0-17c27f7c6893",
+      "SysAdminUnit": {
+        "value": "7f3b869f-34f3-4f20-ab4d-7480a5fdf647",
+        "displayValue": "Supervisor",
+        "primaryImageValue": ""
+      },
+      "SysAdminUnitRoleId": "7f3b869f-34f3-4f20-ab4d-7480a5fdf647",
+      "SourceAdminUnitId": "",
+      "Source": 1
+    },
+    {
+      "Id": "780c14d9-973f-42ba-9645-ccbe4105d03e",
+      "SysAdminUnit": {
+        "value": "7f3b869f-34f3-4f20-ab4d-7480a5fdf647",
+        "displayValue": "Supervisor",
+        "primaryImageValue": ""
+      },
+      "SysAdminUnitRoleId": "83a43ebc-f36b-1410-298d-001e8c82bcad",
+      "SourceAdminUnitId": "",
+      "Source": 2
+    }
+  ],
+  "adminUnitTypes": [
+    {
+      "Id": "f4044c41-df2b-e111-851e-00155d04c01d",
+      "Name": "Self-service portal user",
+      "Value": 5
+    },
+    {
+      "Id": "df93dcb9-6bd7-df11-9b2a-001d60e938c6",
+      "Name": "Organization",
+      "Value": 0
+    },
+    {
+      "Id": "b659f1c0-6bd7-df11-9b2a-001d60e938c6",
+      "Name": "Division",
+      "Value": 1
+    },
+    {
+      "Id": "b759f1c0-6bd7-df11-9b2a-001d60e938c6",
+      "Name": "Manager",
+      "Value": 2
+    },
+    {
+      "Id": "462e97c7-6bd7-df11-9b2a-001d60e938c6",
+      "Name": "Team",
+      "Value": 3
+    },
+    {
+      "Id": "472e97c7-6bd7-df11-9b2a-001d60e938c6",
+      "Name": "User",
+      "Value": 4
+    },
+    {
+      "Id": "625aca96-0293-4ab4-b7b1-37c9a6a42fed",
+      "Name": "Functional role",
+      "Value": 6
+    }
+  ]
+}

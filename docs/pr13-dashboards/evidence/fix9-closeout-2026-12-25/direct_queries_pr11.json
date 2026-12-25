@@ -1,0 +1,72 @@
+{
+  "rowId": "4039082a-d616-4e4d-9dac-267b2305b211",
+  "currentName": "2026-10 GAME",
+  "results": {
+    "PR11_OWNER": {
+      "login": {
+        "http": 200,
+        "code": 0,
+        "message": ""
+      },
+      "select": {
+        "http": 200,
+        "success": true,
+        "rows": 6,
+        "rowsAffected": 6,
+        "errorInfo": null,
+        "raw": null
+      },
+      "update_same_value": {
+        "http": 500,
+        "success": false,
+        "rowsAffected": -1,
+        "errorInfo": null,
+        "raw": null
+      }
+    },
+    "PR11_EMPLOYEE": {
+      "login": {
+        "http": 200,
+        "code": 0,
+        "message": ""
+      },
+      "select": {
+        "http": 200,
+        "success": true,
+        "rows": 0,
+        "rowsAffected": 0,
+        "errorInfo": null,
+        "raw": null
+      },
+      "update_same_value": {
+        "http": 200,
+        "success": true,
+        "rowsAffected": 0,
+        "errorInfo": null,
+        "raw": null
+      }
+    },
+    "PR11_NO_ROLE": {
+      "login": {
+        "http": 200,
+        "code": 0,
+        "message": ""
+      },
+      "select": {
+        "http": 200,
+        "success": true,
+        "rows": 0,
+        "rowsAffected": 0,
+        "errorInfo": null,
+        "raw": null
+      },
+      "update_same_value": {
+        "http": 200,
+        "success": true,
+        "rowsAffected": 0,
+        "errorInfo": null,
+        "raw": null
+      }
+    }
+  }
+}

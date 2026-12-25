@@ -1,0 +1,21 @@
+import puppeteer from 'puppeteer';
+import fs from 'fs';
+import {boot,BASE,SECTION_HASH} from './filterkit.mjs';
+const state=JSON.parse(fs.readFileSync('/tmp/bpmsoft-supervisor.state.json','utf8'));
+const browser=await puppeteer.launch({headless:true,args:['--no-sandbox','--disable-blink-features=AutomationControlled','--window-size=1600,1000'],defaultViewport:{width:1600,height:1000}});
+const page=await browser.newPage(); page.setDefaultTimeout(120000);
+const resps=[];
+page.on('response',async res=>{const u=res.url();if(u.includes('SyncReply/SelectQuery')){let t='';try{t=await res.text();}catch{}resps.push({s:res.status(),b:t});}});
+await boot(page,state);
+await page.goto(BASE+'/Nui/ViewModule.aspx'+SECTION_HASH,{waitUntil:'domcontentloaded'});
+await new Promise(r=>setTimeout(r,30000));
+await page.evaluate(()=>{const c=document.querySelector('.grid-dataview-container-wrapClass');if(c)c.scrollTop=9999;});
+await new Promise(r=>setTimeout(r,8000));
+console.log('total resps:',resps.length);
+resps.forEach((r,i)=>{
+  const isCohort=r.b.includes('ChuCohortPeriod')||r.b.includes('ChuPromoCohortStat')||r.b.includes('cohort');
+  const isErr=r.s!==200||/error|exception|fail/i.test(r.b.slice(0,300));
+  if(isCohort||isErr)console.log('R'+i,'status',r.s,'len',r.b.length,'cohort',isCohort,'|',r.b.slice(0,400));
+});
+await page.screenshot({path:'/tmp/sectdbg4.png'});
+await browser.close();

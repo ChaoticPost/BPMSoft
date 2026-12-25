@@ -1,0 +1,30 @@
+import puppeteer from 'puppeteer';
+import fs from 'fs';
+import {boot,ensureFilterEdit,addRuleViaUI,applyFilter,BASE} from './filterkit.mjs';
+const state=JSON.parse(fs.readFileSync('/tmp/bpmsoft-supervisor.state.json','utf8'));
+const OUT='/Users/daria/Code/Projects/BPMSoft/docs/pr13-dashboards/evidence/fix9-closeout-2026-12-25';
+const browser=await puppeteer.launch({headless:true,args:['--no-sandbox','--disable-blink-features=AutomationControlled','--window-size=1600,1000'],defaultViewport:{width:1600,height:1000}});
+const page=await browser.newPage(); page.setDefaultTimeout(120000);
+const chartResp=[];
+page.on('response',async res=>{const u=res.url();if(u.includes('SyncReply/SelectQuery')){try{const t=await res.text();if(t.includes('ChuPromoCohortStat'))chartResp.push(t.slice(0,2500));}catch{}}});
+await boot(page,state);
+await new Promise(r=>setTimeout(r,6000));
+// current state should be range filter (Oct-Nov). Verify + screenshot grid
+const cur=await page.evaluate(()=>{const t=document.body.innerText;const rules=Array.from(document.querySelectorAll('.filteredit-rule')).map(e=>(e.innerText||'').replace(/\s+/g,' ').slice(0,60));return {hasOct:/01\.10\.2026|октябр/i.test(t),hasNov:/01\.11\.2026|ноябр/i.test(t),hasDec:/01\.12\.2026|декабр/i.test(t),rules};});
+console.log('CURRENT:',JSON.stringify(cur));
+await page.evaluate(()=>{const b=document.getElementById('view-button-GridDataView-wrapperEl');b&&b.dispatchEvent(new MouseEvent('click',{bubbles:true}));});
+await new Promise(r=>setTimeout(r,9000));
+await page.screenshot({path:OUT+'/fix9-closeout-11-filter-range.png'});
+console.log('saved 11-filter-range (grid)');
+// switch to dashboard, capture range-filtered chart data
+chartResp.length=0;
+await page.evaluate(()=>{const b=document.getElementById('view-button-AnalyticsDataView-wrapperEl');b&&b.dispatchEvent(new MouseEvent('click',{bubbles:true}));});
+await new Promise(r=>setTimeout(r,16000));
+await new Promise(r=>setTimeout(r,6000));
+const periods=[...new Set(chartResp.join(' ').match(/"ChuCohortPeriod":"[^"]+"/g)||[])];
+const names=[...new Set(chartResp.join(' ').match(/"ChuName":"[^"]+"/g)||[])];
+console.log('RANGE CHART periods:',JSON.stringify(periods),'names:',JSON.stringify(names));
+await page.screenshot({path:OUT+'/fix9-closeout-11b-filter-range-dashboard.png'});
+console.log('saved 11b dashboard');
+fs.writeFileSync(OUT+'/filter_range_chart_resp.json',JSON.stringify(chartResp,null,1));
+await browser.close();

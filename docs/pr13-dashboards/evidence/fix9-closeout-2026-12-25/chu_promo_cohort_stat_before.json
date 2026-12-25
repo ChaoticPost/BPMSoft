@@ -1,0 +1,196 @@
+{
+  "rowConfig": {
+    "Id": {
+      "dataValueType": 0
+    },
+    "CreatedOn": {
+      "dataValueType": 7
+    },
+    "ModifiedOn": {
+      "dataValueType": 7
+    },
+    "ProcessListeners": {
+      "dataValueType": 4
+    },
+    "ChuCohortPeriod": {
+      "dataValueType": 8
+    },
+    "ChuSource": {
+      "dataValueType": 10,
+      "isLookup": true,
+      "referenceSchemaName": "ChuPromoSource"
+    },
+    "ChuIssuedPromoCount": {
+      "dataValueType": 4
+    },
+    "ChuRecipientsCount": {
+      "dataValueType": 4
+    },
+    "ChuActivatedSameCount": {
+      "dataValueType": 4
+    },
+    "ChuActivatedNextCount": {
+      "dataValueType": 4
+    },
+    "ChuSamePeriodRate": {
+      "dataValueType": 5,
+      "precision": 4
+    },
+    "ChuNextPeriodRate": {
+      "dataValueType": 5,
+      "precision": 4
+    },
+    "ChuSamePeriodPercent": {
+      "dataValueType": 5,
+      "precision": 2
+    },
+    "ChuNextPeriodPercent": {
+      "dataValueType": 5,
+      "precision": 2
+    },
+    "ChuCalculatedAt": {
+      "dataValueType": 7
+    },
+    "ChuCohortClosed": {
+      "dataValueType": 12
+    }
+  },
+  "rows": [
+    {
+      "Id": "0657deb7-f3e9-4afa-9883-0d590ce71050",
+      "CreatedOn": "2026-12-17T09:33:23.638",
+      "ModifiedOn": "2026-12-23T22:49:22.062",
+      "ProcessListeners": 0,
+      "ChuCohortPeriod": "2026-12-01T00:00:00.000",
+      "ChuSource": {
+        "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+        "displayValue": "TEST",
+        "primaryImageValue": ""
+      },
+      "ChuIssuedPromoCount": 2,
+      "ChuRecipientsCount": 2,
+      "ChuActivatedSameCount": 1,
+      "ChuActivatedNextCount": 0,
+      "ChuSamePeriodRate": 0.5,
+      "ChuNextPeriodRate": 0.0,
+      "ChuSamePeriodPercent": 50.0,
+      "ChuNextPeriodPercent": 0.0,
+      "ChuCalculatedAt": "2026-12-23T22:49:20.788",
+      "ChuCohortClosed": false
+    },
+    {
+      "Id": "4039082a-d616-4e4d-9dac-267b2305b211",
+      "CreatedOn": "2026-12-17T09:33:18.898",
+      "ModifiedOn": "2026-12-23T22:49:21.965",
+      "ProcessListeners": 0,
+      "ChuCohortPeriod": "2026-10-01T00:00:00.000",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuIssuedPromoCount": 4,
+      "ChuRecipientsCount": 3,
+      "ChuActivatedSameCount": 2,
+      "ChuActivatedNextCount": 2,
+      "ChuSamePeriodRate": 0.6667,
+      "ChuNextPeriodRate": 0.6667,
+      "ChuSamePeriodPercent": 66.67,
+      "ChuNextPeriodPercent": 66.67,
+      "ChuCalculatedAt": "2026-12-23T22:49:20.788",
+      "ChuCohortClosed": true
+    },
+    {
+      "Id": "2d4a510e-cb9e-46b9-85ee-3c4599e4a014",
+      "CreatedOn": "2026-12-17T09:33:22.221",
+      "ModifiedOn": "2026-12-23T22:49:22.036",
+      "ProcessListeners": 0,
+      "ChuCohortPeriod": "2026-11-01T00:00:00.000",
+      "ChuSource": {
+        "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+        "displayValue": "TEST",
+        "primaryImageValue": ""
+      },
+      "ChuIssuedPromoCount": 4,
+      "ChuRecipientsCount": 4,
+      "ChuActivatedSameCount": 1,
+      "ChuActivatedNextCount": 1,
+      "ChuSamePeriodRate": 0.25,
+      "ChuNextPeriodRate": 0.25,
+      "ChuSamePeriodPercent": 25.0,
+      "ChuNextPeriodPercent": 25.0,
+      "ChuCalculatedAt": "2026-12-23T22:49:20.788",
+      "ChuCohortClosed": false
+    },
+    {
+      "Id": "79f75e2f-4d2f-4899-8c57-548a13ee8abc",
+      "CreatedOn": "2026-12-17T09:33:21.181",
+      "ModifiedOn": "2026-12-23T22:49:22.023",
+      "ProcessListeners": 0,
+      "ChuCohortPeriod": "2026-11-01T00:00:00.000",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuIssuedPromoCount": 2,
+      "ChuRecipientsCount": 2,
+      "ChuActivatedSameCount": 2,
+      "ChuActivatedNextCount": 0,
+      "ChuSamePeriodRate": 1.0,
+      "ChuNextPeriodRate": 0.0,
+      "ChuSamePeriodPercent": 100.0,
+      "ChuNextPeriodPercent": 0.0,
+      "ChuCalculatedAt": "2026-12-23T22:49:20.788",
+      "ChuCohortClosed": false
+    },
+    {
+      "Id": "75fb9f8d-dc74-475e-97e6-7880927ff2e0",
+      "CreatedOn": "2026-12-17T09:33:22.847",
+      "ModifiedOn": "2026-12-23T22:49:22.046",
+      "ProcessListeners": 0,
+      "ChuCohortPeriod": "2026-12-01T00:00:00.000",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuIssuedPromoCount": 2,
+      "ChuRecipientsCount": 2,
+      "ChuActivatedSameCount": 1,
+      "ChuActivatedNextCount": 0,
+      "ChuSamePeriodRate": 0.5,
+      "ChuNextPeriodRate": 0.0,
+      "ChuSamePeriodPercent": 50.0,
+      "ChuNextPeriodPercent": 0.0,
+      "ChuCalculatedAt": "2026-12-23T22:49:20.788",
+      "ChuCohortClosed": false
+    },
+    {
+      "Id": "897821b3-5a9f-44e5-9cf6-ef71df9e77cb",
+      "CreatedOn": "2026-12-17T09:33:20.218",
+      "ModifiedOn": "2026-12-23T22:49:22.005",
+      "ProcessListeners": 0,
+      "ChuCohortPeriod": "2026-10-01T00:00:00.000",
+      "ChuSource": {
+        "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+        "displayValue": "TEST",
+        "primaryImageValue": ""
+      },
+      "ChuIssuedPromoCount": 2,
+      "ChuRecipientsCount": 2,
+      "ChuActivatedSameCount": 1,
+      "ChuActivatedNextCount": 0,
+      "ChuSamePeriodRate": 0.5,
+      "ChuNextPeriodRate": 0.0,
+      "ChuSamePeriodPercent": 50.0,
+      "ChuNextPeriodPercent": 0.0,
+      "ChuCalculatedAt": "2026-12-23T22:49:20.788",
+      "ChuCohortClosed": true
+    }
+  ],
+  "notFoundColumns": [],
+  "rowsAffected": 6,
+  "nextPrcElReady": false,
+  "success": true
+}

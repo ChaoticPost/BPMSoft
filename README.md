@@ -4,12 +4,12 @@
 
 Система записи — **BPMSoft** (объекты, процессы, роли, Insight). Заказная часть — публичные web/mobile-клиенты и **тонкий Integration API**: наружу отдаются только операции, которых нет в штатном клиенте платформы или которые нужны внешним системам (магазин, почтовый провайдер).
 
-В репозитории — интеграционные контракты, доменная и процессные модели, материалы реализации на учебном стенде BPMSoft и отчёты по практикам № 2–9.
+В репозитории — интеграционные контракты, доменная и процессные модели, материалы реализации на учебном стенде BPMSoft и отчёты по практикам № 2–13.
 
 [![smoke 14/14](https://img.shields.io/badge/smoke-14%2F14-brightgreen)](./docs/validation_log.txt)
 [![BPMN 11/11](https://img.shields.io/badge/BPMN-11%2F11-brightgreen)](./docs/pr5-bpmn/bpmn/)
 [![стенд: 24 объекта, 12 справочников](https://img.shields.io/badge/%D1%81%D1%82%D0%B5%D0%BD%D0%B4%3A%2024%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%B0%20%C2%B7%2012%20%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2-blue)](./docs/pr6-objects/bpmsoft/)
-[![отчёты: практики № 2–9](https://img.shields.io/badge/%D0%BE%D1%82%D1%87%D1%91%D1%82%D1%8B%3A%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8%20%E2%84%96%202%E2%80%939-blueviolet)](./docs/)
+[![отчёты: практики № 2–13](https://img.shields.io/badge/%D0%BE%D1%82%D1%87%D1%91%D1%82%D1%8B%3A%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8%20%E2%84%96%202%E2%80%9313-blueviolet)](./docs/)
 
 ## Что где лежит и зачем
 
@@ -21,7 +21,7 @@
 | Проследить, как идут процессы и где они стыкуются | [`docs/pr5-bpmn/bpmn/`](./docs/pr5-bpmn/bpmn/) | 11 редактируемых `.bpmn`: обзорная BPMN-00 собирает все детальные процессы; `Readme.md` — журнал правок по отзыву |
 | Повторить перенос модели на стенд BPMSoft | [`docs/pr6-objects/bpmsoft/`](./docs/pr6-objects/bpmsoft/) | Рабочая тетрадь по фазам: справочники → объекты → связи/UI → тесты; результат — 44 снимка стенда в `../images/p6/` |
 | Узнать, кто и с каким правом что делает | [`docs/pr7-raci/`](./docs/pr7-raci/) | RACI-матрица процессов E-1–E-7 → атомарные полномочия → роли и контекстные ограничения доступа |
-| Настроить владельческую отчётность R-1–R-4 | [`docs/pr9-reporting/`](./docs/pr9-reporting/) | Фактическая настройка дашбордов, проверочный протокол, фактические метрики и снимки стенда BPMSoft |
+| Понять требования к владельческой отчётности R-1–R-4 | [`docs/pr9-reporting/`](./docs/pr9-reporting/) | Метрики, измерения, правила расчёта и качества, контрольный набор, приёмочные проверки; фактическое оформление дашбордов — в ПР-13 |
 | Прогнать проверки самому | [`scripts/`](./scripts/) · [`scripts/bpmn/`](./scripts/bpmn/) | См. [«Проверка контрактов локально»](#проверка-контрактов-локально) и [«Процессы BPMN 2.0»](#процессы-bpmn-20); последний прогон — [`docs/validation_log.txt`](./docs/validation_log.txt) |
 | Открыть отчёт по конкретной практике | папка практики в [`docs/`](./docs/) | `.typ` и собранный PDF лежат рядом, вместе со скриншотами и исходниками |
 
@@ -35,7 +35,10 @@
 | [`docs/pr6-objects/`](./docs/pr6-objects/) | ПР-6: отчёт [`profit-objects-practice6.typ`](./docs/pr6-objects/profit-objects-practice6.typ) + PDF, тетрадь `bpmsoft/`, снимки `images/p6/` |
 | [`docs/pr7-raci/`](./docs/pr7-raci/) | ПР-7: отчёт [`profit-raci-practice7.typ`](./docs/pr7-raci/profit-raci-practice7.typ) + PDF, `RACI_distribution.png` |
 | [`docs/pr8-security/`](./docs/pr8-security/) | ПР-8: отчёт [`profit-security-practice8.typ`](./docs/pr8-security/profit-security-practice8.typ) + PDF, снимки `images/p8/` |
-| [`docs/pr9-reporting/`](./docs/pr9-reporting/) | ПР-9: отчёт [`profit-reporting-practice9.typ`](./docs/pr9-reporting/profit-reporting-practice9.typ) + PDF, промт [`bpmsoft-reporting-prompt.md`](./docs/pr9-reporting/bpmsoft-reporting-prompt.md), исходный отчёт выполнения в `source/`, 21 снимок `images/p9/` |
+| [`docs/pr9-reporting/`](./docs/pr9-reporting/) | ПР-9: отчёт [`profit-reporting-practice9.typ`](./docs/pr9-reporting/profit-reporting-practice9.typ) + PDF, требования и аналитическая модель отчётности, архивные снимки первого прототипа в `images/p9/`, процессинговая карта и доменная модель агрегированных данных в `diagrams/` |
+| [`docs/pr11-roles/`](./docs/pr11-roles/) | ПР-11: отчёт [`profit-roles-practice11.typ`](./docs/pr11-roles/profit-roles-practice11.typ) + PDF, перенос ролевой матрицы в роли, полномочия и порталы BPMSoft |
+| [`docs/pr12-bpm/`](./docs/pr12-bpm/) | ПР-12: отчёт [`profit-bpm-practice12.typ`](./docs/pr12-bpm/profit-bpm-practice12.typ) + PDF, перенос BPMN в бизнес-процессы, кейсы и бизнес-правила |
+| [`docs/pr13-dashboards/`](./docs/pr13-dashboards/) | ПР-13: отчёт [`profit-dashboards-practice13.typ`](./docs/pr13-dashboards/profit-dashboards-practice13.typ) + PDF, фактическое оформление требований отчётности в дашборды BPMSoft, протокол частичной корректировки стенда `fix9-2026-12-24.md` |
 | [`scripts/`](./scripts/) | Проверка контрактов: `check-specs.js`, `smoke-mock.js`, `run-evidence.sh` |
 
 Статус: спецификации прошли две проверки, комплект BPMN — одну; все замечания закрыты (разбор — в отчётах ПР-4 и ПР-5).

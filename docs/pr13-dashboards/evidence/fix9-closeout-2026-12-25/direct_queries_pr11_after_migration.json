@@ -1,0 +1,81 @@
+{
+ "PR11_OWNER": {
+  "login": {
+   "http": 200,
+   "code": 0
+  },
+  "odata": {
+   "http": 200,
+   "rows": 6,
+   "body": null
+  },
+  "selectquery": {
+   "http": 200,
+   "success": true,
+   "rows": 6,
+   "errorInfo": null,
+   "responseStatus": null
+  },
+  "update_same_value": {
+   "http": 500,
+   "success": false,
+   "rowsAffected": -1,
+   "errorInfo": null,
+   "responseStatus": {
+    "ErrorCode": "SecurityException",
+    "Message": "ProfIT: закрытая строка когорты изменяется только контролируемым пересчётом",
+    "Errors": []
+   }
+  }
+ },
+ "PR11_EMPLOYEE": {
+  "login": {
+   "http": 200,
+   "code": 0
+  },
+  "odata": {
+   "http": 200,
+   "rows": 0,
+   "body": null
+  },
+  "selectquery": {
+   "http": 200,
+   "success": true,
+   "rows": 0,
+   "errorInfo": null,
+   "responseStatus": null
+  },
+  "update_same_value": {
+   "http": 200,
+   "success": true,
+   "rowsAffected": 0,
+   "errorInfo": null,
+   "responseStatus": null
+  }
+ },
+ "PR11_NO_ROLE": {
+  "login": {
+   "http": 200,
+   "code": 0
+  },
+  "odata": {
+   "http": 200,
+   "rows": 0,
+   "body": null
+  },
+  "selectquery": {
+   "http": 200,
+   "success": true,
+   "rows": 0,
+   "errorInfo": null,
+   "responseStatus": null
+  },
+  "update_same_value": {
+   "http": 200,
+   "success": true,
+   "rowsAffected": 0,
+   "errorInfo": null,
+   "responseStatus": null
+  }
+ }
+}

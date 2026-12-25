@@ -1,0 +1,113 @@
+@startuml
+
+left to right direction
+hide methods
+skinparam shadowing false
+skinparam linetype ortho
+skinparam packageStyle rectangle
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Arial
+skinparam ClassFontSize 10
+skinparam PackageFontSize 11
+skinparam ArrowFontSize 9
+skinparam NoteFontSize 9
+skinparam nodesep 30
+skinparam ranksep 42
+
+package "Операционные данные" #E9F2FB {
+  class "ChuPromoCode" as Promo {
+    +Id: UUID
+    +ChuCode: String
+    +ChuRecipientEmail: String
+    +ChuSentAt: DateTime [0..1]
+    +ChuActivatedAt: DateTime [0..1]
+    +ChuCancelledAt: DateTime [0..1]
+    +ChuAnnulledAt: DateTime [0..1]
+    +ChuExpiresAt: DateTime [0..1]
+  }
+
+  class "ChuPromoSource" as Source <<lookup>> {
+    +Code: String
+    +Name: String
+  }
+
+  class "ChuPromoStatus" as Status <<lookup>> {
+    +Code: String
+    +Name: String
+  }
+}
+
+package "Аналитический слой" #EFF8E9 {
+  class "Месяц когорты" as CohortMonth <<logical>> {
+    +firstDay: Date
+    +calendarMonth: String
+  }
+
+  class "ChuPromoCohortStat" as Stat {
+    +Name: String
+    +ChuCohortPeriod: Date
+    +ChuIssuedPromoCount: Integer
+    +ChuRecipientsCount: Integer
+    +ChuActivatedSameCount: Integer
+    +ChuActivatedNextCount: Integer
+    +ChuSamePeriodRate: Decimal, 4 знака
+    +ChuNextPeriodRate: Decimal, 4 знака
+    +ChuSamePeriodPercent: Decimal, 2 знака
+    +ChuNextPeriodPercent: Decimal, 2 знака
+    +ChuCalculatedAt: DateTime
+    +ChuCohortClosed: Boolean
+  }
+}
+
+Promo "0..*" --> "1" Source : ChuSource
+Promo "0..*" --> "1" Status : ChuStatus
+Stat "0..*" --> "1" Source : ChuSource
+Stat "0..*" --> "1" CohortMonth : ChuCohortPeriod
+Promo "0..*" ..> "0..1" Stat : образует когорту
+
+note bottom of Stat
+Одна строка соответствует паре
+«месяц выдачи, источник».
+Текущий прототип BPMSoft: BaseLookup.
+Целевое требование: BaseEntity,
+так как объект не является справочником.
+
+ChuIssuedPromoCount: число выданных кодов.
+ChuRecipientsCount: число уникальных email.
+ChuActivatedSameCount и ChuActivatedNextCount:
+числители R-3 и R-4.
+
+Rate хранит долю от 0 до 1
+и является источником истины.
+Percent равен Rate × 100, служит
+для корректного отображения графика
+и не редактируется независимо.
+
+Проверки строки: числители не больше
+знаменателя, доли и проценты
+соответствуют счетчикам, период
+является первым днем месяца.
+
+Повтор пары период + источник запрещен
+индексом IUChuPromoCohortPeriodSource.
+end note
+
+note bottom of CohortMonth
+Логическое измерение.
+Отдельный справочник на стенде не создан.
+Первое число месяца хранится
+в ChuCohortPeriod.
+end note
+
+note bottom of Promo
+Исходный факт выдачи и жизненного цикла.
+Промокод с пустым ChuSentAt
+не входит в знаменатель когорты.
+
+Для R-1 и R-2 используется напрямую.
+Для R-3 и R-4 агрегируется по месяцу
+ChuSentAt, источнику и уникальному email.
+end note
+
+
+@enduml

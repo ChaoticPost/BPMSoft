@@ -1,0 +1,78 @@
+{
+ "rowConfig": {
+  "Id": {
+   "dataValueType": 0
+  },
+  "ChuName": {
+   "dataValueType": 1
+  },
+  "ChuCohortPeriod": {
+   "dataValueType": 8
+  },
+  "ChuSamePeriodPercent": {
+   "dataValueType": 5,
+   "precision": 2
+  },
+  "ChuNextPeriodPercent": {
+   "dataValueType": 5,
+   "precision": 2
+  },
+  "ChuIssuedPromoTotal": {
+   "dataValueType": 4
+  },
+  "ChuRecipientsTotal": {
+   "dataValueType": 4
+  },
+  "ChuActivatedSameTotal": {
+   "dataValueType": 4
+  },
+  "ChuActivatedNextTotal": {
+   "dataValueType": 4
+  },
+  "ChuCalculatedAt": {
+   "dataValueType": 7
+  }
+ },
+ "rows": [
+  {
+   "Id": "29c80b19-48bd-4128-86e0-166bff159cfb",
+   "ChuName": "2026-11",
+   "ChuCohortPeriod": "2026-11-01T00:00:00.000",
+   "ChuSamePeriodPercent": 50.0,
+   "ChuNextPeriodPercent": 16.67,
+   "ChuIssuedPromoTotal": 6,
+   "ChuRecipientsTotal": 6,
+   "ChuActivatedSameTotal": 3,
+   "ChuActivatedNextTotal": 1,
+   "ChuCalculatedAt": "2026-12-25T00:00:00.000"
+  },
+  {
+   "Id": "db6de4bf-0852-45d3-bc3e-3a7f074def08",
+   "ChuName": "2026-12",
+   "ChuCohortPeriod": "2026-12-01T00:00:00.000",
+   "ChuSamePeriodPercent": 50.0,
+   "ChuNextPeriodPercent": 0.0,
+   "ChuIssuedPromoTotal": 4,
+   "ChuRecipientsTotal": 4,
+   "ChuActivatedSameTotal": 2,
+   "ChuActivatedNextTotal": 0,
+   "ChuCalculatedAt": "2026-12-25T00:00:00.000"
+  },
+  {
+   "Id": "82685a8e-4c8b-485f-92a2-a75ff57836d5",
+   "ChuName": "2026-10",
+   "ChuCohortPeriod": "2026-10-01T00:00:00.000",
+   "ChuSamePeriodPercent": 60.0,
+   "ChuNextPeriodPercent": 40.0,
+   "ChuIssuedPromoTotal": 6,
+   "ChuRecipientsTotal": 5,
+   "ChuActivatedSameTotal": 3,
+   "ChuActivatedNextTotal": 2,
+   "ChuCalculatedAt": "2026-12-25T00:00:00.000"
+  }
+ ],
+ "notFoundColumns": [],
+ "rowsAffected": 3,
+ "nextPrcElReady": false,
+ "success": true
+}

@@ -1,0 +1,14 @@
+import puppeteer from 'puppeteer';
+import fs from 'fs';
+import {boot,BASE,SECTION_HASH} from './filterkit.mjs';
+const state=JSON.parse(fs.readFileSync('/tmp/bpmsoft-supervisor.state.json','utf8'));
+const browser=await puppeteer.launch({headless:true,args:['--no-sandbox','--disable-blink-features=AutomationControlled']});
+const page=await browser.newPage(); page.setDefaultTimeout(120000);
+const scripts=[];
+page.on('response',async res=>{const u=res.url();if(/SectionModuleV2|CohortStat.*Section|section.*cohort/i.test(u)){let t='';try{t=await res.text();}catch{}scripts.push({u:u.slice(-120),len:t.length,head:t.slice(0,150)});}});
+await boot(page,state);
+await page.goto(BASE+'/Nui/ViewModule.aspx'+SECTION_HASH,{waitUntil:'domcontentloaded'});
+await new Promise(r=>setTimeout(r,20000));
+console.log('scripts:',scripts.length);
+scripts.forEach(s=>console.log(s.u,'len',s.len,'|',s.head.slice(0,100)));
+await browser.close();

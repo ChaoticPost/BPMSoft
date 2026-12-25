@@ -1,0 +1,60 @@
+@startuml
+
+top to bottom direction
+skinparam shadowing false
+skinparam nodesep 28
+skinparam ranksep 24
+skinparam defaultFontName Arial
+skinparam RectangleFontSize 11
+skinparam PackageFontSize 12
+skinparam ArrowFontSize 10
+skinparam NoteFontSize 10
+skinparam linetype ortho
+skinparam packageStyle rectangle
+
+package "Операционный слой" #E9F2FB {
+  rectangle "ChuPromoCode\nкод, получатель, источник, статус\nChuSentAt, ChuActivatedAt" as Promo
+  rectangle "ChuPromoSource\nGAME, TEST" as Source
+  rectangle "ChuPromoStatus\nжизненный цикл промокода" as Status
+}
+
+package "Когортная обработка" #FFF5E8 {
+  rectangle "1. Отбор выданных записей\nChuSentAt заполнено\nучебный фильтр префикса RPT-" as Extract
+  rectangle "2. Формирование когорт\nмесяц ChuSentAt + источник" as Cohort
+  rectangle "3. Расчет показателей\nнормализация и дедупликация email,\nсравнение месяцев\nсчетчики, доли, проценты" as Calc
+}
+
+package "Аналитическое хранилище" #EFF8E9 {
+  rectangle "ChuPromoCohortStat\nстрока на пару месяц + источник\nпериод + источник уникальны" as Mart
+  rectangle "Контроль качества\nчислители не больше знаменателя\nдоли и проценты согласованы\nуникальный индекс, права OWNER" as Quality
+}
+
+package "Представление" #F3E9F7 {
+  rectangle "R-1. Текущие статусы\nR-2. Динамика выдачи\nпрямой запрос к ChuPromoCode" as R12
+  rectangle "R-3. Активация в том же периоде\nR-4. Активация в следующем периоде\nзапрос к ChuPromoCohortStat\nинтерактивный фильтр периода" as R34
+}
+
+Source --> Promo : источник
+Status --> Promo : статус
+Promo -down-> Extract
+Extract -down-> Cohort
+Cohort -down-> Calc
+Calc -right-> Mart
+Mart -down-> Quality
+Quality -down-> R34 : допуск к публикации
+Promo ..> R12
+
+note right of Calc
+Учебный прототип: строки
+рассчитаны и введены вручную.
+Повторная настройка должна
+расширить контрольный набор
+и реализовать проверки.
+
+Промышленный регламент:
+автоматический пересчет,
+закрытие когорт после окна R-4,
+журнал версий.
+end note
+
+@enduml

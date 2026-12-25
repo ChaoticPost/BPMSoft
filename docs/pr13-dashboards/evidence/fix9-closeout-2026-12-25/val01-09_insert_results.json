@@ -1,0 +1,50 @@
+{
+ "VAL-01_same_gt_recip": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":\"5\",\"message\":\"ProfIT: число активаций не может превышать число получателей\",\"innererror\":{\"message\":\"ProfIT: число активаций не может превышать число получателей\",\"type\":\"System.Security.SecurityException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Post(EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Controllers/GenericODa"
+ },
+ "VAL-02_next_gt_recip": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":\"5\",\"message\":\"ProfIT: число активаций не может превышать число получателей\",\"innererror\":{\"message\":\"ProfIT: число активаций не может превышать число получателей\",\"type\":\"System.Security.SecurityException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Post(EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Controllers/GenericODa"
+ },
+ "VAL-03_rate_wrong": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":\"5\",\"message\":\"ProfIT: доля активации в том же месяце не совпадает с расчётом\",\"innererror\":{\"message\":\"ProfIT: доля активации в том же месяце не совпадает с расчётом\",\"type\":\"System.Security.SecurityException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Post(EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Controllers/Generi"
+ },
+ "VAL-04_nextrate_wrong": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":\"5\",\"message\":\"ProfIT: доля активации в следующем месяце не совпадает с расчётом\",\"innererror\":{\"message\":\"ProfIT: доля активации в следующем месяце не совпадает с расчётом\",\"type\":\"System.Security.SecurityException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Post(EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Controllers/"
+ },
+ "VAL-05_percent_wrong": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":\"5\",\"message\":\"ProfIT: процент активации в том же месяце не совпадает с долей\",\"innererror\":{\"message\":\"ProfIT: процент активации в том же месяце не совпадает с долей\",\"type\":\"System.Security.SecurityException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Post(EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Controllers/Generi"
+ },
+ "VAL-06_nextpct_wrong": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":\"5\",\"message\":\"ProfIT: процент активации в следующем месяце не совпадает с долей\",\"innererror\":{\"message\":\"ProfIT: процент активации в следующем месяце не совпадает с долей\",\"type\":\"System.Security.SecurityException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Post(EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Controllers/"
+ },
+ "VAL-07_zero_denom": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":\"5\",\"message\":\"ProfIT: число получателей когорты должно быть положительным\",\"innererror\":{\"message\":\"ProfIT: число получателей когорты должно быть положительным\",\"type\":\"System.Security.SecurityException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Post(EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Controllers/GenericOData"
+ },
+ "VAL-08a_negative": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":\"5\",\"message\":\"ProfIT: счётчики когорты не могут быть отрицательными\",\"innererror\":{\"message\":\"ProfIT: счётчики когорты не могут быть отрицательными\",\"type\":\"System.Security.SecurityException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Post(EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Controllers/GenericODataController.c"
+ },
+ "VAL-08b_issued_lt_rec": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":\"5\",\"message\":\"ProfIT: выданных промокодов не может быть меньше числа получателей\",\"innererror\":{\"message\":\"ProfIT: выданных промокодов не может быть меньше числа получателей\",\"type\":\"System.Security.SecurityException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Post(EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Controller"
+ },
+ "VAL-09_bad_period": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":\"5\",\"message\":\"ProfIT: период когорты должен быть первым числом месяца\",\"innererror\":{\"message\":\"ProfIT: период когорты должен быть первым числом месяца\",\"type\":\"System.Security.SecurityException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Post(EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Controllers/GenericODataControll"
+ },
+ "VAL-11_duplicate": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":null,\"message\":\"Колонка по пути ChuSourceId не найдена в схеме ChuPromoCohortStat.\",\"innererror\":{\"message\":\"Колонка по пути ChuSourceId не найдена в схеме ChuPromoCohortStat.\",\"type\":\"BPMSoft.Common.ItemNotFoundException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Post(EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Contro"
+ },
+ "POS_valid_insert": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":null,\"message\":\"Колонка по пути ChuSourceId не найдена в схеме ChuPromoCohortStat.\",\"innererror\":{\"message\":\"Колонка по пути ChuSourceId не найдена в схеме ChuPromoCohortStat.\",\"type\":\"BPMSoft.Common.ItemNotFoundException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Post(EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Contro"
+ }
+}

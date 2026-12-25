@@ -1,0 +1,10 @@
+{
+ "VAL-10a_update_closed": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":\"5\",\"message\":\"ProfIT: закрытая строка когорты изменяется только контролируемым пересчётом\",\"innererror\":{\"message\":\"ProfIT: закрытая строка когорты изменяется только контролируемым пересчётом\",\"type\":\"System.Security.SecurityException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Patch(Guid key, EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/L"
+ },
+ "VAL-10b_delete_closed": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":\"5\",\"message\":\"ProfIT: закрытая строка когорты изменяется только контролируемым пересчётом\",\"innererror\":{\"message\":\"ProfIT: закрытая строка когорты изменяется только контролируемым пересчётом\",\"type\":\"System.Security.SecurityException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Delete(Guid key) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Co"
+ }
+}

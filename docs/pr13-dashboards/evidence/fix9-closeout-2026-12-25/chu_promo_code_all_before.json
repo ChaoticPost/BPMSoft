@@ -1,0 +1,570 @@
+{
+  "rowConfig": {
+    "Id": {
+      "dataValueType": 0
+    },
+    "ChuCode": {
+      "dataValueType": 1
+    },
+    "ChuSource": {
+      "dataValueType": 10,
+      "isLookup": true,
+      "referenceSchemaName": "ChuPromoSource"
+    },
+    "ChuStatus": {
+      "dataValueType": 10,
+      "isLookup": true,
+      "referenceSchemaName": "ChuPromoStatus"
+    },
+    "ChuRecipientEmail": {
+      "dataValueType": 1
+    },
+    "ChuSentAt": {
+      "dataValueType": 7
+    },
+    "ChuExpiresAt": {
+      "dataValueType": 7
+    },
+    "ChuActivatedAt": {
+      "dataValueType": 7
+    },
+    "ChuAnnulledAt": {
+      "dataValueType": 7
+    },
+    "ChuAnnulmentReason": {
+      "dataValueType": 10,
+      "isLookup": true,
+      "referenceSchemaName": "ChuAnnulmentReason"
+    },
+    "CreatedOn": {
+      "dataValueType": 7
+    },
+    "ModifiedOn": {
+      "dataValueType": 7
+    }
+  },
+  "rows": [
+    {
+      "Id": "afaa3c4c-8718-42fc-9104-079398e60f30",
+      "ChuCode": "TEST_PR6_GAME_001",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "8cfb9e4c-ccee-46a6-a4c5-72eacc6827de",
+        "displayValue": "CREATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "promo@example.invalid",
+      "ChuSentAt": "",
+      "ChuExpiresAt": "",
+      "ChuActivatedAt": "",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-11-13T16:42:27.324",
+      "ModifiedOn": "2026-11-13T16:42:27.324"
+    },
+    {
+      "Id": "c4e285b2-0623-4151-b1da-0c3788bae9c1",
+      "ChuCode": "RPT-G-1001",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "f45797ac-628d-40f6-b4a6-30444c3b8010",
+        "displayValue": "ACTIVATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-g-1001@example.invalid",
+      "ChuSentAt": "2026-10-01T07:00:00.000",
+      "ChuExpiresAt": "2026-11-15T07:00:00.000",
+      "ChuActivatedAt": "2026-10-12T15:00:00.000",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-17T09:33:06.419",
+      "ModifiedOn": "2026-12-17T09:33:06.419"
+    },
+    {
+      "Id": "ce0134aa-fb27-4747-94ce-0fd491078146",
+      "ChuCode": "TEST_PR8_REVIEW_GAME",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "8cfb9e4c-ccee-46a6-a4c5-72eacc6827de",
+        "displayValue": "CREATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "review-a@example.invalid",
+      "ChuSentAt": "",
+      "ChuExpiresAt": "",
+      "ChuActivatedAt": "",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-11-20T17:48:16.748",
+      "ModifiedOn": "2026-11-20T17:48:16.748"
+    },
+    {
+      "Id": "d144d26b-4e95-4bbb-9c36-2f3997fe1339",
+      "ChuCode": "RPT-T-1202",
+      "ChuSource": {
+        "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+        "displayValue": "TEST",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "f45797ac-628d-40f6-b4a6-30444c3b8010",
+        "displayValue": "ACTIVATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-t-1202@example.invalid",
+      "ChuSentAt": "2026-12-08T07:00:00.000",
+      "ChuExpiresAt": "2027-01-22T07:00:00.000",
+      "ChuActivatedAt": "2026-12-15T09:00:00.000",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-17T09:33:16.729",
+      "ModifiedOn": "2026-12-17T09:33:16.729"
+    },
+    {
+      "Id": "23de32b5-ccc4-4b5c-9f5f-30e19b603610",
+      "ChuCode": "RPT-G-1002",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "f45797ac-628d-40f6-b4a6-30444c3b8010",
+        "displayValue": "ACTIVATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-g-1002@example.invalid",
+      "ChuSentAt": "2026-10-05T07:00:00.000",
+      "ChuExpiresAt": "2026-11-19T07:00:00.000",
+      "ChuActivatedAt": "2026-11-05T09:00:00.000",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-17T09:33:07.373",
+      "ModifiedOn": "2026-12-17T09:33:07.373"
+    },
+    {
+      "Id": "531b279d-5ea7-49e5-b40f-4db8e94aaa08",
+      "ChuCode": "TEST_PR8_REVIEW_TEST",
+      "ChuSource": {
+        "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+        "displayValue": "TEST",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "8cfb9e4c-ccee-46a6-a4c5-72eacc6827de",
+        "displayValue": "CREATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "review-test@example.invalid",
+      "ChuSentAt": "",
+      "ChuExpiresAt": "",
+      "ChuActivatedAt": "",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-11-20T17:48:31.610",
+      "ModifiedOn": "2026-11-20T17:48:31.610"
+    },
+    {
+      "Id": "081b6220-7bad-49a8-ad0a-5358171f624a",
+      "ChuCode": "RPT-G-1202",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "8035d149-7243-49f0-9106-680788b0deab",
+        "displayValue": "CANCELLED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-g-1202@example.invalid",
+      "ChuSentAt": "2026-12-06T07:00:00.000",
+      "ChuExpiresAt": "2027-01-20T07:00:00.000",
+      "ChuActivatedAt": "",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-17T09:33:15.218",
+      "ModifiedOn": "2026-12-17T09:33:15.218"
+    },
+    {
+      "Id": "c7f5eeb9-5760-4421-baf5-55dd215ac5d5",
+      "ChuCode": "RPT-G-1101",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "f45797ac-628d-40f6-b4a6-30444c3b8010",
+        "displayValue": "ACTIVATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-g-1101@example.invalid",
+      "ChuSentAt": "2026-11-03T07:00:00.000",
+      "ChuExpiresAt": "2026-12-18T07:00:00.000",
+      "ChuActivatedAt": "2026-11-15T09:00:00.000",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-17T09:33:10.141",
+      "ModifiedOn": "2026-12-17T09:33:10.141"
+    },
+    {
+      "Id": "79e9691b-b60f-472e-b95f-624d61cb3c1a",
+      "ChuCode": "RPT-G-1201",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "f45797ac-628d-40f6-b4a6-30444c3b8010",
+        "displayValue": "ACTIVATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-g-1201@example.invalid",
+      "ChuSentAt": "2026-12-02T07:00:00.000",
+      "ChuExpiresAt": "2027-01-16T07:00:00.000",
+      "ChuActivatedAt": "2026-12-10T09:00:00.000",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-17T09:33:13.856",
+      "ModifiedOn": "2026-12-17T09:33:13.856"
+    },
+    {
+      "Id": "2b3dcdb0-1edb-47a2-8ad6-76323f58a001",
+      "ChuCode": "RPT-T-1104",
+      "ChuSource": {
+        "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+        "displayValue": "TEST",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "ba9e92e3-ce2c-4f0f-b9d3-e8b90c855228",
+        "displayValue": "ANNULLED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-quality-03@example.invalid",
+      "ChuSentAt": "2026-11-10T07:00:00.000",
+      "ChuExpiresAt": "2026-12-10T07:00:00.000",
+      "ChuActivatedAt": "",
+      "ChuAnnulledAt": "2026-12-10T07:05:00.000",
+      "ChuAnnulmentReason": {
+        "value": "3ce0e449-467e-4bde-9214-f12547f4b223",
+        "displayValue": "VALIDITY_EXPIRED",
+        "primaryImageValue": ""
+      },
+      "CreatedOn": "2026-12-23T21:53:22.006",
+      "ModifiedOn": "2026-12-23T21:53:22.006"
+    },
+    {
+      "Id": "290513f9-149f-4a80-a868-7a4e41f2e7d9",
+      "ChuCode": "RPT-G-1003",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "f45797ac-628d-40f6-b4a6-30444c3b8010",
+        "displayValue": "ACTIVATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-quality-01@example.invalid",
+      "ChuSentAt": "2026-10-10T07:00:00.000",
+      "ChuExpiresAt": "2026-11-24T07:00:00.000",
+      "ChuActivatedAt": "2026-10-20T15:00:00.000",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-23T21:53:18.607",
+      "ModifiedOn": "2026-12-23T21:53:18.607"
+    },
+    {
+      "Id": "c8b98b7c-4b92-481b-92c6-7b65051876dd",
+      "ChuCode": "TEST_PR8_AUDIT",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "8035d149-7243-49f0-9106-680788b0deab",
+        "displayValue": "CANCELLED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "promo-pr8@example.invalid",
+      "ChuSentAt": "",
+      "ChuExpiresAt": "",
+      "ChuActivatedAt": "",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-11-16T15:30:57.754",
+      "ModifiedOn": "2026-11-16T15:31:21.623"
+    },
+    {
+      "Id": "f93ce9bd-4ff4-4521-86ec-8e70b42d4150",
+      "ChuCode": "RPT-G-1004",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "f45797ac-628d-40f6-b4a6-30444c3b8010",
+        "displayValue": "ACTIVATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-quality-01@example.invalid",
+      "ChuSentAt": "2026-10-12T07:00:00.000",
+      "ChuExpiresAt": "2026-11-26T07:00:00.000",
+      "ChuActivatedAt": "2026-11-05T12:00:00.000",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-23T21:53:19.902",
+      "ModifiedOn": "2026-12-23T21:53:19.902"
+    },
+    {
+      "Id": "b1270850-bec9-44d7-8094-933c4710cded",
+      "ChuCode": "RPT-T-1102",
+      "ChuSource": {
+        "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+        "displayValue": "TEST",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "ba9e92e3-ce2c-4f0f-b9d3-e8b90c855228",
+        "displayValue": "ANNULLED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-t-1102@example.invalid",
+      "ChuSentAt": "2026-11-12T07:00:00.000",
+      "ChuExpiresAt": "2026-12-12T07:00:00.000",
+      "ChuActivatedAt": "",
+      "ChuAnnulledAt": "2026-12-12T07:05:00.000",
+      "ChuAnnulmentReason": {
+        "value": "3ce0e449-467e-4bde-9214-f12547f4b223",
+        "displayValue": "VALIDITY_EXPIRED",
+        "primaryImageValue": ""
+      },
+      "CreatedOn": "2026-12-17T09:33:12.813",
+      "ModifiedOn": "2026-12-17T09:33:12.813"
+    },
+    {
+      "Id": "18fc2a9b-7965-4927-881b-a951258ac922",
+      "ChuCode": "RPT-T-1002",
+      "ChuSource": {
+        "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+        "displayValue": "TEST",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "ba9e92e3-ce2c-4f0f-b9d3-e8b90c855228",
+        "displayValue": "ANNULLED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-t-1002@example.invalid",
+      "ChuSentAt": "2026-10-07T07:00:00.000",
+      "ChuExpiresAt": "2026-11-06T07:00:00.000",
+      "ChuActivatedAt": "",
+      "ChuAnnulledAt": "2026-11-06T07:05:00.000",
+      "ChuAnnulmentReason": {
+        "value": "3ce0e449-467e-4bde-9214-f12547f4b223",
+        "displayValue": "VALIDITY_EXPIRED",
+        "primaryImageValue": ""
+      },
+      "CreatedOn": "2026-12-17T09:33:09.003",
+      "ModifiedOn": "2026-12-17T09:33:09.003"
+    },
+    {
+      "Id": "46a988fd-f484-431c-8d29-c62ebafbf60d",
+      "ChuCode": "RPT-T-1103",
+      "ChuSource": {
+        "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+        "displayValue": "TEST",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "f45797ac-628d-40f6-b4a6-30444c3b8010",
+        "displayValue": "ACTIVATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-quality-02@example.invalid",
+      "ChuSentAt": "2026-11-15T07:00:00.000",
+      "ChuExpiresAt": "2026-12-30T07:00:00.000",
+      "ChuActivatedAt": "2026-11-20T09:00:00.000",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-23T21:53:21.096",
+      "ModifiedOn": "2026-12-23T21:53:21.096"
+    },
+    {
+      "Id": "5612a701-f67e-4a99-b64b-cc6b1b51a04f",
+      "ChuCode": "RPT-G-1102",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "f45797ac-628d-40f6-b4a6-30444c3b8010",
+        "displayValue": "ACTIVATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-g-1102@example.invalid",
+      "ChuSentAt": "2026-11-07T07:00:00.000",
+      "ChuExpiresAt": "2026-12-22T07:00:00.000",
+      "ChuActivatedAt": "2026-11-25T09:00:00.000",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-17T09:33:11.200",
+      "ModifiedOn": "2026-12-17T09:33:11.200"
+    },
+    {
+      "Id": "2efef0b5-09a8-4603-8d5e-cf99eae06913",
+      "ChuCode": "TEST_PR8_CANCEL",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "8035d149-7243-49f0-9106-680788b0deab",
+        "displayValue": "CANCELLED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "promo-pr8@example.invalid",
+      "ChuSentAt": "",
+      "ChuExpiresAt": "",
+      "ChuActivatedAt": "",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-11-16T14:05:37.988",
+      "ModifiedOn": "2026-11-16T15:10:36.522"
+    },
+    {
+      "Id": "8a17ffba-bfa2-4c0f-a4d8-e6ddc01ce4c6",
+      "ChuCode": "TEST_PR6_UI_GAME_002",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "8cfb9e4c-ccee-46a6-a4c5-72eacc6827de",
+        "displayValue": "CREATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "ui-demo@example.invalid",
+      "ChuSentAt": "",
+      "ChuExpiresAt": "",
+      "ChuActivatedAt": "",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-11-13T18:02:05.289",
+      "ModifiedOn": "2026-11-13T18:02:09.589"
+    },
+    {
+      "Id": "e8fcb8ca-9bcb-4526-91c5-eb63c697fbad",
+      "ChuCode": "RPT-T-1201",
+      "ChuSource": {
+        "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+        "displayValue": "TEST",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "713e1857-557d-4a2d-a5a5-1b87fdc030bf",
+        "displayValue": "READY_TO_ACTIVATE",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-t-1201@example.invalid",
+      "ChuSentAt": "2026-12-03T07:00:00.000",
+      "ChuExpiresAt": "2027-01-17T07:00:00.000",
+      "ChuActivatedAt": "",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-17T09:33:16.081",
+      "ModifiedOn": "2026-12-17T09:33:16.081"
+    },
+    {
+      "Id": "86d229d4-6733-409c-85e7-fa62478e28d7",
+      "ChuCode": "RPT-G-1203",
+      "ChuSource": {
+        "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+        "displayValue": "GAME",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "8cfb9e4c-ccee-46a6-a4c5-72eacc6827de",
+        "displayValue": "CREATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-g-1203@example.invalid",
+      "ChuSentAt": "",
+      "ChuExpiresAt": "",
+      "ChuActivatedAt": "",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-17T09:33:17.343",
+      "ModifiedOn": "2026-12-17T09:33:17.343"
+    },
+    {
+      "Id": "285c3fb6-5d35-4577-b5e4-fc7194a5b855",
+      "ChuCode": "RPT-T-1001",
+      "ChuSource": {
+        "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+        "displayValue": "TEST",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "f45797ac-628d-40f6-b4a6-30444c3b8010",
+        "displayValue": "ACTIVATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-t-1001@example.invalid",
+      "ChuSentAt": "2026-10-03T07:00:00.000",
+      "ChuExpiresAt": "2026-11-17T07:00:00.000",
+      "ChuActivatedAt": "2026-10-21T12:00:00.000",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-17T09:33:08.199",
+      "ModifiedOn": "2026-12-17T09:33:08.199"
+    },
+    {
+      "Id": "f764e700-4357-486c-a2b2-fde9265b7629",
+      "ChuCode": "RPT-T-1101",
+      "ChuSource": {
+        "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+        "displayValue": "TEST",
+        "primaryImageValue": ""
+      },
+      "ChuStatus": {
+        "value": "f45797ac-628d-40f6-b4a6-30444c3b8010",
+        "displayValue": "ACTIVATED",
+        "primaryImageValue": ""
+      },
+      "ChuRecipientEmail": "rpt-t-1101@example.invalid",
+      "ChuSentAt": "2026-11-05T07:00:00.000",
+      "ChuExpiresAt": "2026-12-20T07:00:00.000",
+      "ChuActivatedAt": "2026-12-02T09:00:00.000",
+      "ChuAnnulledAt": "",
+      "ChuAnnulmentReason": "",
+      "CreatedOn": "2026-12-17T09:33:11.843",
+      "ModifiedOn": "2026-12-17T09:33:11.843"
+    }
+  ],
+  "notFoundColumns": [],
+  "rowsAffected": 23,
+  "nextPrcElReady": false,
+  "success": true
+}

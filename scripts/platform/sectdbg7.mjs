@@ -1,0 +1,15 @@
+import puppeteer from 'puppeteer';
+import fs from 'fs';
+import {boot,BASE,SECTION_HASH} from './filterkit.mjs';
+const state=JSON.parse(fs.readFileSync('/tmp/bpmsoft-supervisor.state.json','utf8'));
+const browser=await puppeteer.launch({headless:true,args:['--no-sandbox','--disable-blink-features=AutomationControlled','--window-size=1600,1000'],defaultViewport:{width:1600,height:1000}});
+const page=await browser.newPage(); page.setDefaultTimeout(120000);
+const reqs=[];
+page.on('request',req=>{const pd=req.postData()||'';if(pd.includes('"rootSchemaName":"ChuPromoCohortStat"'))reqs.push(pd);});
+page.on('response',async res=>{const u=res.url();if(u.includes('SyncReply/SelectQuery')){let t='';try{t=await res.text();}catch{}if(t.includes('rowsAffected')&&t.includes('ChuName'))reqs.push('RESP>>>'+t.slice(0,2000));}});
+await boot(page,state);
+await page.goto(BASE+'/Nui/ViewModule.aspx'+SECTION_HASH,{waitUntil:'domcontentloaded'});
+await new Promise(r=>setTimeout(r,30000));
+console.log('cohort reqs:',reqs.length);
+reqs.forEach((r,i)=>{if(r.startsWith('RESP'))console.log('==RESP',i,r.slice(0,300));else{try{const q=JSON.parse(r);console.log('==REQ',i,'qk',q.queryKind,'cols:',Object.keys(q.columns?.items||{}).join(','),'filters:',JSON.stringify(q.filters).slice(0,300));}catch(e){console.log('==REQ',i,'unparsed',r.slice(0,200));}}});
+await browser.close();

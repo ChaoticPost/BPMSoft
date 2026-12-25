@@ -1,0 +1,20 @@
+@startuml
+
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam StateFontSize 15
+skinparam ArrowFontSize 12
+
+state "DRAFT\nЧерновик" as DRAFT #E9F2FB
+state "ON_APPROVAL\nНа согласовании" as APPR #FFF2DB
+state "PUBLISHED\nОпубликована" as PUBL #E9F6ED
+state "ARCHIVED\nАрхивная" as ARCH #F0F0F0
+
+[*] --> DRAFT : создание\nсотрудником
+DRAFT -right-> APPR : направление\nна согласование
+APPR -down-> PUBL : виза одобрена\nпроверка пройдена
+APPR -left-> DRAFT : виза отклонена\nдоработка
+PUBL -right-> ARCH : архивирование\nвладельцем
+ARCH --> [*]
+
+@enduml

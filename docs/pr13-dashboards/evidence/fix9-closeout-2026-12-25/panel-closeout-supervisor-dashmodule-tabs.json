@@ -1,0 +1,147 @@
+[
+ {
+  "marker": "Дашборд менеджера",
+  "txt": "Дашборд менеджера",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Дашборд менеджера",
+  "txt": "Дашборд менеджера",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Доска почета",
+  "txt": "Доска почета",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Итоги кампаний",
+  "txt": "Итоги кампаний",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Итоги мероприятий",
+  "txt": "Итоги мероприятий",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Итоги по лидам",
+  "txt": "Итоги по лидам",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Итоги Email-рассылок",
+  "txt": "Итоги Email-рассылок",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Ключевые показатели",
+  "txt": "Ключевые показатели",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Лидеры недели",
+  "txt": "Лидеры недели",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Лидеры продаж",
+  "txt": "Лидеры продаж",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Лидеры продаж",
+  "txt": "Лидеры продаж",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Лицензии",
+  "txt": "Лицензии",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Обратная связь",
+  "txt": "Обратная связь",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Общая информация",
+  "txt": "Общая информация",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Пульс продаж",
+  "txt": "Пульс продаж",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Пульс продаж",
+  "txt": "Пульс продаж",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Текущее состояние",
+  "txt": "Текущее состояние",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Управление заказами",
+  "txt": "Управление заказами",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Управление лидами",
+  "txt": "Управление лидами",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Управление обращениями",
+  "txt": "Управление обращениями",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "Управление продажами",
+  "txt": "Управление продажами",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "KPIs за тeкущий месяц",
+  "txt": "KPIs за тeкущий месяц",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "ProfIT. Активация когорт",
+  "txt": "ProfIT. Активация когорт",
+  "cls": "ts-box-sizing "
+ },
+ {
+  "marker": "ProfIT. Контроль данных",
+  "txt": "ProfIT. Контроль данных",
+  "cls": "ts-box-sizing ts-tabpanel-active-item"
+ },
+ {
+  "marker": "Reminder",
+  "txt": "",
+  "cls": "ts-box-sizing  ts-tabpanel-active-item ts-imagetabpanel-requ"
+ },
+ {
+  "marker": "Esn",
+  "txt": "",
+  "cls": "ts-box-sizing  ts-imagetabpanel-required"
+ },
+ {
+  "marker": "Visa",
+  "txt": "",
+  "cls": "ts-box-sizing  ts-imagetabpanel-required"
+ },
+ {
+  "marker": "Anniversary",
+  "txt": "",
+  "cls": "ts-box-sizing  ts-imagetabpanel-required"
+ },
+ {
+  "marker": "System",
+  "txt": "",
+  "cls": "ts-box-sizing  ts-imagetabpanel-required"
+ }
+]

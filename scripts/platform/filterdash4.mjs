@@ -1,0 +1,45 @@
+import puppeteer from 'puppeteer';
+import fs from 'fs';
+import {boot,ensureFilterEdit,addRuleViaUI,applyFilter,BASE} from './filterkit.mjs';
+const state=JSON.parse(fs.readFileSync('/tmp/bpmsoft-supervisor.state.json','utf8'));
+const VALUE=process.argv[2]||'2026-11-01';
+const browser=await puppeteer.launch({headless:true,args:['--no-sandbox','--disable-blink-features=AutomationControlled','--window-size=1600,1000'],defaultViewport:{width:1600,height:1000}});
+const page=await browser.newPage(); page.setDefaultTimeout(120000);
+const netlog=[];
+page.on('request',r=>{const pd=r.postData()||'';const m=r.method();if(m==='POST'&&pd)netlog.push({t:'req',u:r.url().slice(-80),pd:pd.slice(0,1200)});});
+page.on('response',async res=>{const u=res.url();try{const t=await res.text();if(t&&(t.includes('Cohort')||t.includes('cohort')||t.includes('ChuPromo')||t.includes('2026-1')))netlog.push({t:'resp',u:u.slice(-80),body:t.slice(0,1500)});}catch{}});
+await boot(page,state);
+const ready=await ensureFilterEdit(page);
+console.log('ready:',ready);
+if(!ready){await browser.close();process.exit(1);}
+const added=await addRuleViaUI(page,'Месяц когорты');
+console.log('added:',added);
+if(!added){await browser.close();process.exit(1);}
+await new Promise(r=>setTimeout(r,2000));
+const setRes=await page.evaluate((val)=>{
+  const c=Ext.getCmp('filteredit');
+  const items=(c.items.items||c.items.getRange&&c.items.getRange()||[]);
+  const fe=items.find(i=>/FilterEdit/.test(i.xtype||i.$className||''));
+  if(!fe)return {err:'no fe'};
+  const fm=fe.filterManager;
+  const node=fm.filters.collection.items.find(k=>/CompareFilter/.test(k.$className||''));
+  if(!node)return {err:'no node'};
+  node.comparisonType=3;
+  fm.provider.setRightExpressionValue(node,new Date(val+'T00:00:00'),null,8);
+  return {ok:true};
+},VALUE);
+console.log('set:',JSON.stringify(setRes));
+await applyFilter(page);
+await new Promise(r=>setTimeout(r,9000));
+const grid=await page.evaluate(()=>{const t=document.body.innerText;return {hasNov:/01\.11\.2026|ноябр/i.test(t),hasOct:/01\.10\.2026|октябр/i.test(t),hasDec:/01\.12\.2026|декабр/i.test(t)};});
+console.log('GRID:',JSON.stringify(grid));
+netlog.length=0;
+await page.evaluate(()=>{const b=document.getElementById('view-button-AnalyticsDataView-wrapperEl');b&&b.dispatchEvent(new MouseEvent('click',{bubbles:true}));});
+await new Promise(r=>setTimeout(r,18000));
+console.log('NETLOG:',netlog.length);
+netlog.forEach((n,i)=>{console.log('===',i,n.t,n.u);console.log((n.pd||n.body||'').slice(0,700));});
+fs.writeFileSync('/tmp/filterdash4_netlog.json',JSON.stringify(netlog,null,1));
+const dash=await page.evaluate(()=>{const t=document.body.innerText;const w=Array.from(document.querySelectorAll('[class*=widget],[class*=chart],[class*=kpi],[class*=dashboard]')).map(e=>(e.innerText||'').replace(/\s+/g,' ').slice(0,150)).filter(Boolean).slice(0,15);return {hasNov:/ноябр|11\.2026|2026-11/i.test(t),hasOct:/октябр|10\.2026|2026-10/i.test(t),hasDec:/декабр|12\.2026|2026-12/i.test(t),w};});
+console.log('DASH:',JSON.stringify(dash).slice(0,2500));
+await page.screenshot({path:'/tmp/filterdash4.png'});
+await browser.close();

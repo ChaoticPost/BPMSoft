@@ -1,0 +1,10 @@
+{
+ "VAL-11": {
+  "http": 500,
+  "body": "{\"error\":{\"code\":\"5\",\"message\":\"ProfIT: пара период когорты и источник уже существует\",\"innererror\":{\"message\":\"ProfIT: пара период когорты и источник уже существует\",\"type\":\"System.Security.SecurityException\",\"stacktrace\":\"   at BPMSoft.WebHost.Controllers.GenericODataController`1.Post(EdmEntityObject item) in /builds/bpmsoft/core/TSBpm/Src/Lib/BPMSoft.WebHost/Controllers/GenericODataController.c"
+ },
+ "POS": {
+  "http": 201,
+  "body": "{\"@odata.context\":\"https://study-mirea389.cloudbpm.ru/odata/$metadata#ChuPromoCohortStat/$entity\",\"Id\":\"42d8f940-2ab8-4ac8-88f1-9c73bace6a1d\",\"CreatedOn\":\"2026-12-24T23:44:25.6945497Z\",\"CreatedById\":\"410006e1-ca4e-4502-a9ec-e54d922d2c00\",\"ModifiedOn\":\"2026-12-24T23:44:25.6945611Z\",\"ModifiedById\":\"410006e1-ca4e-4502-a9ec-e54d922d2c00\",\"ProcessListeners\":0,\"ChuCohortPeriod\":\"2027-06-01T21:00:00Z\",\"C"
+ }
+}
