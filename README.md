@@ -21,7 +21,7 @@
 | Проследить, как идут процессы и где они стыкуются | [`docs/pr5-bpmn/bpmn/`](./docs/pr5-bpmn/bpmn/) | 11 редактируемых `.bpmn`: обзорная BPMN-00 собирает все детальные процессы; `Readme.md` — журнал правок по отзыву |
 | Повторить перенос модели на стенд BPMSoft | [`docs/pr6-objects/bpmsoft/`](./docs/pr6-objects/bpmsoft/) | Рабочая тетрадь по фазам: справочники → объекты → связи/UI → тесты; результат — 44 снимка стенда в `../images/p6/` |
 | Узнать, кто и с каким правом что делает | [`docs/pr7-raci/`](./docs/pr7-raci/) | RACI-матрица процессов E-1–E-7 → атомарные полномочия → роли и контекстные ограничения доступа |
-| Понять требования к владельческой отчётности R-1–R-4 | [`docs/pr9-reporting/`](./docs/pr9-reporting/) | Метрики, измерения, правила расчёта и качества, контрольный набор, приёмочные проверки; фактическое оформление дашбордов — в ПР-13 |
+| Понять требования к владельческой отчётности R-1–R-4 | [`docs/pr7-reporting/`](./docs/pr7-reporting/) | Метрики, измерения, правила расчёта и качества, контрольный набор, приёмочные проверки; фактическое оформление дашбордов — в ПР-11 |
 | Прогнать проверки самому | [`scripts/`](./scripts/) · [`scripts/bpmn/`](./scripts/bpmn/) | См. [«Проверка контрактов локально»](#проверка-контрактов-локально) и [«Процессы BPMN 2.0»](#процессы-bpmn-20); последний прогон — [`docs/validation_log.txt`](./docs/validation_log.txt) |
 | Открыть отчёт по конкретной практике | папка практики в [`docs/`](./docs/) | `.typ` и собранный PDF лежат рядом, вместе со скриншотами и исходниками |
 
@@ -35,10 +35,10 @@
 | [`docs/pr6-objects/`](./docs/pr6-objects/) | ПР-6: отчёт [`profit-objects-practice6.typ`](./docs/pr6-objects/profit-objects-practice6.typ) + PDF, тетрадь `bpmsoft/`, снимки `images/p6/` |
 | [`docs/pr7-raci/`](./docs/pr7-raci/) | ПР-7: отчёт [`profit-raci-practice7.typ`](./docs/pr7-raci/profit-raci-practice7.typ) + PDF, `RACI_distribution.png` |
 | [`docs/pr8-security/`](./docs/pr8-security/) | ПР-8: отчёт [`profit-security-practice8.typ`](./docs/pr8-security/profit-security-practice8.typ) + PDF, снимки `images/p8/` |
-| [`docs/pr9-reporting/`](./docs/pr9-reporting/) | ПР-9: отчёт [`profit-reporting-practice9.typ`](./docs/pr9-reporting/profit-reporting-practice9.typ) + PDF, требования и аналитическая модель отчётности, архивные снимки первого прототипа в `images/p9/`, процессинговая карта и доменная модель агрегированных данных в `diagrams/` |
-| [`docs/pr11-roles/`](./docs/pr11-roles/) | ПР-11: отчёт [`profit-roles-practice11.typ`](./docs/pr11-roles/profit-roles-practice11.typ) + PDF, перенос ролевой матрицы в роли, полномочия и порталы BPMSoft |
-| [`docs/pr12-bpm/`](./docs/pr12-bpm/) | ПР-12: отчёт [`profit-bpm-practice12.typ`](./docs/pr12-bpm/profit-bpm-practice12.typ) + PDF, перенос BPMN в бизнес-процессы, кейсы и бизнес-правила |
-| [`docs/pr13-dashboards/`](./docs/pr13-dashboards/) | ПР-13: отчёт [`profit-dashboards-practice13.typ`](./docs/pr13-dashboards/profit-dashboards-practice13.typ) + PDF, фактическое оформление требований отчётности в дашборды BPMSoft, протокол частичной корректировки стенда `fix9-2026-12-24.md` |
+| [`docs/pr7-reporting/`](./docs/pr7-reporting/) | ПР-7: отчёт [`profit-reporting-practice7.typ`](./docs/pr7-reporting/profit-reporting-practice7.typ) + PDF, требования и аналитическая модель отчётности, архивные снимки первого прототипа в `images/p9/`, процессинговая карта и доменная модель агрегированных данных в `diagrams/` |
+| [`docs/pr9-roles/`](./docs/pr9-roles/) | ПР-9: отчёт [`profit-roles-practice9.typ`](./docs/pr9-roles/profit-roles-practice9.typ) + PDF, перенос ролевой матрицы в роли, полномочия и порталы BPMSoft |
+| [`docs/pr10-bpm/`](./docs/pr10-bpm/) | ПР-10: отчёт [`profit-bpm-practice10.typ`](./docs/pr10-bpm/profit-bpm-practice10.typ) + PDF, перенос BPMN в бизнес-процессы, кейсы и бизнес-правила |
+| [`docs/pr11-dashboards/`](./docs/pr11-dashboards/) | ПР-11: отчёт [`profit-dashboards-practice11.typ`](./docs/pr11-dashboards/profit-dashboards-practice11.typ) + PDF, фактическое оформление требований отчётности в дашборды BPMSoft, протокол частичной корректировки стенда `fix9-2026-12-24.md` |
 | [`scripts/`](./scripts/) | Проверка контрактов: `check-specs.js`, `smoke-mock.js`, `run-evidence.sh` |
 
 Статус: спецификации прошли две проверки, комплект BPMN — одну; все замечания закрыты (разбор — в отчётах ПР-4 и ПР-5).

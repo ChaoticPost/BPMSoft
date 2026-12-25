@@ -91,7 +91,7 @@ def make(path, fname, text):
 
 base = Path("/Users/daria/Code/Projects/BPMSoft/docs")
 for fname, txt in P12.items():
-    make(base / "pr12-bpm/images/p12", fname, txt)
+    make(base / "pr10-bpm/images/p12", fname, txt)
 for fname, txt in P13.items():
-    make(base / "pr13-dashboards/images/p13", fname, txt)
+    make(base / "pr11-dashboards/images/p13", fname, txt)
 print("done")
