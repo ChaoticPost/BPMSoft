@@ -260,7 +260,7 @@ OData-пробы показывают ограничение уровня сер
 
 ## 6. Файлы доказательств
 
-Все новые снимки в `docs/pr11-roles/images/p11/`:
+Все новые снимки в `docs/pr9-roles/images/p11/`:
 
 - fix11-ev-01-users-pr11-grid.png — раздел «Пользователи», фильтр PR11
 - fix11-ev-02-user-PR11_OWNER-card-roles.png — карточка PR11_OWNER, роли

@@ -1,4 +1,4 @@
-#include "header11.typ"
+#include "header9.typ"
 // ProfIT, практическая работа №9. Роли, полномочия, права доступа и порталы.
 // Рядом с файлом должны лежать header11.typ, images/flag.png, images/p11/*.png и diagrams/*.svg.
 #set page(paper: "a4", margin: (left: 2.5cm, right: 1.7cm, top: 2.1cm, bottom: 2cm), numbering: "1")
