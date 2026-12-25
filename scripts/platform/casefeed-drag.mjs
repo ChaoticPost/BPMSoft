@@ -1,0 +1,36 @@
+import puppeteer from 'puppeteer';
+import fs from 'fs';
+const [, , stateFile, hash, shotPrefix, fromIdx, toIdx] = process.argv;
+const fi=parseInt(fromIdx||'0',10), ti=parseInt(toIdx||'2',10);
+const BASE = 'https://study-mirea389.cloudbpm.ru';
+const state = JSON.parse(fs.readFileSync(stateFile, 'utf8'));
+const browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox','--disable-blink-features=AutomationControlled','--window-size=1600,1000'], defaultViewport:{width:1600,height:1000}});
+const page = await browser.newPage();
+page.setDefaultTimeout(120000);
+const cap=[];
+page.on('request', r => { const u=r.url(); if(r.method()==='POST'&&/Dcm|Stage|Case|EntityData|Update|Save/i.test(u)) cap.push({url:u.replace(BASE,''),req:(r.postData()||'').slice(0,500)}); });
+await page.setCookie(...state.cookies);
+await page.goto(BASE + '/Nui/ViewModule.aspx', { waitUntil: 'domcontentloaded' });
+await page.evaluate((entries) => { for (const {name,value} of entries) localStorage.setItem(name,value); }, state.origins[0].localStorage);
+await page.reload({ waitUntil: 'domcontentloaded' });
+await page.waitForFunction(() => document.body.innerText.length>100, { timeout: 120000 });
+await new Promise(r=>setTimeout(r,5000));
+await page.evaluate((h)=>{location.hash=h;}, hash);
+await new Promise(r=>setTimeout(r,25000));
+cap.length=0;
+const items = await page.evaluate(() => [...document.querySelectorAll('.stage-item')].map(e=>{const r=e.getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2,cls:e.className};}));
+console.log('items:',JSON.stringify(items));
+const a=items[fi], b=items[ti];
+// drag from stage fi to stage ti with intermediate moves
+await page.mouse.move(a.x,a.y); await new Promise(r=>setTimeout(r,300));
+await page.mouse.down(); await new Promise(r=>setTimeout(r,200));
+for(let i=1;i<=10;i++){ await page.mouse.move(a.x+(b.x-a.x)*i/10, a.y+(b.y-a.y)*i/10+Math.sin(i)*3); await new Promise(r=>setTimeout(r,60)); }
+await new Promise(r=>setTimeout(r,400));
+await page.mouse.up();
+await new Promise(r=>setTimeout(r,6000));
+await page.screenshot({path:shotPrefix+'.png'});
+const dlg = await page.evaluate(() => [...document.querySelectorAll('[class*=dialog],[class*=Dialog],.t-popup,[class*=modal],[class*=popup]')].filter(e=>e.offsetWidth>0).map(e=>(e.innerText||'').replace(/\s+/g,' ').trim().slice(0,250)).filter(Boolean).slice(0,6));
+console.log('DIALOGS:',JSON.stringify(dlg));
+fs.writeFileSync(shotPrefix+'.json',JSON.stringify({dialogs:dlg,calls:cap},null,1));
+for(const c of cap) console.log('CALL',c.url.slice(-70),'|',c.req.slice(0,200));
+await browser.close();

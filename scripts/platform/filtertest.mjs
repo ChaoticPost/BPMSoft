@@ -1,0 +1,13 @@
+import puppeteer from 'puppeteer';
+import fs from 'fs';
+import {boot,ensureFilterEdit,BASE,SECTION_HASH} from './filterkit.mjs';
+const state=JSON.parse(fs.readFileSync('/tmp/bpmsoft-supervisor.state.json','utf8'));
+const browser=await puppeteer.launch({headless:true,args:['--no-sandbox','--disable-blink-features=AutomationControlled','--window-size=1600,1000'],defaultViewport:{width:1600,height:1000}});
+const page=await browser.newPage(); page.setDefaultTimeout(120000);
+await boot(page,state);
+await page.goto(BASE+'/Nui/ViewModule.aspx'+SECTION_HASH,{waitUntil:'domcontentloaded'});
+await new Promise(r=>setTimeout(r,15000));
+const ok=await ensureFilterEdit(page);
+console.log('ensureFilterEdit:',ok);
+await page.screenshot({path:'/tmp/filtertest.png'});
+await browser.close();
