@@ -40,7 +40,7 @@
 
 ## 4. Файлы
 
-Снимки в `docs/pr13-dashboards/images/p13/`:
+Снимки в `docs/pr11-dashboards/images/p13/`:
 
 - panel-closeout-01-statuses.png, panel-closeout-01-statuses-full.png — «Статусы и выдача», Supervisor
 - panel-closeout-02-cohorts.png, panel-closeout-02-cohorts-full.png — «Активация когорт», Supervisor

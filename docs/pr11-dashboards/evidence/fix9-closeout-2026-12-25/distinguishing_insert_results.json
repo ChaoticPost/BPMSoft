@@ -1,0 +1,20 @@
+{
+ "GAME": {
+  "id": "bc408a5c-1307-4218-8a7a-c7a8b3c0af2a",
+  "rowsAffected": 1,
+  "nextPrcElReady": false,
+  "success": true
+ },
+ "TEST": {
+  "id": "c95843ca-1f9f-40c0-9c83-3623fdb0f2f4",
+  "rowsAffected": 1,
+  "nextPrcElReady": false,
+  "success": true
+ },
+ "merge": {
+  "id": "b6d4dceb-7404-4733-9089-e656cdd958b2",
+  "rowsAffected": 1,
+  "nextPrcElReady": false,
+  "success": true
+ }
+}

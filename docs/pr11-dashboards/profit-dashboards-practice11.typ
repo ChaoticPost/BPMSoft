@@ -1,4 +1,4 @@
-#include "header13.typ"
+#include "header11.typ"
 // ProfIT, практическая работа №11. Требования к отчетности → дашборды BPMSoft.
 // Рядом с файлом должны лежать header13.typ, images/flag.png, images/p13/*.png и diagrams/*.svg.
 #set page(paper: "a4", margin: (left: 2.5cm, right: 1.7cm, top: 2.1cm, bottom: 2cm), numbering: "1")

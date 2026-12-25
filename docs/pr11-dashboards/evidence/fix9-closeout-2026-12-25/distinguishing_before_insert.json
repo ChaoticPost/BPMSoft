@@ -1,0 +1,279 @@
+{
+ "cohort": [
+  {
+   "Id": "0657deb7-f3e9-4afa-9883-0d590ce71050",
+   "CreatedOn": "2026-12-17T09:33:23.638",
+   "CreatedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ModifiedOn": "2026-12-24T23:25:44.775",
+   "ModifiedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ProcessListeners": 0,
+   "ChuCohortPeriod": "2026-12-01T00:00:00.000",
+   "ChuSource": {
+    "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+    "displayValue": "TEST",
+    "primaryImageValue": ""
+   },
+   "ChuIssuedPromoCount": 2,
+   "ChuRecipientsCount": 2,
+   "ChuActivatedSameCount": 1,
+   "ChuActivatedNextCount": 0,
+   "ChuSamePeriodRate": 0.5,
+   "ChuNextPeriodRate": 0.0,
+   "ChuCalculatedAt": "2026-12-23T22:49:20.788",
+   "ChuCohortClosed": false,
+   "ChuSamePeriodPercent": 50.0,
+   "ChuNextPeriodPercent": 0.0,
+   "ChuName": "2026-12 TEST"
+  },
+  {
+   "Id": "4039082a-d616-4e4d-9dac-267b2305b211",
+   "CreatedOn": "2026-12-17T09:33:18.898",
+   "CreatedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ModifiedOn": "2026-12-24T23:25:45.411",
+   "ModifiedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ProcessListeners": 0,
+   "ChuCohortPeriod": "2026-10-01T00:00:00.000",
+   "ChuSource": {
+    "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+    "displayValue": "GAME",
+    "primaryImageValue": ""
+   },
+   "ChuIssuedPromoCount": 4,
+   "ChuRecipientsCount": 3,
+   "ChuActivatedSameCount": 2,
+   "ChuActivatedNextCount": 2,
+   "ChuSamePeriodRate": 0.6667,
+   "ChuNextPeriodRate": 0.6667,
+   "ChuCalculatedAt": "2026-12-23T22:49:20.788",
+   "ChuCohortClosed": true,
+   "ChuSamePeriodPercent": 66.67,
+   "ChuNextPeriodPercent": 66.67,
+   "ChuName": "2026-10 GAME"
+  },
+  {
+   "Id": "2d4a510e-cb9e-46b9-85ee-3c4599e4a014",
+   "CreatedOn": "2026-12-17T09:33:22.221",
+   "CreatedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ModifiedOn": "2026-12-24T23:25:45.689",
+   "ModifiedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ProcessListeners": 0,
+   "ChuCohortPeriod": "2026-11-01T00:00:00.000",
+   "ChuSource": {
+    "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+    "displayValue": "TEST",
+    "primaryImageValue": ""
+   },
+   "ChuIssuedPromoCount": 4,
+   "ChuRecipientsCount": 4,
+   "ChuActivatedSameCount": 1,
+   "ChuActivatedNextCount": 1,
+   "ChuSamePeriodRate": 0.25,
+   "ChuNextPeriodRate": 0.25,
+   "ChuCalculatedAt": "2026-12-23T22:49:20.788",
+   "ChuCohortClosed": false,
+   "ChuSamePeriodPercent": 25.0,
+   "ChuNextPeriodPercent": 25.0,
+   "ChuName": "2026-11 TEST"
+  },
+  {
+   "Id": "79f75e2f-4d2f-4899-8c57-548a13ee8abc",
+   "CreatedOn": "2026-12-17T09:33:21.181",
+   "CreatedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ModifiedOn": "2026-12-24T23:25:45.999",
+   "ModifiedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ProcessListeners": 0,
+   "ChuCohortPeriod": "2026-11-01T00:00:00.000",
+   "ChuSource": {
+    "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+    "displayValue": "GAME",
+    "primaryImageValue": ""
+   },
+   "ChuIssuedPromoCount": 2,
+   "ChuRecipientsCount": 2,
+   "ChuActivatedSameCount": 2,
+   "ChuActivatedNextCount": 0,
+   "ChuSamePeriodRate": 1.0,
+   "ChuNextPeriodRate": 0.0,
+   "ChuCalculatedAt": "2026-12-23T22:49:20.788",
+   "ChuCohortClosed": false,
+   "ChuSamePeriodPercent": 100.0,
+   "ChuNextPeriodPercent": 0.0,
+   "ChuName": "2026-11 GAME"
+  },
+  {
+   "Id": "75fb9f8d-dc74-475e-97e6-7880927ff2e0",
+   "CreatedOn": "2026-12-17T09:33:22.847",
+   "CreatedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ModifiedOn": "2026-12-24T23:25:46.369",
+   "ModifiedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ProcessListeners": 0,
+   "ChuCohortPeriod": "2026-12-01T00:00:00.000",
+   "ChuSource": {
+    "value": "cc8b221f-8e2b-4e34-b5db-e480467632f8",
+    "displayValue": "GAME",
+    "primaryImageValue": ""
+   },
+   "ChuIssuedPromoCount": 2,
+   "ChuRecipientsCount": 2,
+   "ChuActivatedSameCount": 1,
+   "ChuActivatedNextCount": 0,
+   "ChuSamePeriodRate": 0.5,
+   "ChuNextPeriodRate": 0.0,
+   "ChuCalculatedAt": "2026-12-23T22:49:20.788",
+   "ChuCohortClosed": false,
+   "ChuSamePeriodPercent": 50.0,
+   "ChuNextPeriodPercent": 0.0,
+   "ChuName": "2026-12 GAME"
+  },
+  {
+   "Id": "897821b3-5a9f-44e5-9cf6-ef71df9e77cb",
+   "CreatedOn": "2026-12-17T09:33:20.218",
+   "CreatedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ModifiedOn": "2026-12-24T23:25:46.651",
+   "ModifiedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ProcessListeners": 0,
+   "ChuCohortPeriod": "2026-10-01T00:00:00.000",
+   "ChuSource": {
+    "value": "ef45ee38-1f4d-4d0e-9199-0aaf8525ff52",
+    "displayValue": "TEST",
+    "primaryImageValue": ""
+   },
+   "ChuIssuedPromoCount": 2,
+   "ChuRecipientsCount": 2,
+   "ChuActivatedSameCount": 1,
+   "ChuActivatedNextCount": 0,
+   "ChuSamePeriodRate": 0.5,
+   "ChuNextPeriodRate": 0.0,
+   "ChuCalculatedAt": "2026-12-23T22:49:20.788",
+   "ChuCohortClosed": true,
+   "ChuSamePeriodPercent": 50.0,
+   "ChuNextPeriodPercent": 0.0,
+   "ChuName": "2026-10 TEST"
+  }
+ ],
+ "merge": [
+  {
+   "Id": "29c80b19-48bd-4128-86e0-166bff159cfb",
+   "CreatedOn": "2026-12-25T00:03:47.151",
+   "CreatedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ModifiedOn": "2026-12-25T00:03:47.151",
+   "ModifiedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ProcessListeners": 0,
+   "ChuName": "2026-11",
+   "ChuCohortPeriod": "2026-11-01T00:00:00.000",
+   "ChuSamePeriodPercent": 50.0,
+   "ChuNextPeriodPercent": 16.67,
+   "ChuIssuedPromoTotal": 6,
+   "ChuRecipientsTotal": 6,
+   "ChuActivatedSameTotal": 3,
+   "ChuActivatedNextTotal": 1,
+   "ChuCalculatedAt": "2026-12-25T00:00:00.000"
+  },
+  {
+   "Id": "db6de4bf-0852-45d3-bc3e-3a7f074def08",
+   "CreatedOn": "2026-12-25T00:03:47.434",
+   "CreatedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ModifiedOn": "2026-12-25T00:03:47.434",
+   "ModifiedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ProcessListeners": 0,
+   "ChuName": "2026-12",
+   "ChuCohortPeriod": "2026-12-01T00:00:00.000",
+   "ChuSamePeriodPercent": 50.0,
+   "ChuNextPeriodPercent": 0.0,
+   "ChuIssuedPromoTotal": 4,
+   "ChuRecipientsTotal": 4,
+   "ChuActivatedSameTotal": 2,
+   "ChuActivatedNextTotal": 0,
+   "ChuCalculatedAt": "2026-12-25T00:00:00.000"
+  },
+  {
+   "Id": "82685a8e-4c8b-485f-92a2-a75ff57836d5",
+   "CreatedOn": "2026-12-25T00:03:46.856",
+   "CreatedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ModifiedOn": "2026-12-25T00:03:46.856",
+   "ModifiedBy": {
+    "value": "410006e1-ca4e-4502-a9ec-e54d922d2c00",
+    "displayValue": "Чугунова Дарья Игоревна",
+    "primaryImageValue": ""
+   },
+   "ProcessListeners": 0,
+   "ChuName": "2026-10",
+   "ChuCohortPeriod": "2026-10-01T00:00:00.000",
+   "ChuSamePeriodPercent": 60.0,
+   "ChuNextPeriodPercent": 40.0,
+   "ChuIssuedPromoTotal": 6,
+   "ChuRecipientsTotal": 5,
+   "ChuActivatedSameTotal": 3,
+   "ChuActivatedNextTotal": 2,
+   "ChuCalculatedAt": "2026-12-25T00:00:00.000"
+  }
+ ]
+}

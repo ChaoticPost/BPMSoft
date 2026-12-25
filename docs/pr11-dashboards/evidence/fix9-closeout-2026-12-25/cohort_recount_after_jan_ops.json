@@ -1,0 +1,226 @@
+{
+ "recounted_at": "2026-12-25",
+ "method": "independent recount from ChuPromoCode (normalized email dedup, cohort month windows)",
+ "ops_cohort_calc": {
+  "2026-10|GAME": {
+   "issued": 4,
+   "recipients": 3,
+   "same": 2,
+   "next": 2,
+   "R3_pct": 66.67,
+   "R4_pct": 66.67,
+   "statuses": {
+    "ACTIVATED": 4
+   }
+  },
+  "2026-10|TEST": {
+   "issued": 2,
+   "recipients": 2,
+   "same": 1,
+   "next": 0,
+   "R3_pct": 50.0,
+   "R4_pct": 0.0,
+   "statuses": {
+    "ANNULLED": 1,
+    "ACTIVATED": 1
+   }
+  },
+  "2026-11|GAME": {
+   "issued": 2,
+   "recipients": 2,
+   "same": 2,
+   "next": 0,
+   "R3_pct": 100.0,
+   "R4_pct": 0.0,
+   "statuses": {
+    "ACTIVATED": 2
+   }
+  },
+  "2026-11|TEST": {
+   "issued": 4,
+   "recipients": 4,
+   "same": 1,
+   "next": 1,
+   "R3_pct": 25.0,
+   "R4_pct": 25.0,
+   "statuses": {
+    "ANNULLED": 2,
+    "ACTIVATED": 2
+   }
+  },
+  "2026-12|GAME": {
+   "issued": 2,
+   "recipients": 2,
+   "same": 1,
+   "next": 0,
+   "R3_pct": 50.0,
+   "R4_pct": 0.0,
+   "statuses": {
+    "CANCELLED": 1,
+    "ACTIVATED": 1
+   }
+  },
+  "2026-12|TEST": {
+   "issued": 2,
+   "recipients": 2,
+   "same": 1,
+   "next": 0,
+   "R3_pct": 50.0,
+   "R4_pct": 0.0,
+   "statuses": {
+    "ACTIVATED": 1,
+    "READY_TO_ACTIVATE": 1
+   }
+  },
+  "2027-01|GAME": {
+   "issued": 5,
+   "recipients": 4,
+   "same": 1,
+   "next": 1,
+   "R3_pct": 25.0,
+   "R4_pct": 25.0,
+   "statuses": {
+    "ANNULLED": 1,
+    "ACTIVATED": 2,
+    "CANCELLED": 1,
+    "READY_TO_ACTIVATE": 1
+   }
+  },
+  "2027-01|TEST": {
+   "issued": 2,
+   "recipients": 2,
+   "same": 1,
+   "next": 1,
+   "R3_pct": 50.0,
+   "R4_pct": 50.0,
+   "statuses": {
+    "ACTIVATED": 2
+   }
+  }
+ },
+ "stored_aggregate": [
+  {
+   "period": "2026-12",
+   "source": "TEST",
+   "issued": 2,
+   "recipients": 2,
+   "same": 1,
+   "next": 0,
+   "R3_pct": 50.0,
+   "R4_pct": 0.0
+  },
+  {
+   "period": "2026-10",
+   "source": "GAME",
+   "issued": 4,
+   "recipients": 3,
+   "same": 2,
+   "next": 2,
+   "R3_pct": 66.67,
+   "R4_pct": 66.67
+  },
+  {
+   "period": "2027-01",
+   "source": "TEST",
+   "issued": 2,
+   "recipients": 2,
+   "same": 1,
+   "next": 1,
+   "R3_pct": 50.0,
+   "R4_pct": 50.0
+  },
+  {
+   "period": "2026-11",
+   "source": "TEST",
+   "issued": 4,
+   "recipients": 4,
+   "same": 1,
+   "next": 1,
+   "R3_pct": 25.0,
+   "R4_pct": 25.0
+  },
+  {
+   "period": "2026-11",
+   "source": "GAME",
+   "issued": 2,
+   "recipients": 2,
+   "same": 2,
+   "next": 0,
+   "R3_pct": 100.0,
+   "R4_pct": 0.0
+  },
+  {
+   "period": "2026-12",
+   "source": "GAME",
+   "issued": 2,
+   "recipients": 2,
+   "same": 1,
+   "next": 0,
+   "R3_pct": 50.0,
+   "R4_pct": 0.0
+  },
+  {
+   "period": "2027-01",
+   "source": "GAME",
+   "issued": 5,
+   "recipients": 4,
+   "same": 1,
+   "next": 1,
+   "R3_pct": 25.0,
+   "R4_pct": 25.0
+  },
+  {
+   "period": "2026-10",
+   "source": "TEST",
+   "issued": 2,
+   "recipients": 2,
+   "same": 1,
+   "next": 0,
+   "R3_pct": 50.0,
+   "R4_pct": 0.0
+  }
+ ],
+ "stored_merge": [
+  {
+   "Id": "29c80b19-48bd-4128-86e0-166bff159cfb",
+   "ChuCohortPeriod": "2026-11-01T00:00:00.000",
+   "ChuIssuedPromoTotal": 6,
+   "ChuRecipientsTotal": 6,
+   "ChuActivatedSameTotal": 3,
+   "ChuActivatedNextTotal": 1,
+   "ChuSamePeriodPercent": 50.0,
+   "ChuNextPeriodPercent": 16.67
+  },
+  {
+   "Id": "db6de4bf-0852-45d3-bc3e-3a7f074def08",
+   "ChuCohortPeriod": "2026-12-01T00:00:00.000",
+   "ChuIssuedPromoTotal": 4,
+   "ChuRecipientsTotal": 4,
+   "ChuActivatedSameTotal": 2,
+   "ChuActivatedNextTotal": 0,
+   "ChuSamePeriodPercent": 50.0,
+   "ChuNextPeriodPercent": 0.0
+  },
+  {
+   "Id": "82685a8e-4c8b-485f-92a2-a75ff57836d5",
+   "ChuCohortPeriod": "2026-10-01T00:00:00.000",
+   "ChuIssuedPromoTotal": 6,
+   "ChuRecipientsTotal": 5,
+   "ChuActivatedSameTotal": 3,
+   "ChuActivatedNextTotal": 2,
+   "ChuSamePeriodPercent": 60.0,
+   "ChuNextPeriodPercent": 40.0
+  },
+  {
+   "Id": "b6d4dceb-7404-4733-9089-e656cdd958b2",
+   "ChuCohortPeriod": "2027-01-01T00:00:00.000",
+   "ChuIssuedPromoTotal": 7,
+   "ChuRecipientsTotal": 6,
+   "ChuActivatedSameTotal": 2,
+   "ChuActivatedNextTotal": 2,
+   "ChuSamePeriodPercent": 33.33,
+   "ChuNextPeriodPercent": 33.33
+  }
+ ],
+ "match": "all 8 stored rows equal independent recount; merge 2027-01 = sums GAME+TEST"
+}

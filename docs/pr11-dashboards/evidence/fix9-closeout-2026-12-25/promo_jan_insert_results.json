@@ -1,0 +1,44 @@
+{
+ "RPT-G-0101": {
+  "id": "b3d48619-2f45-4590-9666-8ff8ff1deaf8",
+  "rowsAffected": 1,
+  "nextPrcElReady": false,
+  "success": true
+ },
+ "RPT-G-0102": {
+  "id": "ce837f8a-6290-40a7-ae43-70c5fba23919",
+  "rowsAffected": 1,
+  "nextPrcElReady": false,
+  "success": true
+ },
+ "RPT-G-0103": {
+  "id": "18e4836f-cbbd-454f-beef-5fc1245fc171",
+  "rowsAffected": 1,
+  "nextPrcElReady": false,
+  "success": true
+ },
+ "RPT-G-0104": {
+  "id": "abca5186-4d11-4b24-9f44-e03b633abe47",
+  "rowsAffected": 1,
+  "nextPrcElReady": false,
+  "success": true
+ },
+ "RPT-G-0105": {
+  "id": "b31911fe-f472-471d-b0b0-c5eecf21b053",
+  "rowsAffected": 1,
+  "nextPrcElReady": false,
+  "success": true
+ },
+ "RPT-T-0101": {
+  "id": "dc317ea5-cced-4db6-8802-8488b12525a5",
+  "rowsAffected": 1,
+  "nextPrcElReady": false,
+  "success": true
+ },
+ "RPT-T-0102": {
+  "id": "e8745b55-902c-440a-81d2-df09b7470796",
+  "rowsAffected": 1,
+  "nextPrcElReady": false,
+  "success": true
+ }
+}
