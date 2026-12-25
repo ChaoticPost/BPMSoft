@@ -44,7 +44,7 @@ package "Аналитический слой" #EFF8E9 {
   }
 
   class "ChuPromoCohortStat" as Stat {
-    +Name: String
+    +ChuName: String
     +ChuCohortPeriod: Date
     +ChuIssuedPromoCount: Integer
     +ChuRecipientsCount: Integer
@@ -68,9 +68,11 @@ Promo "0..*" ..> "0..1" Stat : образует когорту
 note bottom of Stat
 Одна строка соответствует паре
 «месяц выдачи, источник».
-Текущий прототип BPMSoft: BaseLookup.
-Целевое требование: BaseEntity,
+Наследование на стенде: BaseEntity,
 так как объект не является справочником.
+Перевод со справочного родителя
+выполнен 24.12.2026 без потери данных,
+имя строки хранится в поле ChuName.
 
 ChuIssuedPromoCount: число выданных кодов.
 ChuRecipientsCount: число уникальных email.

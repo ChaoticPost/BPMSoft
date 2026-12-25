@@ -1,0 +1,20 @@
+import puppeteer from 'puppeteer';
+import fs from 'fs';
+import {boot,BASE} from './filterkit.mjs';
+const state=JSON.parse(fs.readFileSync('/tmp/bpmsoft-supervisor.state.json','utf8'));
+const browser=await puppeteer.launch({headless:true,args:['--no-sandbox','--disable-blink-features=AutomationControlled','--window-size=1600,1000'],defaultViewport:{width:1600,height:1000}});
+const page=await browser.newPage(); page.setDefaultTimeout(120000);
+const errs=[];
+page.on('console',m=>{if(m.type()==='error')errs.push(m.text().slice(0,200));});
+page.on('pageerror',e=>errs.push('PE:'+String(e).slice(0,200)));
+await boot(page,state);
+// promo section schema name: ChuPromoCodeeebe27d8Section
+await page.goto(BASE+'/Nui/ViewModule.aspx#SectionModuleV2/ChuPromoCodeeebe27d8Section',{waitUntil:'domcontentloaded'});
+await new Promise(r=>setTimeout(r,25000));
+const t=await page.evaluate(()=>document.body.innerText);
+console.log('promo hasCode:',/RPT-|Код промокода|Промокод/i.test(t),'len',t.length);
+const chErr=errs.filter(e=>/ChangeHeaderCaption|SectionModuleV2/i.test(e));
+console.log('ChangeHeaderCaption errs:',chErr.length, JSON.stringify(chErr.slice(0,3)));
+console.log('total errs:',errs.length);
+await page.screenshot({path:'/tmp/promosect.png'});
+await browser.close();
